@@ -1,6 +1,6 @@
 # 4K Raw Hd Photograph Devoid All Background
 
-<img src="../assets/previews/nb-4k-raw-hd-photograph-devoid-all-background.webp" alt="4K Raw Hd Photograph Devoid All Background" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-4k-raw-hd-photograph-devoid-all-background.webp" alt="4K Raw Hd Photograph Devoid All Background" width="720" />
 
 ## Metadata
 

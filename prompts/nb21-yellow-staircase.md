@@ -2,7 +2,7 @@
 
 > 芥末黄楼梯与祖母绿连衣裙电影剧照
 
-<img src="../assets/previews/nb21-yellow-staircase.webp" alt="Yellow staircase and emerald dress" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-yellow-staircase.webp" alt="Yellow staircase and emerald dress" width="720" />
 
 ## Metadata
 

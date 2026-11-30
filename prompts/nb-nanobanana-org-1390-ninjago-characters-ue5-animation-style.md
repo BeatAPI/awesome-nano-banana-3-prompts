@@ -1,6 +1,6 @@
 # Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style
 
-<img src="../assets/previews/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.webp" alt="Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.webp" alt="Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style" width="720" />
 
 ## Metadata
 

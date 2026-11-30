@@ -1,6 +1,6 @@
 # Nanobanana Org 1412 Quantum Mechanics Concepts Diorama
 
-<img src="../assets/previews/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.webp" alt="Nanobanana Org 1412 Quantum Mechanics Concepts Diorama" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.webp" alt="Nanobanana Org 1412 Quantum Mechanics Concepts Diorama" width="720" />
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 维也纳咖啡馆黄铜钟（精准指向 4:37）
 
-<img src="../assets/previews/nb21-vienna-clock.webp" alt="Viennese café brass clock reading 4:37" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-vienna-clock.webp" alt="Viennese café brass clock reading 4:37" width="720" />
 
 ## Metadata
 

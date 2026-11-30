@@ -1,6 +1,6 @@
 # Core Content Main Description Young Woman Blonde
 
-<img src="../assets/previews/nb-core-content-main-description-young-woman-blonde.webp" alt="Core Content Main Description Young Woman Blonde" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-core-content-main-description-young-woman-blonde.webp" alt="Core Content Main Description Young Woman Blonde" width="720" />
 
 ## Metadata
 

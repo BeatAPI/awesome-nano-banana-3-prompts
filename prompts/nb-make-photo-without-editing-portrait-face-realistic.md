@@ -1,6 +1,6 @@
 # Make Photo Without Editing Portrait Face Realistic
 
-<img src="../assets/previews/nb-make-photo-without-editing-portrait-face-realistic.webp" alt="Make Photo Without Editing Portrait Face Realistic" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-make-photo-without-editing-portrait-face-realistic.webp" alt="Make Photo Without Editing Portrait Face Realistic" width="720" />
 
 ## Metadata
 

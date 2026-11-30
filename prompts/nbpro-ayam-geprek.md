@@ -2,7 +2,7 @@
 
 > 印尼脆皮炸鸡分层解构信息图
 
-<img src="../assets/previews/nbpro-ayam-geprek.webp" alt="Deconstructed Ayam Geprek infographic" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nbpro-ayam-geprek.webp" alt="Deconstructed Ayam Geprek infographic" width="720" />
 
 ## Metadata
 

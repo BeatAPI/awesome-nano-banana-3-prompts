@@ -1,6 +1,6 @@
 # Stunning American Air Hostess Sharp Beautiful Facial
 
-<img src="../assets/previews/nb-stunning-american-air-hostess-sharp-beautiful-facial.webp" alt="Stunning American Air Hostess Sharp Beautiful Facial" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-stunning-american-air-hostess-sharp-beautiful-facial.webp" alt="Stunning American Air Hostess Sharp Beautiful Facial" width="720" />
 
 ## Metadata
 

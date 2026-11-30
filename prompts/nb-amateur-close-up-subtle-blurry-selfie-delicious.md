@@ -1,6 +1,6 @@
 # Amateur Close Up Subtle Blurry Selfie Delicious
 
-<img src="../assets/previews/nb-amateur-close-up-subtle-blurry-selfie-delicious.webp" alt="Amateur Close Up Subtle Blurry Selfie Delicious" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-amateur-close-up-subtle-blurry-selfie-delicious.webp" alt="Amateur Close Up Subtle Blurry Selfie Delicious" width="720" />
 
 ## Metadata
 

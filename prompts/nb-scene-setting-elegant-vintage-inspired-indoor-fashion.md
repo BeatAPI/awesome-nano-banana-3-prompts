@@ -1,6 +1,6 @@
 # Scene Setting Elegant Vintage Inspired Indoor Fashion
 
-<img src="../assets/previews/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.webp" alt="Scene Setting Elegant Vintage Inspired Indoor Fashion" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.webp" alt="Scene Setting Elegant Vintage Inspired Indoor Fashion" width="720" />
 
 ## Metadata
 

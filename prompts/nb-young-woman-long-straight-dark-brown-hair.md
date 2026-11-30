@@ -1,6 +1,6 @@
 # Young Woman Long Straight Dark Brown Hair
 
-<img src="../assets/previews/nb-young-woman-long-straight-dark-brown-hair.webp" alt="Young Woman Long Straight Dark Brown Hair" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-young-woman-long-straight-dark-brown-hair.webp" alt="Young Woman Long Straight Dark Brown Hair" width="720" />
 
 ## Metadata
 

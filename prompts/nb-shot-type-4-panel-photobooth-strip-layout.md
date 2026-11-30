@@ -1,6 +1,6 @@
 # Shot Type 4 Panel Photobooth Strip Layout
 
-<img src="../assets/previews/nb-shot-type-4-panel-photobooth-strip-layout.webp" alt="Shot Type 4 Panel Photobooth Strip Layout" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-shot-type-4-panel-photobooth-strip-layout.webp" alt="Shot Type 4 Panel Photobooth Strip Layout" width="720" />
 
 ## Metadata
 

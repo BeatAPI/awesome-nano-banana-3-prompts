@@ -1,6 +1,6 @@
 # Cinematic Moody Portrait Young Woman Long Dark
 
-<img src="../assets/previews/nb-cinematic-moody-portrait-young-woman-long-dark.webp" alt="Cinematic Moody Portrait Young Woman Long Dark" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-cinematic-moody-portrait-young-woman-long-dark.webp" alt="Cinematic Moody Portrait Young Woman Long Dark" width="720" />
 
 ## Metadata
 

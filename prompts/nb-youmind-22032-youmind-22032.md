@@ -1,6 +1,6 @@
 # Youmind 22032 Youmind 22032
 
-<img src="../assets/previews/nb-youmind-22032-youmind-22032.webp" alt="Youmind 22032 Youmind 22032" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-youmind-22032-youmind-22032.webp" alt="Youmind 22032 Youmind 22032" width="720" />
 
 ## Metadata
 

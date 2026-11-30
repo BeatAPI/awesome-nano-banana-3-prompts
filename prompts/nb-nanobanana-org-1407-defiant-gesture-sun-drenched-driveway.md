@@ -1,6 +1,6 @@
 # Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway
 
-<img src="../assets/previews/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.webp" alt="Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.webp" alt="Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway" width="720" />
 
 ## Metadata
 

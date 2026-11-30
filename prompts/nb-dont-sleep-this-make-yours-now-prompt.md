@@ -1,6 +1,6 @@
 # Dont Sleep This Make Yours Now Prompt
 
-<img src="../assets/previews/nb-dont-sleep-this-make-yours-now-prompt.webp" alt="Dont Sleep This Make Yours Now Prompt" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-dont-sleep-this-make-yours-now-prompt.webp" alt="Dont Sleep This Make Yours Now Prompt" width="720" />
 
 ## Metadata
 

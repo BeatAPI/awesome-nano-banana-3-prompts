@@ -1,6 +1,6 @@
 # Preserve As Much My Image As Possible
 
-<img src="../assets/previews/nb-preserve-as-much-my-image-as-possible.webp" alt="Preserve As Much My Image As Possible" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-preserve-as-much-my-image-as-possible.webp" alt="Preserve As Much My Image As Possible" width="720" />
 
 ## Metadata
 

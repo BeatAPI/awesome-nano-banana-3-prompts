@@ -1,6 +1,6 @@
 # Celebrity Profile Identity Name Caylee Cowan Birth
 
-<img src="../assets/previews/nb-celebrity-profile-identity-name-caylee-cowan-birth.webp" alt="Celebrity Profile Identity Name Caylee Cowan Birth" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-celebrity-profile-identity-name-caylee-cowan-birth.webp" alt="Celebrity Profile Identity Name Caylee Cowan Birth" width="720" />
 
 ## Metadata
 

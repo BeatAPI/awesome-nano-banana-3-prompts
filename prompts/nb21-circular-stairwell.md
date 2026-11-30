@@ -2,7 +2,7 @@
 
 > 黑白粗野主义圆形楼梯间人像
 
-<img src="../assets/previews/nb21-circular-stairwell.webp" alt="Circular concrete stairwell portrait" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-circular-stairwell.webp" alt="Circular concrete stairwell portrait" width="720" />
 
 ## Metadata
 

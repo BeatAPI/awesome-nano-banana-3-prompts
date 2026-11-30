@@ -1,6 +1,6 @@
 # Young Girl Blue Hair Distressed Expression Stands
 
-<img src="../assets/previews/nb-young-girl-blue-hair-distressed-expression-stands.webp" alt="Young Girl Blue Hair Distressed Expression Stands" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-young-girl-blue-hair-distressed-expression-stands.webp" alt="Young Girl Blue Hair Distressed Expression Stands" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture
 
-<img src="../assets/previews/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.webp" alt="Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.webp" alt="Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture" width="720" />
 
 ## Metadata
 

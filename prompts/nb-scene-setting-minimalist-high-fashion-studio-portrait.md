@@ -1,6 +1,6 @@
 # Scene Setting Minimalist High Fashion Studio Portrait
 
-<img src="../assets/previews/nb-scene-setting-minimalist-high-fashion-studio-portrait.webp" alt="Scene Setting Minimalist High Fashion Studio Portrait" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-scene-setting-minimalist-high-fashion-studio-portrait.webp" alt="Scene Setting Minimalist High Fashion Studio Portrait" width="720" />
 
 ## Metadata
 

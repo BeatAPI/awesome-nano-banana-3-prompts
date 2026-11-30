@@ -1,6 +1,6 @@
 # Take Still Shots Both Main Characters Woman
 
-<img src="../assets/previews/nb-take-still-shots-both-main-characters-woman.webp" alt="Take Still Shots Both Main Characters Woman" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-take-still-shots-both-main-characters-woman.webp" alt="Take Still Shots Both Main Characters Woman" width="720" />
 
 ## Metadata
 

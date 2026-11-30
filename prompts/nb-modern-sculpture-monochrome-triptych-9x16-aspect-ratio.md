@@ -1,6 +1,6 @@
 # Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio
 
-<img src="../assets/previews/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.webp" alt="Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.webp" alt="Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio" width="720" />
 
 ## Metadata
 

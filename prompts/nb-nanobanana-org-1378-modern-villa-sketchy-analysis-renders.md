@@ -1,6 +1,6 @@
 # Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders
 
-<img src="../assets/previews/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.webp" alt="Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.webp" alt="Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders" width="720" />
 
 ## Metadata
 

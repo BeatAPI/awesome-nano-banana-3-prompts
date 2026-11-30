@@ -1,6 +1,6 @@
 # Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting
 
-<img src="../assets/previews/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.webp" alt="Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.webp" alt="Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting" width="720" />
 
 ## Metadata
 

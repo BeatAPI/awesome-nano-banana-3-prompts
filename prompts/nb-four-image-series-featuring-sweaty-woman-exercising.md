@@ -1,6 +1,6 @@
 # Four Image Series Featuring Sweaty Woman Exercising
 
-<img src="../assets/previews/nb-four-image-series-featuring-sweaty-woman-exercising.webp" alt="Four Image Series Featuring Sweaty Woman Exercising" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-four-image-series-featuring-sweaty-woman-exercising.webp" alt="Four Image Series Featuring Sweaty Woman Exercising" width="720" />
 
 ## Metadata
 

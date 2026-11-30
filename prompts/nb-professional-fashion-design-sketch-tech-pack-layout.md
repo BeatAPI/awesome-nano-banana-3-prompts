@@ -1,6 +1,6 @@
 # Professional Fashion Design Sketch Tech Pack Layout
 
-<img src="../assets/previews/nb-professional-fashion-design-sketch-tech-pack-layout.webp" alt="Professional Fashion Design Sketch Tech Pack Layout" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-professional-fashion-design-sketch-tech-pack-layout.webp" alt="Professional Fashion Design Sketch Tech Pack Layout" width="720" />
 
 ## Metadata
 

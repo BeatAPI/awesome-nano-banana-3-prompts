@@ -1,6 +1,6 @@
 # White T Shirt Mockup Is Displayed Hanger
 
-<img src="../assets/previews/nb-white-t-shirt-mockup-is-displayed-hanger.webp" alt="White T Shirt Mockup Is Displayed Hanger" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-white-t-shirt-mockup-is-displayed-hanger.webp" alt="White T Shirt Mockup Is Displayed Hanger" width="720" />
 
 ## Metadata
 

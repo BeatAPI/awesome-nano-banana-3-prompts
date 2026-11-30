@@ -1,6 +1,6 @@
 # Create Ultra Realistic Luxury Pink Balletcore Editorial
 
-<img src="../assets/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp" alt="Create Ultra Realistic Luxury Pink Balletcore Editorial" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp" alt="Create Ultra Realistic Luxury Pink Balletcore Editorial" width="720" />
 
 ## Metadata
 

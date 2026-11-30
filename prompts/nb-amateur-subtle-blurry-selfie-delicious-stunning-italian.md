@@ -1,6 +1,6 @@
 # Amateur Subtle Blurry Selfie Delicious Stunning Italian
 
-<img src="../assets/previews/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.webp" alt="Amateur Subtle Blurry Selfie Delicious Stunning Italian" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.webp" alt="Amateur Subtle Blurry Selfie Delicious Stunning Italian" width="720" />
 
 ## Metadata
 

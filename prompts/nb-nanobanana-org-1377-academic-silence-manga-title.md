@@ -1,6 +1,6 @@
 # Nanobanana Org 1377 Academic Silence Manga Title
 
-<img src="../assets/previews/nb-nanobanana-org-1377-academic-silence-manga-title.webp" alt="Nanobanana Org 1377 Academic Silence Manga Title" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1377-academic-silence-manga-title.webp" alt="Nanobanana Org 1377 Academic Silence Manga Title" width="720" />
 
 ## Metadata
 

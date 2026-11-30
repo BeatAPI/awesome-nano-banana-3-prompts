@@ -1,6 +1,6 @@
 # Cinematic Ultra Realistic Sunset Scene Overlooking Glowing
 
-<img src="../assets/previews/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.webp" alt="Cinematic Ultra Realistic Sunset Scene Overlooking Glowing" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.webp" alt="Cinematic Ultra Realistic Sunset Scene Overlooking Glowing" width="720" />
 
 ## Metadata
 

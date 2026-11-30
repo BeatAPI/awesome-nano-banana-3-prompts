@@ -2,7 +2,7 @@
 
 > A–Z 职业字母表儿童插画海报
 
-<img src="../assets/previews/nbpro-abc-of-jobs.webp" alt="ABC of Jobs illustrated poster" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nbpro-abc-of-jobs.webp" alt="ABC of Jobs illustrated poster" width="720" />
 
 ## Metadata
 

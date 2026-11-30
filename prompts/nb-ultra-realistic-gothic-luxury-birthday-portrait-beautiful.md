@@ -1,6 +1,6 @@
 # Ultra Realistic Gothic Luxury Birthday Portrait Beautiful
 
-<img src="../assets/previews/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.webp" alt="Ultra Realistic Gothic Luxury Birthday Portrait Beautiful" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.webp" alt="Ultra Realistic Gothic Luxury Birthday Portrait Beautiful" width="720" />
 
 ## Metadata
 

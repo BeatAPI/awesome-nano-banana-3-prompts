@@ -1,6 +1,6 @@
 # Photo Type Retro Studio Editorial Vintage Doll
 
-<img src="../assets/previews/nb-photo-type-retro-studio-editorial-vintage-doll.webp" alt="Photo Type Retro Studio Editorial Vintage Doll" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-photo-type-retro-studio-editorial-vintage-doll.webp" alt="Photo Type Retro Studio Editorial Vintage Doll" width="720" />
 
 ## Metadata
 

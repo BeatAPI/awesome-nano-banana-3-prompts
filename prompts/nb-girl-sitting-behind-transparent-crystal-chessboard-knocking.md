@@ -1,6 +1,6 @@
 # Girl Sitting Behind Transparent Crystal Chessboard Knocking
 
-<img src="../assets/previews/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.webp" alt="Girl Sitting Behind Transparent Crystal Chessboard Knocking" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.webp" alt="Girl Sitting Behind Transparent Crystal Chessboard Knocking" width="720" />
 
 ## Metadata
 

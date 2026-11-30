@@ -1,6 +1,6 @@
 # Confident Young Adult Male Sits Relaxed Right
 
-<img src="../assets/previews/nb-confident-young-adult-male-sits-relaxed-right.webp" alt="Confident Young Adult Male Sits Relaxed Right" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-confident-young-adult-male-sits-relaxed-right.webp" alt="Confident Young Adult Male Sits Relaxed Right" width="720" />
 
 ## Metadata
 

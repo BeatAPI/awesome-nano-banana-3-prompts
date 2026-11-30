@@ -1,6 +1,6 @@
 # Handsome Young Adult Male Exudes Carefree Summer
 
-<img src="../assets/previews/nb-handsome-young-adult-male-exudes-carefree-summer.webp" alt="Handsome Young Adult Male Exudes Carefree Summer" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-handsome-young-adult-male-exudes-carefree-summer.webp" alt="Handsome Young Adult Male Exudes Carefree Summer" width="720" />
 
 ## Metadata
 

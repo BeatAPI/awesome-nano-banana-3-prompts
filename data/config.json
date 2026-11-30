@@ -133,5 +133,6 @@
       "`paper-volcano` 正式发布当天，我们将用同批 Prompt 跑出新旧对比并置顶更新。"
     ],
     "credits": "全部 60 张预览图均自托管在本仓库内并标注原作者署名，无第三方图床依赖。仓库脚本采用 MIT 协议，详见 [LICENSE.md](./LICENSE.md)。"
-  }
+  },
+  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/readme-hero.webp"
 }

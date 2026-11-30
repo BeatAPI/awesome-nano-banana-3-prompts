@@ -1,6 +1,6 @@
 # Subject Young Woman Dark Bob Gold Necklace
 
-<img src="../assets/previews/nb-subject-young-woman-dark-bob-gold-necklace.webp" alt="Subject Young Woman Dark Bob Gold Necklace" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-subject-young-woman-dark-bob-gold-necklace.webp" alt="Subject Young Woman Dark Bob Gold Necklace" width="720" />
 
 ## Metadata
 

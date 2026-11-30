@@ -1,6 +1,6 @@
 # This Is Glamorous Vintage Pin Up Style
 
-<img src="../assets/previews/nb-this-is-glamorous-vintage-pin-up-style.webp" alt="This Is Glamorous Vintage Pin Up Style" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-this-is-glamorous-vintage-pin-up-style.webp" alt="This Is Glamorous Vintage Pin Up Style" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Fast Paced Cinematic Commercial Opens Inside Glowing
 
-<img src="../assets/previews/nb-fast-paced-cinematic-commercial-opens-inside-glowing.webp" alt="Fast Paced Cinematic Commercial Opens Inside Glowing" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-fast-paced-cinematic-commercial-opens-inside-glowing.webp" alt="Fast Paced Cinematic Commercial Opens Inside Glowing" width="720" />
 
 ## Metadata
 

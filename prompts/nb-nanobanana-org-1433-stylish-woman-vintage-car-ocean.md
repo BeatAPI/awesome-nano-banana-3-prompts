@@ -1,6 +1,6 @@
 # Nanobanana Org 1433 Stylish Woman Vintage Car Ocean
 
-<img src="../assets/previews/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.webp" alt="Nanobanana Org 1433 Stylish Woman Vintage Car Ocean" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.webp" alt="Nanobanana Org 1433 Stylish Woman Vintage Car Ocean" width="720" />
 
 ## Metadata
 

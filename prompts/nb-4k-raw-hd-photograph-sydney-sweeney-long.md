@@ -1,6 +1,6 @@
 # 4K Raw Hd Photograph Sydney Sweeney Long
 
-<img src="../assets/previews/nb-4k-raw-hd-photograph-sydney-sweeney-long.webp" alt="4K Raw Hd Photograph Sydney Sweeney Long" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-4k-raw-hd-photograph-sydney-sweeney-long.webp" alt="4K Raw Hd Photograph Sydney Sweeney Long" width="720" />
 
 ## Metadata
 

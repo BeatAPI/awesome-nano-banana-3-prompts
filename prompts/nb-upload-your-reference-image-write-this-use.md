@@ -1,6 +1,6 @@
 # Upload Your Reference Image Write This Use
 
-<img src="../assets/previews/nb-upload-your-reference-image-write-this-use.webp" alt="Upload Your Reference Image Write This Use" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-upload-your-reference-image-write-this-use.webp" alt="Upload Your Reference Image Write This Use" width="720" />
 
 ## Metadata
 

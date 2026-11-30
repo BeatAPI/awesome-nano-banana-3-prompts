@@ -1,6 +1,6 @@
 # Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses
 
-<img src="../assets/previews/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.webp" alt="Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.webp" alt="Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses" width="720" />
 
 ## Metadata
 

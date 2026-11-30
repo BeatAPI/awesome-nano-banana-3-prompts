@@ -1,6 +1,6 @@
 # Photo Type Studio Editorial Soft Pastel Minimal
 
-<img src="../assets/previews/nb-photo-type-studio-editorial-soft-pastel-minimal.webp" alt="Photo Type Studio Editorial Soft Pastel Minimal" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-photo-type-studio-editorial-soft-pastel-minimal.webp" alt="Photo Type Studio Editorial Soft Pastel Minimal" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Medium Shot Stylish Young Woman Blonde Hair
 
-<img src="../assets/previews/nb-medium-shot-stylish-young-woman-blonde-hair.webp" alt="Medium Shot Stylish Young Woman Blonde Hair" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-medium-shot-stylish-young-woman-blonde-hair.webp" alt="Medium Shot Stylish Young Woman Blonde Hair" width="720" />
 
 ## Metadata
 

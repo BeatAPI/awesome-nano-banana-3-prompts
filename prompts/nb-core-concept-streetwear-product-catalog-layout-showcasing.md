@@ -1,6 +1,6 @@
 # Core Concept Streetwear Product Catalog Layout Showcasing
 
-<img src="../assets/previews/nb-core-concept-streetwear-product-catalog-layout-showcasing.webp" alt="Core Concept Streetwear Product Catalog Layout Showcasing" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-core-concept-streetwear-product-catalog-layout-showcasing.webp" alt="Core Concept Streetwear Product Catalog Layout Showcasing" width="720" />
 
 ## Metadata
 

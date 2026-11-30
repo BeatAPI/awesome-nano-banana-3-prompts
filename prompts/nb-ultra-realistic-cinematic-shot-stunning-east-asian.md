@@ -1,6 +1,6 @@
 # Ultra Realistic Cinematic Shot Stunning East Asian
 
-<img src="../assets/previews/nb-ultra-realistic-cinematic-shot-stunning-east-asian.webp" alt="Ultra Realistic Cinematic Shot Stunning East Asian" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-cinematic-shot-stunning-east-asian.webp" alt="Ultra Realistic Cinematic Shot Stunning East Asian" width="720" />
 
 ## Metadata
 

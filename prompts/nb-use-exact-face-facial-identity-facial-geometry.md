@@ -1,6 +1,6 @@
 # Use Exact Face Facial Identity Facial Geometry
 
-<img src="../assets/previews/nb-use-exact-face-facial-identity-facial-geometry.webp" alt="Use Exact Face Facial Identity Facial Geometry" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-use-exact-face-facial-identity-facial-geometry.webp" alt="Use Exact Face Facial Identity Facial Geometry" width="720" />
 
 ## Metadata
 

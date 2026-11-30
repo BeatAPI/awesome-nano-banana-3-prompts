@@ -1,6 +1,6 @@
 # Ultra Realistic Luxury Lifestyle Portrait Beautiful Young
 
-<img src="../assets/previews/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.webp" alt="Ultra Realistic Luxury Lifestyle Portrait Beautiful Young" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.webp" alt="Ultra Realistic Luxury Lifestyle Portrait Beautiful Young" width="720" />
 
 ## Metadata
 

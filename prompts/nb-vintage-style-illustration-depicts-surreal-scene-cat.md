@@ -1,6 +1,6 @@
 # Vintage Style Illustration Depicts Surreal Scene Cat
 
-<img src="../assets/previews/nb-vintage-style-illustration-depicts-surreal-scene-cat.webp" alt="Vintage Style Illustration Depicts Surreal Scene Cat" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-vintage-style-illustration-depicts-surreal-scene-cat.webp" alt="Vintage Style Illustration Depicts Surreal Scene Cat" width="720" />
 
 ## Metadata
 

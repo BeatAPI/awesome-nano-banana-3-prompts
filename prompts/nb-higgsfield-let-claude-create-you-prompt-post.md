@@ -1,6 +1,6 @@
 # Higgsfield Let Claude Create You Prompt Post
 
-<img src="../assets/previews/nb-higgsfield-let-claude-create-you-prompt-post.webp" alt="Higgsfield Let Claude Create You Prompt Post" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-higgsfield-let-claude-create-you-prompt-post.webp" alt="Higgsfield Let Claude Create You Prompt Post" width="720" />
 
 ## Metadata
 

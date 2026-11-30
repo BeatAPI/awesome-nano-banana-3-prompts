@@ -1,6 +1,6 @@
 # Vertical Portrait Cute Young Female Sleek Bob
 
-<img src="../assets/previews/nb-vertical-portrait-cute-young-female-sleek-bob.webp" alt="Vertical Portrait Cute Young Female Sleek Bob" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-vertical-portrait-cute-young-female-sleek-bob.webp" alt="Vertical Portrait Cute Young Female Sleek Bob" width="720" />
 
 ## Metadata
 
