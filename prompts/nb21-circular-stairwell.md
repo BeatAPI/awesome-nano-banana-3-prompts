@@ -2,15 +2,15 @@
 
 > 黑白粗野主义圆形楼梯间人像
 
-<a href="https://cdn.beatapi.io/model-pages/6f971eab4aaee0cd7fd76f988c58f0da8bc7cc91d48efc7b3a4617055cd60b7d.webp"><img src="https://cdn.beatapi.io/model-pages/6f971eab4aaee0cd7fd76f988c58f0da8bc7cc91d48efc7b3a4617055cd60b7d.webp" alt="Circular concrete stairwell portrait" width="720" /></a>
+<img src="../assets/previews/nb21-circular-stairwell.webp" alt="Circular concrete stairwell portrait" width="720" />
 
 ## Metadata
 
 - **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
 - **Category:** Editorial & Photography
 - **Model / Baseline:** Nano Banana 2.1 Baseline
-- **Tags:** portrait, bw, architecture
-- **Creator:** [@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2107688620081738000)
+- **Tags:** portrait, bw
+- **Creator Credit:** @ChillaiKalan__
 
 ## Prompt
 
@@ -20,4 +20,4 @@ Black and white fine-art architectural portrait photography, vertical 4:5 portra
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

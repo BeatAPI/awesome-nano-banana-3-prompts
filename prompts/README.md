@@ -1,33 +1,66 @@
-# All 27 Prompts — Awesome Nano Banana 3 Prompts (Nano Banana Pro 2 / Paper-Volcano)
+# All 60 Prompts — Awesome Nano Banana 3 Prompts (Nano Banana Pro 2 / Paper-Volcano)
 
 Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Back to README](../README.md)
 
-| # | Title | Category | Model / Baseline | Source | File |
+| # | Title | Category | Model / Baseline | Creator Credit | File |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Yellow staircase and emerald dress | Editorial & Photography | Nano Banana 2.1 Baseline | [Google DeepMind](https://deepmind.google/models/gemini-image/flash/#caption-10f88f33-6bf4-4a23-bc28-4c45e05ee853) | [Prompt](./nb21-yellow-staircase.md) |
-| 2 | Circular concrete stairwell portrait | Editorial & Photography | Nano Banana 2.1 Baseline | [@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2107688620081738000) | [Prompt](./nb21-circular-stairwell.md) |
-| 3 | Chiaroscuro cinematic close-up portrait | Portrait | Nano Banana 2.1 Baseline | [@rovvmut_](https://x.com/rovvmut_/status/2107691827323392159) | [Prompt](./nb21-2107691827323392159.md) |
-| 4 | Hibiscus vintage-film portrait (+ negative) | Portrait | Nano Banana 2.1 Baseline | [@ZaraIrahh](https://x.com/ZaraIrahh/status/2107705937012142393) | [Prompt](./nb21-2107705937012142393.md) |
-| 5 | iPhone flash candid: tying messy ponytail | Portrait | Nano Banana 2.1 Baseline | [@MahiraEhan](https://x.com/MahiraEhan/status/2107702956258685009) | [Prompt](./nb21-2107702956258685009.md) |
-| 6 | iPhone close-up: beanie, sunglasses, puffer | Portrait | Nano Banana 2.1 Baseline | [@weiinberg](https://x.com/weiinberg/status/2107694579764113701) | [Prompt](./nb21-2107694579764113701.md) |
-| 7 | iPhone-like photoreal portrait vs GPT Image 2.5 | Portrait | Nano Banana 2.1 Baseline | [@Yuupapa_free](https://x.com/Yuupapa_free/status/2107644949730869493) | [Prompt](./nb21-2107644949730869493.md) |
-| 8 | Dual-reference character blend (photo × 2D) | Portrait | Nano Banana 2.1 Baseline | [@AhazeiAI](https://x.com/AhazeiAI/status/2107222518667137248) | [Prompt](./nb21-2107222518667137248.md) |
-| 9 | 1960s fashion editorial in a vintage car mirror | Portrait | Nano Banana 2.1 Baseline | [@mehvishs25](https://x.com/mehvishs25/status/2107858748882690121) | [Prompt](./nb21-2107858748882690121.md) |
-| 10 | ABC of Jobs illustrated poster | Typography, Posters & Infographics | Nano Banana Pro Baseline | [@LamarMandrews](https://x.com/LamarMandrews/status/1998460480852291892) | [Prompt](./nbpro-abc-of-jobs.md) |
-| 11 | Deconstructed Ayam Geprek food infographic | Typography, Posters & Infographics | Nano Banana Pro Baseline | [@woleswoosh](https://x.com/woleswoosh/status/1994773362875535462) | [Prompt](./nbpro-ayam-geprek.md) |
-| 12 | Xiaohongshu poster with web search, 3:4 | Text-Design | Nano Banana 2.1 Baseline | [@nicekate8888](https://x.com/nicekate8888/status/2107507607183478923) | [Prompt](./nb21-2107507607183478923.md) |
-| 13 | Wang Xizhi writing his masterpiece | Text-Design | Nano Banana 2.1 Baseline | [@wshuyi](https://x.com/wshuyi/status/2107678239158309266) | [Prompt](./nb21-2107678239158309266.md) |
-| 14 | CJK ad text: 2.0 vs 2.1 | Text-Design | Nano Banana 2.1 Baseline | [@sui1723](https://x.com/sui1723/status/2107677832621314458) | [Prompt](./nb21-2107677832621314458.md) |
-| 15 | Lilim Lily Super Famicom game poster | Text-Design | Nano Banana 2.1 Baseline | [@EvoLinkAi](https://x.com/EvoLinkAi/status/2107659940936483064) | [Prompt](./nb21-2107659940936483064.md) |
-| 16 | Viennese café brass clock reading 4:37 | Product & Precision Detail | Nano Banana 2.1 Baseline | [@EmilioSchwaiger](https://x.com/EmilioSchwaiger/status/2107916406498984411) | [Prompt](./nb21-vienna-clock.md) |
-| 17 | UGC bag photo vs GPT Image 2.5 | Product | Nano Banana 2.1 Baseline | [@modisulak](https://x.com/modisulak/status/2107232476905291892) | [Prompt](./nb21-2107232476905291892.md) |
-| 18 | Favourite movie collage, end to start | Other | Nano Banana 2.1 Baseline | [@chetaslua](https://x.com/chetaslua/status/2107213481200292077) | [Prompt](./nb21-2107213481200292077.md) |
-| 19 | 3 centaurs doing backflips | Other | Nano Banana 2.1 Baseline | [@HarshithLucky3](https://x.com/HarshithLucky3/status/2107215302320947424) | [Prompt](./nb21-2107215302320947424.md) |
-| 20 | Asked for a MacBook, got a banana | Other | Nano Banana 2.1 Baseline | [@SahilPanhotra](https://x.com/SahilPanhotra/status/2107505017905467481) | [Prompt](./nb21-2107505017905467481.md) |
-| 21 | Favourite movie collage end→start (Chinese prompt) | Other | Nano Banana 2.1 Baseline | [@xiax0603](https://x.com/xiax0603/status/2107215658031439963) | [Prompt](./nb21-2107215658031439963.md) |
-| 22 | Chessboard shadows as city skyline: 2 Lite vs 2.1 | Compare | Nano Banana 2.1 Baseline | [@EmilioSchwaiger](https://x.com/EmilioSchwaiger/status/2107699973869494754) | [Prompt](./nb21-2107699973869494754.md) |
-| 23 | Hollywood sci-fi OTS still: multi-model same prompt | Compare | Nano Banana 2.1 Baseline | [@Gertywood5](https://x.com/Gertywood5/status/2107715555411247528) | [Prompt](./nb21-2107715555411247528.md) |
-| 24 | Cinematic corporate executive portrait template | Portrait | Nano Banana 2.1 Baseline | [@westkast](https://x.com/westkast/status/2107911336298500547) | [Prompt](./nb21-2107911336298500547.md) |
-| 25 | Curly-haired bearded man, cinematic blue-orange portrait | Portrait | Nano Banana 2.1 Baseline | [@iamsofiaijaz](https://x.com/iamsofiaijaz/status/2108033000432906246) | [Prompt](./nb21-2108033000432906246.md) |
-| 26 | Flow lifestyle photo series, Japanese film snapshot | Portrait | Nano Banana 2.1 Baseline | [@Tomw852](https://x.com/Tomw852/status/2108357829153132776) | [Prompt](./nb21-2108357829153132776.md) |
-| 27 | Extreme beauty macro close-up (author replies 1/2+2/2) | Portrait | Nano Banana 2.1 Baseline | [@nb28511](https://x.com/nb28511/status/2108345567810338821) | [Prompt](./nb21-2108345567810338821.md) |
+| 1 | Yellow staircase and emerald dress | Editorial & Photography | Nano Banana 2.1 Baseline | Google DeepMind | [Prompt](./nb21-yellow-staircase.md) |
+| 2 | Circular concrete stairwell portrait | Editorial & Photography | Nano Banana 2.1 Baseline | @ChillaiKalan__ | [Prompt](./nb21-circular-stairwell.md) |
+| 3 | Viennese café brass clock reading 4:37 | Product & Precision Detail | Nano Banana 2.1 Baseline | @EmilioSchwaiger | [Prompt](./nb21-vienna-clock.md) |
+| 4 | ABC of Jobs illustrated poster | Typography, Posters & Infographics | Nano Banana Pro Baseline | @LamarMandrews | [Prompt](./nbpro-abc-of-jobs.md) |
+| 5 | Deconstructed Ayam Geprek infographic | Typography, Posters & Infographics | Nano Banana Pro Baseline | @woleswoosh | [Prompt](./nbpro-ayam-geprek.md) |
+| 6 | Scene Setting Minimalist High Fashion Studio Portrait | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @GlenaJenne | [Prompt](./nb-scene-setting-minimalist-high-fashion-studio-portrait.md) |
+| 7 | Scene Setting Elegant Vintage Inspired Indoor Fashion | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @GlenaJenne | [Prompt](./nb-scene-setting-elegant-vintage-inspired-indoor-fashion.md) |
+| 8 | Take Still Shots Both Main Characters Woman | Editorial & Photography | Nano Banana Pro / 2 Baseline | @Framer_X | [Prompt](./nb-take-still-shots-both-main-characters-woman.md) |
+| 9 | 4K Raw Hd Photograph Sydney Sweeney Long | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @Ankit_patel211 | [Prompt](./nb-4k-raw-hd-photograph-sydney-sweeney-long.md) |
+| 10 | 4K Raw Hd Photograph Devoid All Background | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @KeorUnreal | [Prompt](./nb-4k-raw-hd-photograph-devoid-all-background.md) |
+| 11 | Core Concept Streetwear Product Catalog Layout Showcasing | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @7FadedMoons | [Prompt](./nb-core-concept-streetwear-product-catalog-layout-showcasing.md) |
+| 12 | Dont Sleep This Make Yours Now Prompt | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @NattyWindstorm | [Prompt](./nb-dont-sleep-this-make-yours-now-prompt.md) |
+| 13 | Ultra Realistic Luxury Lifestyle Portrait Beautiful Young | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @Document195 | [Prompt](./nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.md) |
+| 14 | Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @frametheory058 | [Prompt](./nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.md) |
+| 15 | Ultra Realistic Gothic Luxury Birthday Portrait Beautiful | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @mizq06 | [Prompt](./nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.md) |
+| 16 | Preserve As Much My Image As Possible | Editorial & Photography | Nano Banana Pro / 2 Baseline | @michaelrabone | [Prompt](./nb-preserve-as-much-my-image-as-possible.md) |
+| 17 | Shot Type 4 Panel Photobooth Strip Layout | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @ZaraIrahh | [Prompt](./nb-shot-type-4-panel-photobooth-strip-layout.md) |
+| 18 | Core Content Main Description Young Woman Blonde | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @NameIsSudee | [Prompt](./nb-core-content-main-description-young-woman-blonde.md) |
+| 19 | Professional Fashion Design Sketch Tech Pack Layout | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @Minahil42298354 | [Prompt](./nb-professional-fashion-design-sketch-tech-pack-layout.md) |
+| 20 | Handsome Young Adult Male Exudes Carefree Summer | Typography, Posters & Infographics | Nano Banana Pro / 2 Baseline | @pictsbyai | [Prompt](./nb-handsome-young-adult-male-exudes-carefree-summer.md) |
+| 21 | Upload Your Reference Image Write This Use | Editorial & Photography | Nano Banana Pro / 2 Baseline | @Ozayrr_irl | [Prompt](./nb-upload-your-reference-image-write-this-use.md) |
+| 22 | Celebrity Profile Identity Name Caylee Cowan Birth | Product & Commercial | Nano Banana Pro / 2 Baseline | @Anayaa026 | [Prompt](./nb-celebrity-profile-identity-name-caylee-cowan-birth.md) |
+| 23 | Higgsfield Let Claude Create You Prompt Post | Creative & Illustration | Nano Banana Pro / 2 Baseline | @romanthered_ | [Prompt](./nb-higgsfield-let-claude-create-you-prompt-post.md) |
+| 24 | This Is Glamorous Vintage Pin Up Style | Product & Commercial | Nano Banana Pro / 2 Baseline | @KeorUnreal | [Prompt](./nb-this-is-glamorous-vintage-pin-up-style.md) |
+| 25 | Vertical Portrait Cute Young Female Sleek Bob | Editorial & Photography | Nano Banana Pro / 2 Baseline | @Minahil42298354 | [Prompt](./nb-vertical-portrait-cute-young-female-sleek-bob.md) |
+| 26 | Make Photo Without Editing Portrait Face Realistic | Product & Commercial | Nano Banana Pro / 2 Baseline | @AiwithLariab | [Prompt](./nb-make-photo-without-editing-portrait-face-realistic.md) |
+| 27 | Girl Sitting Behind Transparent Crystal Chessboard Knocking | Editorial & Photography | Nano Banana Pro / 2 Baseline | @SakiH_AI | [Prompt](./nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.md) |
+| 28 | Subject Young Woman Dark Bob Gold Necklace | Editorial & Photography | Nano Banana Pro / 2 Baseline | @_Shadow__byte_ | [Prompt](./nb-subject-young-woman-dark-bob-gold-necklace.md) |
+| 29 | Cinematic Moody Portrait Young Woman Long Dark | Editorial & Photography | Nano Banana Pro / 2 Baseline | @Minahil42298354 | [Prompt](./nb-cinematic-moody-portrait-young-woman-long-dark.md) |
+| 30 | Use Exact Face Facial Identity Facial Geometry | Editorial & Photography | Nano Banana Pro / 2 Baseline | @asheem01 | [Prompt](./nb-use-exact-face-facial-identity-facial-geometry.md) |
+| 31 | Photo Type Retro Studio Editorial Vintage Doll | Product & Commercial | Nano Banana Pro / 2 Baseline | @GlenaJenne | [Prompt](./nb-photo-type-retro-studio-editorial-vintage-doll.md) |
+| 32 | Photo Type Studio Editorial Soft Pastel Minimal | Editorial & Photography | Nano Banana Pro / 2 Baseline | @GlenaJenne | [Prompt](./nb-photo-type-studio-editorial-soft-pastel-minimal.md) |
+| 33 | Ultra Realistic Cinematic Shot Stunning East Asian | Editorial & Photography | Nano Banana Pro / 2 Baseline | @Minahil42298354 | [Prompt](./nb-ultra-realistic-cinematic-shot-stunning-east-asian.md) |
+| 34 | Young Woman Long Straight Dark Brown Hair | Editorial & Photography | Nano Banana Pro / 2 Baseline | @RuzainaMeer | [Prompt](./nb-young-woman-long-straight-dark-brown-hair.md) |
+| 35 | Vintage Style Illustration Depicts Surreal Scene Cat | Creative & Illustration | Nano Banana Pro / 2 Baseline | @heathergreen | [Prompt](./nb-vintage-style-illustration-depicts-surreal-scene-cat.md) |
+| 36 | Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses | Editorial & Photography | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.md) |
+| 37 | Nanobanana Org 1433 Stylish Woman Vintage Car Ocean | Product & Commercial | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.md) |
+| 38 | Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic | Editorial & Photography | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.md) |
+| 39 | Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting | Creative & Illustration | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.md) |
+| 40 | Nanobanana Org 1412 Quantum Mechanics Concepts Diorama | Editorial & Photography | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.md) |
+| 41 | Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway | Product & Commercial | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.md) |
+| 42 | Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style | Creative & Illustration | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.md) |
+| 43 | Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders | Creative & Illustration | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.md) |
+| 44 | Nanobanana Org 1377 Academic Silence Manga Title | Editorial & Photography | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1377-academic-silence-manga-title.md) |
+| 45 | Nanobanana Org 1356 Stylized Caricature Portrait Y2K Outfit | Editorial & Photography | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.md) |
+| 46 | Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture | Creative & Illustration | Nano Banana Pro / 2 Baseline | @nanobanana.org | [Prompt](./nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.md) |
+| 47 | Cinematic Ultra Realistic Sunset Scene Overlooking Glowing | Product & Commercial | Nano Banana Pro / 2 Baseline | @iamahmedfaraz66 | [Prompt](./nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.md) |
+| 48 | Amateur Close Up Subtle Blurry Selfie Delicious | Creative & Illustration | Nano Banana Pro / 2 Baseline | @KeorUnreal | [Prompt](./nb-amateur-close-up-subtle-blurry-selfie-delicious.md) |
+| 49 | Fast Paced Cinematic Commercial Opens Inside Glowing | Product & Commercial | Nano Banana Pro / 2 Baseline | @UrMeer289 | [Prompt](./nb-fast-paced-cinematic-commercial-opens-inside-glowing.md) |
+| 50 | Four Image Series Featuring Sweaty Woman Exercising | Product & Commercial | Nano Banana Pro / 2 Baseline | @Minahil42298354 | [Prompt](./nb-four-image-series-featuring-sweaty-woman-exercising.md) |
+| 51 | Confident Young Adult Male Sits Relaxed Right | Product & Commercial | Nano Banana Pro / 2 Baseline | @pictsbyai | [Prompt](./nb-confident-young-adult-male-sits-relaxed-right.md) |
+| 52 | Young Girl Blue Hair Distressed Expression Stands | Creative & Illustration | Nano Banana Pro / 2 Baseline | @heathergreen | [Prompt](./nb-young-girl-blue-hair-distressed-expression-stands.md) |
+| 53 | Youmind 22035 Youmind 22035 | Creative & Illustration | Nano Banana Pro / 2 Baseline | @NOBU79834619 | [Prompt](./nb-youmind-22035-youmind-22035.md) |
+| 54 | Youmind 22034 Youmind 22034 | Creative & Illustration | Nano Banana Pro / 2 Baseline | @NOBU79834619 | [Prompt](./nb-youmind-22034-youmind-22034.md) |
+| 55 | Youmind 22032 Youmind 22032 | Creative & Illustration | Nano Banana Pro / 2 Baseline | @NOBU79834619 | [Prompt](./nb-youmind-22032-youmind-22032.md) |
+| 56 | Amateur Subtle Blurry Selfie Delicious Stunning Italian | Creative & Illustration | Nano Banana Pro / 2 Baseline | @KeorUnreal | [Prompt](./nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.md) |
+| 57 | White T Shirt Mockup Is Displayed Hanger | Product & Commercial | Nano Banana Pro / 2 Baseline | @heathergreen | [Prompt](./nb-white-t-shirt-mockup-is-displayed-hanger.md) |
+| 58 | Stunning American Air Hostess Sharp Beautiful Facial | Product & Commercial | Nano Banana Pro / 2 Baseline | @KeorUnreal | [Prompt](./nb-stunning-american-air-hostess-sharp-beautiful-facial.md) |
+| 59 | Medium Shot Stylish Young Woman Blonde Hair | Product & Commercial | Nano Banana Pro / 2 Baseline | @Liperoo | [Prompt](./nb-medium-shot-stylish-young-woman-blonde-hair.md) |
+| 60 | Create Ultra Realistic Luxury Pink Balletcore Editorial | Product & Commercial | Nano Banana Pro / 2 Baseline | @astronomerozge1 | [Prompt](./nb-create-ultra-realistic-luxury-pink-balletcore-editorial.md) |

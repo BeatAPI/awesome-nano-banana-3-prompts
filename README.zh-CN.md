@@ -8,10 +8,10 @@
 
 由 [BeatAPI](https://beatapi.io) 维护的 Google 下一代生图模型 **Nano Banana 3 / Nano Banana Pro 2**（内部代号 `Gempix 3 Pro` / `paper-volcano`）提示词追踪与 **Nano Banana 2.1 / Pro** 核验基线画廊。
 
-**[BeatAPI Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[BeatAPI Nano Banana Pro API](https://beatapi.io/zh/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[JSON 数据源](./data/cases.json)** · **[投稿提示词](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/issues/new?template=prompt.yml)**
+**60 条自托管精选案例** · **[BeatAPI Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[BeatAPI Nano Banana Pro API](https://beatapi.io/zh/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[JSON 数据源](./data/cases.json)** · **[投稿提示词](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/issues/new?template=prompt.yml)**
 
 > **预发布追踪中 · 已捕获 Google Cloud / Flow 代号 `paper-volcano` 与 `Gempix 3 Pro`**
-> 追踪源在 2026 年 10 月捕获 Google 底层字符串 **`Gempix 3 Pro`**，11 月 17–20 日又在 Google Cloud 与 Google Flow 捕获代号 **`paper-volcano`**。Google 尚未官宣最终商用名（可能是 **Nano Banana 3** 或 **Nano Banana Pro 2**），本库同时覆盖全部关键词。下方案例均如实标注为 **Nano Banana 2.1 / Pro 基线**，新模型上线当天直接做同 Prompt 实测对比。
+> 追踪源在 2026 年 10 月捕获 Google 底层字符串 **`Gempix 3 Pro`**，11 月 17–20 日又在 Google Cloud 与 Google Flow 捕获代号 **`paper-volcano`**。下方 60 条图例与提示词全部自托管于本仓库，并如实标注为 **Nano Banana 2.1 / Pro 基线**，无任何第三方外链。
 
 ## Nano Banana 3 / Pro 2 泄露与发布追踪
 
@@ -23,10 +23,11 @@
 
 ## 目录
 
-- [时尚人像与摄影](#) (13)
-- [排版、海报与信息图](#) (6)
-- [产品、电商与高精度细节](#) (2)
-- [插画、对比测试与创意工作流](#) (6)
+- [时尚人像与摄影](#) (18)
+- [排版、海报与信息图](#) (15)
+- [产品、电商与高精度细节](#) (15)
+- [插画、对比测试与创意工作流](#) (12)
+- [查看全部提示词索引表](./prompts/README.md) (60)
 - [如何使用提示词](#)
 - [BeatAPI 预占位与常青开源矩阵](#beatapi)
 - [版权与署名说明](#)
@@ -36,67 +37,87 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://cdn.beatapi.io/model-pages/1ae2d8135294c289cc9c57847c37b32ac3f184adfca1fb376e6a86c34cea195b.webp"><img src="https://cdn.beatapi.io/model-pages/1ae2d8135294c289cc9c57847c37b32ac3f184adfca1fb376e6a86c34cea195b.webp" alt="芥末黄楼梯与祖母绿连衣裙电影剧照" width="100%"></a><br><a href="./prompts/nb21-yellow-staircase.md"><strong>芥末黄楼梯与祖母绿连衣裙电影剧照</strong></a><br>
-<a href="https://deepmind.google/models/gemini-image/flash/#caption-10f88f33-6bf4-4a23-bc28-4c45e05ee853">Google DeepMind</a> · <a href="./prompts/nb21-yellow-staircase.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · text-to-image · cinematic</sub>
+<a href="./prompts/nb21-yellow-staircase.md"><img src="./assets/previews/nb21-yellow-staircase.webp" alt="芥末黄楼梯与祖母绿连衣裙电影剧照" width="100%"></a><br><a href="./prompts/nb21-yellow-staircase.md"><strong>芥末黄楼梯与祖母绿连衣裙电影剧照</strong></a><br>
+Google DeepMind · <a href="./prompts/nb21-yellow-staircase.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · cinematic · color-clash</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://cdn.beatapi.io/model-pages/6f971eab4aaee0cd7fd76f988c58f0da8bc7cc91d48efc7b3a4617055cd60b7d.webp"><img src="https://cdn.beatapi.io/model-pages/6f971eab4aaee0cd7fd76f988c58f0da8bc7cc91d48efc7b3a4617055cd60b7d.webp" alt="黑白粗野主义圆形楼梯间人像" width="100%"></a><br><a href="./prompts/nb21-circular-stairwell.md"><strong>黑白粗野主义圆形楼梯间人像</strong></a><br>
-<a href="https://x.com/ChillaiKalan__/status/2107688620081738000">@ChillaiKalan__</a> · <a href="./prompts/nb21-circular-stairwell.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait · bw</sub>
+<a href="./prompts/nb21-circular-stairwell.md"><img src="./assets/previews/nb21-circular-stairwell.webp" alt="黑白粗野主义圆形楼梯间人像" width="100%"></a><br><a href="./prompts/nb21-circular-stairwell.md"><strong>黑白粗野主义圆形楼梯间人像</strong></a><br>
+@ChillaiKalan__ · <a href="./prompts/nb21-circular-stairwell.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait · bw</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUAGifZbEAA3bQx.jpg"><img src="https://pbs.twimg.com/media/HUAGifZbEAA3bQx.jpg" alt="明暗对照法电影感特写人像" width="100%"></a><br><a href="./prompts/nb21-2107691827323392159.md"><strong>明暗对照法电影感特写人像</strong></a><br>
-<a href="https://x.com/rovvmut_/status/2107691827323392159">@rovvmut_</a> · <a href="./prompts/nb21-2107691827323392159.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-take-still-shots-both-main-characters-woman.md"><img src="./assets/previews/nb-take-still-shots-both-main-characters-woman.webp" alt="Take Still Shots Both Main Characters Woman" width="100%"></a><br><a href="./prompts/nb-take-still-shots-both-main-characters-woman.md"><strong>Take Still Shots Both Main Characters Woman</strong></a><br>
+@Framer_X · <a href="./prompts/nb-take-still-shots-both-main-characters-woman.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUARS5SasAAi6h-.jpg"><img src="https://pbs.twimg.com/media/HUARS5SasAAi6h-.jpg" alt="扶桑花丛中的胶片风人像（含负面提示）" width="100%"></a><br><a href="./prompts/nb21-2107705937012142393.md"><strong>扶桑花丛中的胶片风人像（含负面提示）</strong></a><br>
-<a href="https://x.com/ZaraIrahh/status/2107705937012142393">@ZaraIrahh</a> · <a href="./prompts/nb21-2107705937012142393.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-preserve-as-much-my-image-as-possible.md"><img src="./assets/previews/nb-preserve-as-much-my-image-as-possible.webp" alt="Preserve As Much My Image As Possible" width="100%"></a><br><a href="./prompts/nb-preserve-as-much-my-image-as-possible.md"><strong>Preserve As Much My Image As Possible</strong></a><br>
+@michaelrabone · <a href="./prompts/nb-preserve-as-much-my-image-as-possible.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUAQZrha8AAHZkI.jpg"><img src="https://pbs.twimg.com/media/HUAQZrha8AAHZkI.jpg" alt="夜间 iPhone 闪光：扎高马尾的抓拍瞬间" width="100%"></a><br><a href="./prompts/nb21-2107702956258685009.md"><strong>夜间 iPhone 闪光：扎高马尾的抓拍瞬间</strong></a><br>
-<a href="https://x.com/MahiraEhan/status/2107702956258685009">@MahiraEhan</a> · <a href="./prompts/nb21-2107702956258685009.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-upload-your-reference-image-write-this-use.md"><img src="./assets/previews/nb-upload-your-reference-image-write-this-use.webp" alt="Upload Your Reference Image Write This Use" width="100%"></a><br><a href="./prompts/nb-upload-your-reference-image-write-this-use.md"><strong>Upload Your Reference Image Write This Use</strong></a><br>
+@Ozayrr_irl · <a href="./prompts/nb-upload-your-reference-image-write-this-use.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUAI3J4bwAAf8Ma.jpg"><img src="https://pbs.twimg.com/media/HUAI3J4bwAAf8Ma.jpg" alt="iPhone 直出：冷帽墨镜白羽绒服" width="100%"></a><br><a href="./prompts/nb21-2107694579764113701.md"><strong>iPhone 直出：冷帽墨镜白羽绒服</strong></a><br>
-<a href="https://x.com/weiinberg/status/2107694579764113701">@weiinberg</a> · <a href="./prompts/nb21-2107694579764113701.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-vertical-portrait-cute-young-female-sleek-bob.md"><img src="./assets/previews/nb-vertical-portrait-cute-young-female-sleek-bob.webp" alt="Vertical Portrait Cute Young Female Sleek Bob" width="100%"></a><br><a href="./prompts/nb-vertical-portrait-cute-young-female-sleek-bob.md"><strong>Vertical Portrait Cute Young Female Sleek Bob</strong></a><br>
+@Minahil42298354 · <a href="./prompts/nb-vertical-portrait-cute-young-female-sleek-bob.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT_aysJaMAEJ3NC.jpg"><img src="https://pbs.twimg.com/media/HT_aysJaMAEJ3NC.jpg" alt="iPhone 实拍画质人像：vs GPT Image 2.5" width="100%"></a><br><a href="./prompts/nb21-2107644949730869493.md"><strong>iPhone 实拍画质人像：vs GPT Image 2.5</strong></a><br>
-<a href="https://x.com/Yuupapa_free/status/2107644949730869493">@Yuupapa_free</a> · <a href="./prompts/nb21-2107644949730869493.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.md"><img src="./assets/previews/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.webp" alt="Girl Sitting Behind Transparent Crystal Chessboard Knocking" width="100%"></a><br><a href="./prompts/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.md"><strong>Girl Sitting Behind Transparent Crystal Chessboard Knocking</strong></a><br>
+@SakiH_AI · <a href="./prompts/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT5bptxWcAAWtCO.jpg"><img src="https://pbs.twimg.com/media/HT5bptxWcAAWtCO.jpg" alt="双参考人物融合：现实风 × 2D 画风" width="100%"></a><br><a href="./prompts/nb21-2107222518667137248.md"><strong>双参考人物融合：现实风 × 2D 画风</strong></a><br>
-<a href="https://x.com/AhazeiAI/status/2107222518667137248">@AhazeiAI</a> · <a href="./prompts/nb21-2107222518667137248.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-subject-young-woman-dark-bob-gold-necklace.md"><img src="./assets/previews/nb-subject-young-woman-dark-bob-gold-necklace.webp" alt="Subject Young Woman Dark Bob Gold Necklace" width="100%"></a><br><a href="./prompts/nb-subject-young-woman-dark-bob-gold-necklace.md"><strong>Subject Young Woman Dark Bob Gold Necklace</strong></a><br>
+@_Shadow__byte_ · <a href="./prompts/nb-subject-young-woman-dark-bob-gold-necklace.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUCeWsEakAAf3WZ.jpg"><img src="https://pbs.twimg.com/media/HUCeWsEakAAf3WZ.jpg" alt="1960 年代复古时装：车侧后视镜里的全身照" width="100%"></a><br><a href="./prompts/nb21-2107858748882690121.md"><strong>1960 年代复古时装：车侧后视镜里的全身照</strong></a><br>
-<a href="https://x.com/mehvishs25/status/2107858748882690121">@mehvishs25</a> · <a href="./prompts/nb21-2107858748882690121.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-cinematic-moody-portrait-young-woman-long-dark.md"><img src="./assets/previews/nb-cinematic-moody-portrait-young-woman-long-dark.webp" alt="Cinematic Moody Portrait Young Woman Long Dark" width="100%"></a><br><a href="./prompts/nb-cinematic-moody-portrait-young-woman-long-dark.md"><strong>Cinematic Moody Portrait Young Woman Long Dark</strong></a><br>
+@Minahil42298354 · <a href="./prompts/nb-cinematic-moody-portrait-young-woman-long-dark.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUDOMIMWAAAGERY.jpg"><img src="https://pbs.twimg.com/media/HUDOMIMWAAAGERY.jpg" alt="电影感企业高管肖像模板（方括号变量）" width="100%"></a><br><a href="./prompts/nb21-2107911336298500547.md"><strong>电影感企业高管肖像模板（方括号变量）</strong></a><br>
-<a href="https://x.com/westkast/status/2107911336298500547">@westkast</a> · <a href="./prompts/nb21-2107911336298500547.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-use-exact-face-facial-identity-facial-geometry.md"><img src="./assets/previews/nb-use-exact-face-facial-identity-facial-geometry.webp" alt="Use Exact Face Facial Identity Facial Geometry" width="100%"></a><br><a href="./prompts/nb-use-exact-face-facial-identity-facial-geometry.md"><strong>Use Exact Face Facial Identity Facial Geometry</strong></a><br>
+@asheem01 · <a href="./prompts/nb-use-exact-face-facial-identity-facial-geometry.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUE81d-bAAAFoI0.jpg"><img src="https://pbs.twimg.com/media/HUE81d-bAAAFoI0.jpg" alt="卷发络腮胡男士：蓝橙电影感肖像" width="100%"></a><br><a href="./prompts/nb21-2108033000432906246.md"><strong>卷发络腮胡男士：蓝橙电影感肖像</strong></a><br>
-<a href="https://x.com/iamsofiaijaz/status/2108033000432906246">@iamsofiaijaz</a> · <a href="./prompts/nb21-2108033000432906246.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-photo-type-studio-editorial-soft-pastel-minimal.md"><img src="./assets/previews/nb-photo-type-studio-editorial-soft-pastel-minimal.webp" alt="Photo Type Studio Editorial Soft Pastel Minimal" width="100%"></a><br><a href="./prompts/nb-photo-type-studio-editorial-soft-pastel-minimal.md"><strong>Photo Type Studio Editorial Soft Pastel Minimal</strong></a><br>
+@GlenaJenne · <a href="./prompts/nb-photo-type-studio-editorial-soft-pastel-minimal.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg"><img src="https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg" alt="Flow 日常生活写真：日系胶片青春系列" width="100%"></a><br><a href="./prompts/nb21-2108357829153132776.md"><strong>Flow 日常生活写真：日系胶片青春系列</strong></a><br>
-<a href="https://x.com/Tomw852/status/2108357829153132776">@Tomw852</a> · <a href="./prompts/nb21-2108357829153132776.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-ultra-realistic-cinematic-shot-stunning-east-asian.md"><img src="./assets/previews/nb-ultra-realistic-cinematic-shot-stunning-east-asian.webp" alt="Ultra Realistic Cinematic Shot Stunning East Asian" width="100%"></a><br><a href="./prompts/nb-ultra-realistic-cinematic-shot-stunning-east-asian.md"><strong>Ultra Realistic Cinematic Shot Stunning East Asian</strong></a><br>
+@Minahil42298354 · <a href="./prompts/nb-ultra-realistic-cinematic-shot-stunning-east-asian.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUJZGgSbUAAmvp8.jpg"><img src="https://pbs.twimg.com/media/HUJZGgSbUAAmvp8.jpg" alt="极致美妆微距特写（作者回复 1/2+2/2）" width="100%"></a><br><a href="./prompts/nb21-2108345567810338821.md"><strong>极致美妆微距特写（作者回复 1/2+2/2）</strong></a><br>
-<a href="https://x.com/nb28511/status/2108345567810338821">@nb28511</a> · <a href="./prompts/nb21-2108345567810338821.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · portrait</sub>
+<a href="./prompts/nb-young-woman-long-straight-dark-brown-hair.md"><img src="./assets/previews/nb-young-woman-long-straight-dark-brown-hair.webp" alt="Young Woman Long Straight Dark Brown Hair" width="100%"></a><br><a href="./prompts/nb-young-woman-long-straight-dark-brown-hair.md"><strong>Young Woman Long Straight Dark Brown Hair</strong></a><br>
+@RuzainaMeer · <a href="./prompts/nb-young-woman-long-straight-dark-brown-hair.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.md"><img src="./assets/previews/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.webp" alt="Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.md"><strong>Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.md"><img src="./assets/previews/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.webp" alt="Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.md"><strong>Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.md"><img src="./assets/previews/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.webp" alt="Nanobanana Org 1412 Quantum Mechanics Concepts Diorama" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.md"><strong>Nanobanana Org 1412 Quantum Mechanics Concepts Diorama</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1377-academic-silence-manga-title.md"><img src="./assets/previews/nb-nanobanana-org-1377-academic-silence-manga-title.webp" alt="Nanobanana Org 1377 Academic Silence Manga Title" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1377-academic-silence-manga-title.md"><strong>Nanobanana Org 1377 Academic Silence Manga Title</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1377-academic-silence-manga-title.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.md"><img src="./assets/previews/nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.webp" alt="Nanobanana Org 1356 Stylized Caricature Portrait Y2K Outfit" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.md"><strong>Nanobanana Org 1356 Stylized Caricature Portrait Y2K Outfit</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · editorial · self-hosted</sub>
+</td>
 </tr>
 </table>
 
@@ -105,30 +126,72 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://cdn.beatapi.io/model-pages/26c90e70653692466ae703c1fc7daebe17108ee0b126aa02caf8b954360e1c1d.webp"><img src="https://cdn.beatapi.io/model-pages/26c90e70653692466ae703c1fc7daebe17108ee0b126aa02caf8b954360e1c1d.webp" alt="A–Z 职业字母表儿童插画海报" width="100%"></a><br><a href="./prompts/nbpro-abc-of-jobs.md"><strong>A–Z 职业字母表儿童插画海报</strong></a><br>
-<a href="https://x.com/LamarMandrews/status/1998460480852291892">@LamarMandrews</a> · <a href="./prompts/nbpro-abc-of-jobs.md">完整提示词</a><br><sub>Nano Banana Pro Baseline · poster · typography</sub>
+<a href="./prompts/nbpro-abc-of-jobs.md"><img src="./assets/previews/nbpro-abc-of-jobs.webp" alt="A–Z 职业字母表儿童插画海报" width="100%"></a><br><a href="./prompts/nbpro-abc-of-jobs.md"><strong>A–Z 职业字母表儿童插画海报</strong></a><br>
+@LamarMandrews · <a href="./prompts/nbpro-abc-of-jobs.md">完整提示词</a><br><sub>Nano Banana Pro Baseline · poster · typography</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://cdn.beatapi.io/model-pages/6ef50a15eef5f13808dbcda94f025afa6e6acfd3827f44065b685eac7b0d8cba.webp"><img src="https://cdn.beatapi.io/model-pages/6ef50a15eef5f13808dbcda94f025afa6e6acfd3827f44065b685eac7b0d8cba.webp" alt="印尼脆皮炸鸡分层解构信息图" width="100%"></a><br><a href="./prompts/nbpro-ayam-geprek.md"><strong>印尼脆皮炸鸡分层解构信息图</strong></a><br>
-<a href="https://x.com/woleswoosh/status/1994773362875535462">@woleswoosh</a> · <a href="./prompts/nbpro-ayam-geprek.md">完整提示词</a><br><sub>Nano Banana Pro Baseline · infographic · food</sub>
+<a href="./prompts/nbpro-ayam-geprek.md"><img src="./assets/previews/nbpro-ayam-geprek.webp" alt="印尼脆皮炸鸡分层解构信息图" width="100%"></a><br><a href="./prompts/nbpro-ayam-geprek.md"><strong>印尼脆皮炸鸡分层解构信息图</strong></a><br>
+@woleswoosh · <a href="./prompts/nbpro-ayam-geprek.md">完整提示词</a><br><sub>Nano Banana Pro Baseline · infographic · food</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT9em-zaYAApkoU.jpg"><img src="https://pbs.twimg.com/media/HT9em-zaYAApkoU.jpg" alt="小红书海报：联网搜索 + 3:4" width="100%"></a><br><a href="./prompts/nb21-2107507607183478923.md"><strong>小红书海报：联网搜索 + 3:4</strong></a><br>
-<a href="https://x.com/nicekate8888/status/2107507607183478923">@nicekate8888</a> · <a href="./prompts/nb21-2107507607183478923.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · text-design</sub>
+<a href="./prompts/nb-scene-setting-minimalist-high-fashion-studio-portrait.md"><img src="./assets/previews/nb-scene-setting-minimalist-high-fashion-studio-portrait.webp" alt="Scene Setting Minimalist High Fashion Studio Portrait" width="100%"></a><br><a href="./prompts/nb-scene-setting-minimalist-high-fashion-studio-portrait.md"><strong>Scene Setting Minimalist High Fashion Studio Portrait</strong></a><br>
+@GlenaJenne · <a href="./prompts/nb-scene-setting-minimalist-high-fashion-studio-portrait.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT_6KsHbYAAcgc0.jpg"><img src="https://pbs.twimg.com/media/HT_6KsHbYAAcgc0.jpg" alt="王羲之正在写传世名作" width="100%"></a><br><a href="./prompts/nb21-2107678239158309266.md"><strong>王羲之正在写传世名作</strong></a><br>
-<a href="https://x.com/wshuyi/status/2107678239158309266">@wshuyi</a> · <a href="./prompts/nb21-2107678239158309266.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · text-design</sub>
+<a href="./prompts/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.md"><img src="./assets/previews/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.webp" alt="Scene Setting Elegant Vintage Inspired Indoor Fashion" width="100%"></a><br><a href="./prompts/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.md"><strong>Scene Setting Elegant Vintage Inspired Indoor Fashion</strong></a><br>
+@GlenaJenne · <a href="./prompts/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT_4ma1aYAI3Cdi.jpg"><img src="https://pbs.twimg.com/media/HT_4ma1aYAI3Cdi.jpg" alt="中文广告字：2.0 vs 2.1（深夜食堂等）" width="100%"></a><br><a href="./prompts/nb21-2107677832621314458.md"><strong>中文广告字：2.0 vs 2.1（深夜食堂等）</strong></a><br>
-<a href="https://x.com/sui1723/status/2107677832621314458">@sui1723</a> · <a href="./prompts/nb21-2107677832621314458.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · text-design</sub>
+<a href="./prompts/nb-4k-raw-hd-photograph-sydney-sweeney-long.md"><img src="./assets/previews/nb-4k-raw-hd-photograph-sydney-sweeney-long.webp" alt="4K Raw Hd Photograph Sydney Sweeney Long" width="100%"></a><br><a href="./prompts/nb-4k-raw-hd-photograph-sydney-sweeney-long.md"><strong>4K Raw Hd Photograph Sydney Sweeney Long</strong></a><br>
+@Ankit_patel211 · <a href="./prompts/nb-4k-raw-hd-photograph-sydney-sweeney-long.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT_piF0WgAA0V2k.jpg"><img src="https://pbs.twimg.com/media/HT_piF0WgAA0V2k.jpg" alt="小悪魔リリィ：SFC 游戏海报" width="100%"></a><br><a href="./prompts/nb21-2107659940936483064.md"><strong>小悪魔リリィ：SFC 游戏海报</strong></a><br>
-<a href="https://x.com/EvoLinkAi/status/2107659940936483064">@EvoLinkAi</a> · <a href="./prompts/nb21-2107659940936483064.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · text-design</sub>
+<a href="./prompts/nb-4k-raw-hd-photograph-devoid-all-background.md"><img src="./assets/previews/nb-4k-raw-hd-photograph-devoid-all-background.webp" alt="4K Raw Hd Photograph Devoid All Background" width="100%"></a><br><a href="./prompts/nb-4k-raw-hd-photograph-devoid-all-background.md"><strong>4K Raw Hd Photograph Devoid All Background</strong></a><br>
+@KeorUnreal · <a href="./prompts/nb-4k-raw-hd-photograph-devoid-all-background.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-core-concept-streetwear-product-catalog-layout-showcasing.md"><img src="./assets/previews/nb-core-concept-streetwear-product-catalog-layout-showcasing.webp" alt="Core Concept Streetwear Product Catalog Layout Showcasing" width="100%"></a><br><a href="./prompts/nb-core-concept-streetwear-product-catalog-layout-showcasing.md"><strong>Core Concept Streetwear Product Catalog Layout Showcasing</strong></a><br>
+@7FadedMoons · <a href="./prompts/nb-core-concept-streetwear-product-catalog-layout-showcasing.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-dont-sleep-this-make-yours-now-prompt.md"><img src="./assets/previews/nb-dont-sleep-this-make-yours-now-prompt.webp" alt="Dont Sleep This Make Yours Now Prompt" width="100%"></a><br><a href="./prompts/nb-dont-sleep-this-make-yours-now-prompt.md"><strong>Dont Sleep This Make Yours Now Prompt</strong></a><br>
+@NattyWindstorm · <a href="./prompts/nb-dont-sleep-this-make-yours-now-prompt.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.md"><img src="./assets/previews/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.webp" alt="Ultra Realistic Luxury Lifestyle Portrait Beautiful Young" width="100%"></a><br><a href="./prompts/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.md"><strong>Ultra Realistic Luxury Lifestyle Portrait Beautiful Young</strong></a><br>
+@Document195 · <a href="./prompts/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.md"><img src="./assets/previews/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.webp" alt="Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio" width="100%"></a><br><a href="./prompts/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.md"><strong>Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio</strong></a><br>
+@frametheory058 · <a href="./prompts/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.md"><img src="./assets/previews/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.webp" alt="Ultra Realistic Gothic Luxury Birthday Portrait Beautiful" width="100%"></a><br><a href="./prompts/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.md"><strong>Ultra Realistic Gothic Luxury Birthday Portrait Beautiful</strong></a><br>
+@mizq06 · <a href="./prompts/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-shot-type-4-panel-photobooth-strip-layout.md"><img src="./assets/previews/nb-shot-type-4-panel-photobooth-strip-layout.webp" alt="Shot Type 4 Panel Photobooth Strip Layout" width="100%"></a><br><a href="./prompts/nb-shot-type-4-panel-photobooth-strip-layout.md"><strong>Shot Type 4 Panel Photobooth Strip Layout</strong></a><br>
+@ZaraIrahh · <a href="./prompts/nb-shot-type-4-panel-photobooth-strip-layout.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-core-content-main-description-young-woman-blonde.md"><img src="./assets/previews/nb-core-content-main-description-young-woman-blonde.webp" alt="Core Content Main Description Young Woman Blonde" width="100%"></a><br><a href="./prompts/nb-core-content-main-description-young-woman-blonde.md"><strong>Core Content Main Description Young Woman Blonde</strong></a><br>
+@NameIsSudee · <a href="./prompts/nb-core-content-main-description-young-woman-blonde.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-professional-fashion-design-sketch-tech-pack-layout.md"><img src="./assets/previews/nb-professional-fashion-design-sketch-tech-pack-layout.webp" alt="Professional Fashion Design Sketch Tech Pack Layout" width="100%"></a><br><a href="./prompts/nb-professional-fashion-design-sketch-tech-pack-layout.md"><strong>Professional Fashion Design Sketch Tech Pack Layout</strong></a><br>
+@Minahil42298354 · <a href="./prompts/nb-professional-fashion-design-sketch-tech-pack-layout.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-handsome-young-adult-male-exudes-carefree-summer.md"><img src="./assets/previews/nb-handsome-young-adult-male-exudes-carefree-summer.webp" alt="Handsome Young Adult Male Exudes Carefree Summer" width="100%"></a><br><a href="./prompts/nb-handsome-young-adult-male-exudes-carefree-summer.md"><strong>Handsome Young Adult Male Exudes Carefree Summer</strong></a><br>
+@pictsbyai · <a href="./prompts/nb-handsome-young-adult-male-exudes-carefree-summer.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · typography · self-hosted</sub>
 </td>
 </tr>
 </table>
@@ -138,14 +201,73 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://cdn.beatapi.io/model-pages/4c1488c500a9d03a0f640e1c62b34412a32f77f6bbfc454a95158419b158fe22.webp"><img src="https://cdn.beatapi.io/model-pages/4c1488c500a9d03a0f640e1c62b34412a32f77f6bbfc454a95158419b158fe22.webp" alt="维也纳咖啡馆黄铜钟（精准指向 4:37）" width="100%"></a><br><a href="./prompts/nb21-vienna-clock.md"><strong>维也纳咖啡馆黄铜钟（精准指向 4:37）</strong></a><br>
-<a href="https://x.com/EmilioSchwaiger/status/2107916406498984411">@EmilioSchwaiger</a> · <a href="./prompts/nb21-vienna-clock.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · exact-time · photorealism</sub>
+<a href="./prompts/nb21-vienna-clock.md"><img src="./assets/previews/nb21-vienna-clock.webp" alt="维也纳咖啡馆黄铜钟（精准指向 4:37）" width="100%"></a><br><a href="./prompts/nb21-vienna-clock.md"><strong>维也纳咖啡馆黄铜钟（精准指向 4:37）</strong></a><br>
+@EmilioSchwaiger · <a href="./prompts/nb21-vienna-clock.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · exact-time · photorealism</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT5kIZwbUAE70wR.jpg"><img src="https://pbs.twimg.com/media/HT5kIZwbUAE70wR.jpg" alt="UGC 包包实拍风：vs GPT Image 2.5" width="100%"></a><br><a href="./prompts/nb21-2107232476905291892.md"><strong>UGC 包包实拍风：vs GPT Image 2.5</strong></a><br>
-<a href="https://x.com/modisulak/status/2107232476905291892">@modisulak</a> · <a href="./prompts/nb21-2107232476905291892.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · product</sub>
+<a href="./prompts/nb-celebrity-profile-identity-name-caylee-cowan-birth.md"><img src="./assets/previews/nb-celebrity-profile-identity-name-caylee-cowan-birth.webp" alt="Celebrity Profile Identity Name Caylee Cowan Birth" width="100%"></a><br><a href="./prompts/nb-celebrity-profile-identity-name-caylee-cowan-birth.md"><strong>Celebrity Profile Identity Name Caylee Cowan Birth</strong></a><br>
+@Anayaa026 · <a href="./prompts/nb-celebrity-profile-identity-name-caylee-cowan-birth.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-this-is-glamorous-vintage-pin-up-style.md"><img src="./assets/previews/nb-this-is-glamorous-vintage-pin-up-style.webp" alt="This Is Glamorous Vintage Pin Up Style" width="100%"></a><br><a href="./prompts/nb-this-is-glamorous-vintage-pin-up-style.md"><strong>This Is Glamorous Vintage Pin Up Style</strong></a><br>
+@KeorUnreal · <a href="./prompts/nb-this-is-glamorous-vintage-pin-up-style.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-make-photo-without-editing-portrait-face-realistic.md"><img src="./assets/previews/nb-make-photo-without-editing-portrait-face-realistic.webp" alt="Make Photo Without Editing Portrait Face Realistic" width="100%"></a><br><a href="./prompts/nb-make-photo-without-editing-portrait-face-realistic.md"><strong>Make Photo Without Editing Portrait Face Realistic</strong></a><br>
+@AiwithLariab · <a href="./prompts/nb-make-photo-without-editing-portrait-face-realistic.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-photo-type-retro-studio-editorial-vintage-doll.md"><img src="./assets/previews/nb-photo-type-retro-studio-editorial-vintage-doll.webp" alt="Photo Type Retro Studio Editorial Vintage Doll" width="100%"></a><br><a href="./prompts/nb-photo-type-retro-studio-editorial-vintage-doll.md"><strong>Photo Type Retro Studio Editorial Vintage Doll</strong></a><br>
+@GlenaJenne · <a href="./prompts/nb-photo-type-retro-studio-editorial-vintage-doll.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.md"><img src="./assets/previews/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.webp" alt="Nanobanana Org 1433 Stylish Woman Vintage Car Ocean" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.md"><strong>Nanobanana Org 1433 Stylish Woman Vintage Car Ocean</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.md"><img src="./assets/previews/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.webp" alt="Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.md"><strong>Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.md"><img src="./assets/previews/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.webp" alt="Cinematic Ultra Realistic Sunset Scene Overlooking Glowing" width="100%"></a><br><a href="./prompts/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.md"><strong>Cinematic Ultra Realistic Sunset Scene Overlooking Glowing</strong></a><br>
+@iamahmedfaraz66 · <a href="./prompts/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-fast-paced-cinematic-commercial-opens-inside-glowing.md"><img src="./assets/previews/nb-fast-paced-cinematic-commercial-opens-inside-glowing.webp" alt="Fast Paced Cinematic Commercial Opens Inside Glowing" width="100%"></a><br><a href="./prompts/nb-fast-paced-cinematic-commercial-opens-inside-glowing.md"><strong>Fast Paced Cinematic Commercial Opens Inside Glowing</strong></a><br>
+@UrMeer289 · <a href="./prompts/nb-fast-paced-cinematic-commercial-opens-inside-glowing.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-four-image-series-featuring-sweaty-woman-exercising.md"><img src="./assets/previews/nb-four-image-series-featuring-sweaty-woman-exercising.webp" alt="Four Image Series Featuring Sweaty Woman Exercising" width="100%"></a><br><a href="./prompts/nb-four-image-series-featuring-sweaty-woman-exercising.md"><strong>Four Image Series Featuring Sweaty Woman Exercising</strong></a><br>
+@Minahil42298354 · <a href="./prompts/nb-four-image-series-featuring-sweaty-woman-exercising.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-confident-young-adult-male-sits-relaxed-right.md"><img src="./assets/previews/nb-confident-young-adult-male-sits-relaxed-right.webp" alt="Confident Young Adult Male Sits Relaxed Right" width="100%"></a><br><a href="./prompts/nb-confident-young-adult-male-sits-relaxed-right.md"><strong>Confident Young Adult Male Sits Relaxed Right</strong></a><br>
+@pictsbyai · <a href="./prompts/nb-confident-young-adult-male-sits-relaxed-right.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-white-t-shirt-mockup-is-displayed-hanger.md"><img src="./assets/previews/nb-white-t-shirt-mockup-is-displayed-hanger.webp" alt="White T Shirt Mockup Is Displayed Hanger" width="100%"></a><br><a href="./prompts/nb-white-t-shirt-mockup-is-displayed-hanger.md"><strong>White T Shirt Mockup Is Displayed Hanger</strong></a><br>
+@heathergreen · <a href="./prompts/nb-white-t-shirt-mockup-is-displayed-hanger.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-stunning-american-air-hostess-sharp-beautiful-facial.md"><img src="./assets/previews/nb-stunning-american-air-hostess-sharp-beautiful-facial.webp" alt="Stunning American Air Hostess Sharp Beautiful Facial" width="100%"></a><br><a href="./prompts/nb-stunning-american-air-hostess-sharp-beautiful-facial.md"><strong>Stunning American Air Hostess Sharp Beautiful Facial</strong></a><br>
+@KeorUnreal · <a href="./prompts/nb-stunning-american-air-hostess-sharp-beautiful-facial.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-medium-shot-stylish-young-woman-blonde-hair.md"><img src="./assets/previews/nb-medium-shot-stylish-young-woman-blonde-hair.webp" alt="Medium Shot Stylish Young Woman Blonde Hair" width="100%"></a><br><a href="./prompts/nb-medium-shot-stylish-young-woman-blonde-hair.md"><strong>Medium Shot Stylish Young Woman Blonde Hair</strong></a><br>
+@Liperoo · <a href="./prompts/nb-medium-shot-stylish-young-woman-blonde-hair.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.md"><img src="./assets/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp" alt="Create Ultra Realistic Luxury Pink Balletcore Editorial" width="100%"></a><br><a href="./prompts/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.md"><strong>Create Ultra Realistic Luxury Pink Balletcore Editorial</strong></a><br>
+@astronomerozge1 · <a href="./prompts/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · product · self-hosted</sub>
+</td>
 </tr>
 </table>
 
@@ -154,30 +276,58 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT5TESIbgAAeU4t.jpg"><img src="https://pbs.twimg.com/media/HT5TESIbgAAeU4t.jpg" alt="最爱电影从结尾到开头：拼贴画首测" width="100%"></a><br><a href="./prompts/nb21-2107213481200292077.md"><strong>最爱电影从结尾到开头：拼贴画首测</strong></a><br>
-<a href="https://x.com/chetaslua/status/2107213481200292077">@chetaslua</a> · <a href="./prompts/nb21-2107213481200292077.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · other</sub>
+<a href="./prompts/nb-higgsfield-let-claude-create-you-prompt-post.md"><img src="./assets/previews/nb-higgsfield-let-claude-create-you-prompt-post.webp" alt="Higgsfield Let Claude Create You Prompt Post" width="100%"></a><br><a href="./prompts/nb-higgsfield-let-claude-create-you-prompt-post.md"><strong>Higgsfield Let Claude Create You Prompt Post</strong></a><br>
+@romanthered_ · <a href="./prompts/nb-higgsfield-let-claude-create-you-prompt-post.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT5VJG-aoAACHaC.jpg"><img src="https://pbs.twimg.com/media/HT5VJG-aoAACHaC.jpg" alt="三只半人马后空翻：Flow 首测" width="100%"></a><br><a href="./prompts/nb21-2107215302320947424.md"><strong>三只半人马后空翻：Flow 首测</strong></a><br>
-<a href="https://x.com/HarshithLucky3/status/2107215302320947424">@HarshithLucky3</a> · <a href="./prompts/nb21-2107215302320947424.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · other</sub>
+<a href="./prompts/nb-vintage-style-illustration-depicts-surreal-scene-cat.md"><img src="./assets/previews/nb-vintage-style-illustration-depicts-surreal-scene-cat.webp" alt="Vintage Style Illustration Depicts Surreal Scene Cat" width="100%"></a><br><a href="./prompts/nb-vintage-style-illustration-depicts-surreal-scene-cat.md"><strong>Vintage Style Illustration Depicts Surreal Scene Cat</strong></a><br>
+@heathergreen · <a href="./prompts/nb-vintage-style-illustration-depicts-surreal-scene-cat.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT9cNzUbYAAMF4c.jpg"><img src="https://pbs.twimg.com/media/HT9cNzUbYAAMF4c.jpg" alt="生日前想要 MacBook：结果给你一根香蕉" width="100%"></a><br><a href="./prompts/nb21-2107505017905467481.md"><strong>生日前想要 MacBook：结果给你一根香蕉</strong></a><br>
-<a href="https://x.com/SahilPanhotra/status/2107505017905467481">@SahilPanhotra</a> · <a href="./prompts/nb21-2107505017905467481.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · other</sub>
+<a href="./prompts/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.md"><img src="./assets/previews/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.webp" alt="Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.md"><strong>Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HT5Vc67a8AE1W0H.jpg"><img src="https://pbs.twimg.com/media/HT5Vc67a8AE1W0H.jpg" alt="最爱电影从结尾到开头：中文拼贴提示" width="100%"></a><br><a href="./prompts/nb21-2107215658031439963.md"><strong>最爱电影从结尾到开头：中文拼贴提示</strong></a><br>
-<a href="https://x.com/xiax0603/status/2107215658031439963">@xiax0603</a> · <a href="./prompts/nb21-2107215658031439963.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · other</sub>
+<a href="./prompts/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.md"><img src="./assets/previews/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.webp" alt="Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.md"><strong>Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUAN9ARWQAAeoUi.jpg"><img src="https://pbs.twimg.com/media/HUAN9ARWQAAeoUi.jpg" alt="棋盘暮影成城市天际线：2 Lite vs 2.1" width="100%"></a><br><a href="./prompts/nb21-2107699973869494754.md"><strong>棋盘暮影成城市天际线：2 Lite vs 2.1</strong></a><br>
-<a href="https://x.com/EmilioSchwaiger/status/2107699973869494754">@EmilioSchwaiger</a> · <a href="./prompts/nb21-2107699973869494754.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · compare</sub>
+<a href="./prompts/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.md"><img src="./assets/previews/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.webp" alt="Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.md"><strong>Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pbs.twimg.com/media/HUAbl0la0AA74FE.png"><img src="https://pbs.twimg.com/media/HUAbl0la0AA74FE.png" alt="好莱坞科幻过肩镜头：多模型同 prompt" width="100%"></a><br><a href="./prompts/nb21-2107715555411247528.md"><strong>好莱坞科幻过肩镜头：多模型同 prompt</strong></a><br>
-<a href="https://x.com/Gertywood5/status/2107715555411247528">@Gertywood5</a> · <a href="./prompts/nb21-2107715555411247528.md">完整提示词</a><br><sub>Nano Banana 2.1 Baseline · compare</sub>
+<a href="./prompts/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.md"><img src="./assets/previews/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.webp" alt="Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture" width="100%"></a><br><a href="./prompts/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.md"><strong>Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture</strong></a><br>
+@nanobanana.org · <a href="./prompts/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-amateur-close-up-subtle-blurry-selfie-delicious.md"><img src="./assets/previews/nb-amateur-close-up-subtle-blurry-selfie-delicious.webp" alt="Amateur Close Up Subtle Blurry Selfie Delicious" width="100%"></a><br><a href="./prompts/nb-amateur-close-up-subtle-blurry-selfie-delicious.md"><strong>Amateur Close Up Subtle Blurry Selfie Delicious</strong></a><br>
+@KeorUnreal · <a href="./prompts/nb-amateur-close-up-subtle-blurry-selfie-delicious.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-young-girl-blue-hair-distressed-expression-stands.md"><img src="./assets/previews/nb-young-girl-blue-hair-distressed-expression-stands.webp" alt="Young Girl Blue Hair Distressed Expression Stands" width="100%"></a><br><a href="./prompts/nb-young-girl-blue-hair-distressed-expression-stands.md"><strong>Young Girl Blue Hair Distressed Expression Stands</strong></a><br>
+@heathergreen · <a href="./prompts/nb-young-girl-blue-hair-distressed-expression-stands.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-youmind-22035-youmind-22035.md"><img src="./assets/previews/nb-youmind-22035-youmind-22035.webp" alt="Youmind 22035 Youmind 22035" width="100%"></a><br><a href="./prompts/nb-youmind-22035-youmind-22035.md"><strong>Youmind 22035 Youmind 22035</strong></a><br>
+@NOBU79834619 · <a href="./prompts/nb-youmind-22035-youmind-22035.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/nb-youmind-22034-youmind-22034.md"><img src="./assets/previews/nb-youmind-22034-youmind-22034.webp" alt="Youmind 22034 Youmind 22034" width="100%"></a><br><a href="./prompts/nb-youmind-22034-youmind-22034.md"><strong>Youmind 22034 Youmind 22034</strong></a><br>
+@NOBU79834619 · <a href="./prompts/nb-youmind-22034-youmind-22034.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-youmind-22032-youmind-22032.md"><img src="./assets/previews/nb-youmind-22032-youmind-22032.webp" alt="Youmind 22032 Youmind 22032" width="100%"></a><br><a href="./prompts/nb-youmind-22032-youmind-22032.md"><strong>Youmind 22032 Youmind 22032</strong></a><br>
+@NOBU79834619 · <a href="./prompts/nb-youmind-22032-youmind-22032.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.md"><img src="./assets/previews/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.webp" alt="Amateur Subtle Blurry Selfie Delicious Stunning Italian" width="100%"></a><br><a href="./prompts/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.md"><strong>Amateur Subtle Blurry Selfie Delicious Stunning Italian</strong></a><br>
+@KeorUnreal · <a href="./prompts/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.md">完整提示词</a><br><sub>Nano Banana Pro / 2 Baseline · creative · self-hosted</sub>
 </td>
 </tr>
 </table>
@@ -190,14 +340,14 @@
 
 ## BeatAPI 预占位与常青开源矩阵
 
-- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline → 3.0 video prompt tracker
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline → 5.6
-- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
-- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints → V9 release tracker
-- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline → Krypton
-- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ source-backed 3D prompts for Blender, Three.js & WebGL
+- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
+- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
+- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts
 
 ## 版权与署名说明
 
-精选案例来自 DeepMind 官方与公开 X 创作者原帖并完整署名，第三方图片与提示词版权归原作者所有，详见 [LICENSE.md](./LICENSE.md)。
+全部 60 张预览图均自托管在本仓库内并标注原作者署名，无第三方图床依赖。仓库脚本采用 MIT 协议，详见 [LICENSE.md](./LICENSE.md)。
