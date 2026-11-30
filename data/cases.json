@@ -1,0 +1,515 @@
+[
+  {
+    "id": "nb21-yellow-staircase",
+    "slug": "nb21-yellow-staircase",
+    "title": "Yellow staircase and emerald dress",
+    "titleZh": "芥末黄楼梯与祖母绿连衣裙电影剧照",
+    "categoryId": "editorial-photography",
+    "category": "Editorial & Photography",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "text-to-image",
+      "cinematic",
+      "color-clash"
+    ],
+    "author": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/models/gemini-image/flash/#caption-10f88f33-6bf4-4a23-bc28-4c45e05ee853",
+    "thumbnailUrl": "https://cdn.beatapi.io/model-pages/1ae2d8135294c289cc9c57847c37b32ac3f184adfca1fb376e6a86c34cea195b.webp",
+    "imageUrl": "https://cdn.beatapi.io/model-pages/1ae2d8135294c289cc9c57847c37b32ac3f184adfca1fb376e6a86c34cea195b.webp",
+    "prompt": "A 16:9 horizontal cinematic still, shot from street level looking up at the sharp diagonal steel exterior staircase of a two-story retro motel painted vibrant mustard-yellow against a flamingo-pink stucco facade. An adult woman in an emerald-green mini dress descends the staircase, her hand trailing along the yellow railing. The bright yellow, pink, and green color clash creates a delightful, sun-drenched cinematic mood."
+  },
+  {
+    "id": "nb21-circular-stairwell",
+    "slug": "nb21-circular-stairwell",
+    "title": "Circular concrete stairwell portrait",
+    "titleZh": "黑白粗野主义圆形楼梯间人像",
+    "categoryId": "editorial-photography",
+    "category": "Editorial & Photography",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait",
+      "bw",
+      "architecture"
+    ],
+    "author": "@ChillaiKalan__",
+    "sourceUrl": "https://x.com/ChillaiKalan__/status/2107688620081738000",
+    "thumbnailUrl": "https://cdn.beatapi.io/model-pages/6f971eab4aaee0cd7fd76f988c58f0da8bc7cc91d48efc7b3a4617055cd60b7d.webp",
+    "imageUrl": "https://cdn.beatapi.io/model-pages/6f971eab4aaee0cd7fd76f988c58f0da8bc7cc91d48efc7b3a4617055cd60b7d.webp",
+    "prompt": "Black and white fine-art architectural portrait photography, vertical 4:5 portrait format. A perfectly circular porthole-shaped cutout reveals a brutalist concrete stairwell, while everything outside the circle is flat, solid near-black charcoal (#161616), with a thin crisp white rectangular border line inset a few millimeters from the frame edge. Inside the circle: wide concrete steps rising diagonally from left to right, a slim dark metal handrail, a lone man walking up the stairs looking directly into the 85mm f/1.4 portrait lens, sharp eye contact, fine film grain, no color, no text."
+  },
+  {
+    "id": "nb21-2107691827323392159",
+    "slug": "nb21-2107691827323392159",
+    "title": "Chiaroscuro cinematic close-up portrait",
+    "titleZh": "明暗对照法电影感特写人像",
+    "summary": "作者首测：左侧强光、右侧深影、黑背景，35mm 胶片颗粒与浅景深，强调角色一致性。",
+    "summaryZh": "作者首测：左侧强光、右侧深影、黑背景，35mm 胶片颗粒与浅景深，强调角色一致性。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@rovvmut_",
+    "sourceUrl": "https://x.com/rovvmut_/status/2107691827323392159",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUAGifZbEAA3bQx.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUAGifZbEAA3bQx.jpg",
+    "prompt": "A hyper-realistic, 8K resolution cinematic close-up portrait of the person in the uploaded image. The image features dramatic chiaroscuro lighting, heavily illuminating the left side of his face while casting deep, moody shadows on the right against a solid black background. He has an intense, direct gaze, dark brown eyes with square catchlights, and textured, wet-styled hair. He is wearing a plain black t-shirt. Render with 35mm film grain and a shallow depth of field, prioritizing extreme character consistency and highly detailed skin texture, including visible pores."
+  },
+  {
+    "id": "nb21-2107705937012142393",
+    "slug": "nb21-2107705937012142393",
+    "title": "Hibiscus vintage-film portrait (+ negative)",
+    "titleZh": "扶桑花丛中的胶片风人像（含负面提示）",
+    "summary": "OpenArt 上 Nano Banana 2.1 实测：三分之四侧面、侧分卷发、扶桑前景构图；附完整 NEGATIVE PROMPT。",
+    "summaryZh": "OpenArt 上 Nano Banana 2.1 实测：三分之四侧面、侧分卷发、扶桑前景构图；附完整 NEGATIVE PROMPT。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@ZaraIrahh",
+    "sourceUrl": "https://x.com/ZaraIrahh/status/2107705937012142393",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUARS5SasAAi6h-.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUARS5SasAAi6h-.jpg",
+    "prompt": "Image Prompt:\n\nCreate a photorealistic portrait of her in a refined side-profile-inspired three-quarter angle, with her head naturally turned toward the camera and making direct eye contact. Clearly defined SIDE PART — NEVER a center or middle part.\n\nShe has extremely long, rich Dark Mocha Mousse curly hair, dramatically moved by a strong natural breeze, with realistic flyaways and loose strands. No ribbons, bows, headwear, hats, or hair accessories.\n\nSoft-glam Korean-inspired makeup: visible natural pores, luminous realistic skin texture, rosy blush, subtle brown eyeliner, softly defined eyes, rosy gradient lips, and nude espresso nail art. She wears a magenta-soft-purple thin-strap mini dress with a subtle heart-shaped neckline barely visible at the chest. Gold fairy-wing pendant necklace with matching earrings.\n\nONE HAND is naturally raised in front of her face, gently pushing or clearing a hibiscus flower away from her line of sight. Fingers and joints must be anatomically realistic. Her other hand is completely outside the frame.\n\nExpression: calm, intimate, slightly curious, natural and emotionally subtle.\n\nEYE-LEVEL CAMERA positioned directly among dense blooming soft-pink and white hibiscus flowers, photographing THROUGH the flowers. Foreground petals, leaves, and stems are very close to the lens and naturally overlap the outer edges of the frame, creating an intimate organic floral frame. Flowers must not obscure her eyes or facial features.\n\nNO WIDE VIEW. The subject fills approximately 85–95% of the frame. ONLY HEAD TO CHEST VISIBLE.\n\nVISUAL STYLE:\nWarm nostalgic historical-memory aesthetic. Authentic vintage Canon analog-film character, subtle natural film grain, delicate halation, slightly faded tones, gentle light leaks, realistic exposure imperfections, soft natural shadows, authentic raw human skin texture, and warm soft daylight. Strong wind visibly moves the curls and loose strands. Mild natural motion blur ONLY on moving hair and nearby flower petals.\n\nThe final image should feel like a candid, emotionally intimate photograph captured on vintage film rather than a polished studio portrait.\n\nNEGATIVE PROMPT:\ncenter part, middle part, ribbons, bows, headwear, hat, full body, waist-down, staircase focus, wide shot, distant subject, excessive background, artificial bokeh, studio lighting, smartphone photography, modern digital DSLR look, CGI, cartoon, anime, illustration, plastic skin, beauty filter, over-retouched skin, excessive facial smoothing, face swap, distorted facial anatomy, unnatural hands, malformed fingers, extra fingers, missing fingers, floating limbs, flower covering face, obscured eyes, closed eyes, facial distortion, unnatural pose, watermark, text, logo."
+  },
+  {
+    "id": "nb21-2107702956258685009",
+    "slug": "nb21-2107702956258685009",
+    "title": "iPhone flash candid: tying messy ponytail",
+    "titleZh": "夜间 iPhone 闪光：扎高马尾的抓拍瞬间",
+    "summary": "超长提示词刻画动作中间帧：双手扎发、闪光直射、石阶夜景，强调真实相册感而非棚拍。",
+    "summaryZh": "超长提示词刻画动作中间帧：双手扎发、闪光直射、石阶夜景，强调真实相册感而非棚拍。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@MahiraEhan",
+    "sourceUrl": "https://x.com/MahiraEhan/status/2107702956258685009",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUAQZrha8AAHZkI.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUAQZrha8AAHZkI.jpg",
+    "prompt": "A spontaneous evening shot, a candid moment caught in motion. Taken on an iPhone 17 Pro with flash. The frame should look like a real photo from a personal gallery, not a staged fashion shoot.\n\nPOSE: The girl is sitting directly on wide, light-colored stone steps, with her torso slightly turned into a 3/4 angle. One leg is bent closer to her body, while the other rests on the step below.\n\nAt the moment of capture, the girl raises both hands to quickly tie her hair into a high, messy ponytail. Her elbows are positioned on opposite sides of her head, with her hands still in motion. Her head is slightly turned to the side, and her gaze is directed past the camera. Her lips are relaxed and slightly parted.\n\nThe frame is captured in the exact in-between second — her hair is not fully tied yet, part of it is still held in her hands, and several strands are flying freely near her face. Subtle directional motion blur on the hands, hair ends, and edges of the clothing. Do not blur or deform the facial features; the face must remain clear, recognizable, and true to the original.\n\nHAIR: Very long, thick hair. Most of the hair is being lifted upward and backward by her hands, while the lower section still falls freely over her shoulders and back. A few thin strands have come loose around the temples and cheeks. Do not let them cover the eyes, nose, or lips.\n\nMAKEUP: Expressive modern evening makeup. A thin, elongated black winged eyeliner, voluminous lashes with a fox-eye effect, laminated brows. The lips are outlined with a cool brownish-pink pencil slightly darker than the natural lip tone, with a translucent berry-nude gloss inside. Skin is slightly tanned, fresh, with visible real pores and natural micro-texture.\n\nCLOTHING: A fitted white top with a wide boat neckline, revealing the collarbones and one shoulder. Long sleeves partially cover the hands. Bottoms: loose black low-rise trousers with soft folds.\n\nACCESSORIES: Large silver hoop earrings, one chunky silver ring. Manicure: short square nails, in a shade matching the top.\n\nENVIRONMENT: A wide outdoor stone staircase at night. Light-colored natural stone occupies almost the entire background and creates graphic horizontal lines. No restaurants, cars, signs, flowers, or decorative objects. The upper part of the frame gradually falls into darkness.\n\nFLASH PHOTOGRAPHY: Deep night. The only main light source is the direct built-in iPhone flash. It sharply illuminates the face, collarbones, raised hands, top, and nearest steps.\n\nThe light falls off quickly into the depth of the staircase. Distant steps fade into gray-black shadow. No soft studio lighting and no evenly illuminated scene.\n\nCAMERA: iPhone 17 Pro, vertical 9:16 format. Medium-close framing, approximately from mid-thighs to the space slightly above the raised hands. The camera is close, positioned slightly above and to the side, as if someone standing nearby suddenly raised their phone and pressed the shutter while the girl was tying her hair.\n\nThe girl is not perfectly centered. One elbow is close to the upper edge of the frame, and part of the jacket is naturally cropped at the bottom. Handheld, slightly imperfect framing.\n\nNatural skin, realistic texture of hair, knit fabric, trousers, and stone. Slight digital noise, visible fine film grain, muted nighttime color rendering, deep shadows, subtle vignette, RAW unedited feeling.\n\nDo not use 8K, ultra sharp, HDR, beauty filters, airbrushing, plastic skin, artificial bokeh, studio lighting, perfect symmetry, or a glossy AI look."
+  },
+  {
+    "id": "nb21-2107694579764113701",
+    "slug": "nb21-2107694579764113701",
+    "title": "iPhone close-up: beanie, sunglasses, puffer",
+    "titleZh": "iPhone 直出：冷帽墨镜白羽绒服",
+    "summary": "首测帖：强调原生 24mm 手机透视、工业室内顶光与真实肤质，无塑料感。",
+    "summaryZh": "首测帖：强调原生 24mm 手机透视、工业室内顶光与真实肤质，无塑料感。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@weiinberg",
+    "sourceUrl": "https://x.com/weiinberg/status/2107694579764113701",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUAI3J4bwAAf8Ma.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUAI3J4bwAAf8Ma.jpg",
+    "prompt": "straight-on eye-level close-up photograph of a young woman, face clearly visible, captured on a recent iPhone main camera at its native 24 mm equivalent, f/1.8, with natural perspective and no wide-angle distortion. Focus is locked on her face and accessories; the background falls into a mild, realistic smartphone blur.\nShe wears a black ribbed knit beanie sitting normally on her head, not covering her eyes or face, large reflective black sunglasses, and white wired Apple earphones with the cable running down in front of her jacket. Her white puffer jacket is worn open at the collar, not pulled up, so her jaw, mouth, and lower face remain fully visible beneath the sunglasses. A small black embroidered Nike swoosh sits on the left shoulder. The quilted synthetic fabric shows soft volume and fine texture.\nThe setting is a brightly lit industrial interior with a high cream-colored ceiling and out-of-focus glossy metallic panels or photographic posters behind her. Lighting is large soft overhead ambient, even and slightly cool, like diffused LED panels: gentle fill from above and the front, soft shadows under the chin and beanie brim, and faint specular highlights on the sunglasses and the jacket’s nylon shell. Exposure is clean and slightly bright, true-to-life color, moderate computational sharpening, natural skin texture, no heavy noise or plastic skin. Mood is urban, practical, and quietly anonymous. Photorealistic smartphone photograph."
+  },
+  {
+    "id": "nb21-2107644949730869493",
+    "slug": "nb21-2107644949730869493",
+    "title": "iPhone-like photoreal portrait vs GPT Image 2.5",
+    "titleZh": "iPhone 实拍画质人像：vs GPT Image 2.5",
+    "summary": "日文极简提示：实写、像 iPhone 拍的。并排对比 GPT Image 2.5。",
+    "summaryZh": "日文极简提示：实写、像 iPhone 拍的。并排对比 GPT Image 2.5。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@Yuupapa_free",
+    "sourceUrl": "https://x.com/Yuupapa_free/status/2107644949730869493",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT_aysJaMAEJ3NC.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT_aysJaMAEJ3NC.jpg",
+    "prompt": "実写で、iPhone で撮影したような画質の写真。"
+  },
+  {
+    "id": "nb21-2107222518667137248",
+    "slug": "nb21-2107222518667137248",
+    "title": "Dual-reference character blend (photo × 2D)",
+    "titleZh": "双参考人物融合：现实风 × 2D 画风",
+    "summary": "图一 2.1、图二 Image 2.5；提示要求保留两套画风与全部细节。",
+    "summaryZh": "图一 2.1、图二 Image 2.5；提示要求保留两套画风与全部细节。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@AhazeiAI",
+    "sourceUrl": "https://x.com/AhazeiAI/status/2107222518667137248",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT5bptxWcAAWtCO.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT5bptxWcAAWtCO.jpg",
+    "prompt": "两人亲密生活照 不改变原参考图图一的人物现实画风 不改变原参考图二的人物2d画风 保留人物所有细节"
+  },
+  {
+    "id": "nb21-2107858748882690121",
+    "slug": "nb21-2107858748882690121",
+    "title": "1960s fashion editorial in a vintage car mirror",
+    "titleZh": "1960 年代复古时装：车侧后视镜里的全身照",
+    "summary": "Gemini App 上 Nano Banana 2.1 实测：需上传一张参考人像并保持五官身份不变；椭圆镀铬后视镜反射构图、粉蓝中长裙与酒红丝巾，35mm 老胶片颗粒质感。",
+    "summaryZh": "Gemini App 上 Nano Banana 2.1 实测：需上传一张参考人像并保持五官身份不变；椭圆镀铬后视镜反射构图、粉蓝中长裙与酒红丝巾，35mm 老胶片颗粒质感。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@mehvishs25",
+    "sourceUrl": "https://x.com/mehvishs25/status/2107858748882690121",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUCeWsEakAAf3WZ.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUCeWsEakAAf3WZ.jpg",
+    "prompt": "Create a hyper-realistic 1960s vintage editorial fashion photograph in a vertical 9:16 composition, featuring the girl from the reference image. Preserve her identity and appearance exactly as shown in the reference — including her facial structure, proportions, distinctive features, skin tone, hairstyle characteristics, and overall natural appearance. Do not alter or reinterpret her face.\n\nThe scene is captured as a full-body fashion portrait reflected inside a small, oval chrome side mirror of a vintage car. The mirror has naturally curved, slightly distorted edges and realistic reflections. The camera is positioned close to the driver's window, angled toward the side mirror.\n\nInside the mirror reflection, the girl is fully visible with generous background space. She is walking toward the rear of the car while slightly turning her head toward the mirror, creating a subtle candid moment. She has a calm, confident expression with a soft, understated smile.\n\nShe wears a beautifully tailored powder-blue midi dress with a slim waist belt, paired with a burgundy silk scarf, elegant cat-eye sunglasses, a small ivory handbag, and classic white pointed heels. Her styling has an authentic polished 1960s fashion aesthetic.\n\nThe environment is a retro Mediterranean-American street with a palm-lined road, pastel-colored storefronts, a vintage station wagon, and distant mountains. Bright golden morning sunlight creates warm, natural highlights and soft shadows across the scene.\n\nUse a refined color palette of powder blue, ivory, burgundy, and warm beige. The image should look like an authentic aged 35mm film photograph, with natural analog grain, subtle film imperfections, tiny scratches, realistic exposure, authentic skin texture, and physically accurate mirror reflections.\n\nThe overall mood should feel chic, nostalgic, elegant, and slightly mysterious — like a genuine fashion editorial photograph captured in the 1960s rather than an AI-generated image. Photorealistic, cinematic, highly detailed, natural proportions, realistic fabric texture, authentic vintage photography aesthetics."
+  },
+  {
+    "id": "nbpro-abc-of-jobs",
+    "slug": "nbpro-abc-of-jobs",
+    "title": "ABC of Jobs illustrated poster",
+    "titleZh": "A–Z 职业字母表儿童插画海报",
+    "categoryId": "typography-posters",
+    "category": "Typography, Posters & Infographics",
+    "modelTag": "Nano Banana Pro Baseline",
+    "tags": [
+      "poster",
+      "typography",
+      "illustration"
+    ],
+    "author": "@LamarMandrews",
+    "sourceUrl": "https://x.com/LamarMandrews/status/1998460480852291892",
+    "thumbnailUrl": "https://cdn.beatapi.io/model-pages/26c90e70653692466ae703c1fc7daebe17108ee0b126aa02caf8b954360e1c1d.webp",
+    "imageUrl": "https://cdn.beatapi.io/model-pages/26c90e70653692466ae703c1fc7daebe17108ee0b126aa02caf8b954360e1c1d.webp",
+    "prompt": "Create a colorful ‘ABC of Jobs’ poster for kids with cute illustrations for each letter A–Z. Bright colors, bold letters, simple details, clean layout."
+  },
+  {
+    "id": "nbpro-ayam-geprek",
+    "slug": "nbpro-ayam-geprek",
+    "title": "Deconstructed Ayam Geprek food infographic",
+    "titleZh": "印尼脆皮炸鸡分层解构信息图",
+    "categoryId": "typography-posters",
+    "category": "Typography, Posters & Infographics",
+    "modelTag": "Nano Banana Pro Baseline",
+    "tags": [
+      "infographic",
+      "food",
+      "labeling"
+    ],
+    "author": "@woleswoosh",
+    "sourceUrl": "https://x.com/woleswoosh/status/1994773362875535462",
+    "thumbnailUrl": "https://cdn.beatapi.io/model-pages/6ef50a15eef5f13808dbcda94f025afa6e6acfd3827f44065b685eac7b0d8cba.webp",
+    "imageUrl": "https://cdn.beatapi.io/model-pages/6ef50a15eef5f13808dbcda94f025afa6e6acfd3827f44065b685eac7b0d8cba.webp",
+    "prompt": "Create a hyper-realistic infographic of authentic Ayam Geprek (crushed whole leg), deconstructed to show the texture of the crispy golden-brown fried chicken batter, the tender smashed meat, and the glistening sambal bawang topping. Label each layer including the steaming white rice and fresh cucumber garnish (on an ayam jago plate) with its flavor profile."
+  },
+  {
+    "id": "nb21-2107507607183478923",
+    "slug": "nb21-2107507607183478923",
+    "title": "Xiaohongshu poster with web search, 3:4",
+    "titleZh": "小红书海报：联网搜索 + 3:4",
+    "summary": "思考程度 high；作者测「基于 Gemini 3.6 Flash」下的海报排版与中文信息图。",
+    "summaryZh": "思考程度 high；作者测「基于 Gemini 3.6 Flash」下的海报排版与中文信息图。",
+    "categoryId": "typography-posters",
+    "category": "Text-Design",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "text-design"
+    ],
+    "author": "@nicekate8888",
+    "sourceUrl": "https://x.com/nicekate8888/status/2107507607183478923",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT9em-zaYAApkoU.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT9em-zaYAApkoU.jpg",
+    "prompt": "Nano Banana 2.1 已推出，请搜索信息，并生成适合小红书的海报，3:4"
+  },
+  {
+    "id": "nb21-2107678239158309266",
+    "slug": "nb21-2107678239158309266",
+    "title": "Wang Xizhi writing his masterpiece",
+    "titleZh": "王羲之正在写传世名作",
+    "summary": "中文历史场景 + 书法文字考验；含多张生成结果。",
+    "summaryZh": "中文历史场景 + 书法文字考验；含多张生成结果。",
+    "categoryId": "typography-posters",
+    "category": "Text-Design",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "text-design"
+    ],
+    "author": "@wshuyi",
+    "sourceUrl": "https://x.com/wshuyi/status/2107678239158309266",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT_6KsHbYAAcgc0.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT_6KsHbYAAcgc0.jpg",
+    "prompt": "王羲之正在写他的传世名作"
+  },
+  {
+    "id": "nb21-2107677832621314458",
+    "slug": "nb21-2107677832621314458",
+    "title": "CJK ad text: 2.0 vs 2.1",
+    "titleZh": "中文广告字：2.0 vs 2.1（深夜食堂等）",
+    "summary": "「深夜食堂」「周末限定 买一送一」与产品对比卡；作者认为文字差异不大，变的是构图光影。",
+    "summaryZh": "「深夜食堂」「周末限定 买一送一」与产品对比卡；作者认为文字差异不大，变的是构图光影。",
+    "categoryId": "typography-posters",
+    "category": "Text-Design",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "text-design"
+    ],
+    "author": "@sui1723",
+    "sourceUrl": "https://x.com/sui1723/status/2107677832621314458",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT_4ma1aYAI3Cdi.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT_4ma1aYAI3Cdi.jpg",
+    "prompt": "深夜食堂\n周末限定 买一送一"
+  },
+  {
+    "id": "nb21-2107659940936483064",
+    "slug": "nb21-2107659940936483064",
+    "title": "Lilim Lily Super Famicom game poster",
+    "titleZh": "小悪魔リリィ：SFC 游戏海报",
+    "summary": "EvoLink 示例：2.1 约 $0.046 / 30s vs 2 代 $0.093；日文角色海报提示。",
+    "summaryZh": "EvoLink 示例：2.1 约 $0.046 / 30s vs 2 代 $0.093；日文角色海报提示。",
+    "categoryId": "typography-posters",
+    "category": "Text-Design",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "text-design"
+    ],
+    "author": "@EvoLinkAi",
+    "sourceUrl": "https://x.com/EvoLinkAi/status/2107659940936483064",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT_piF0WgAA0V2k.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT_piF0WgAA0V2k.jpg",
+    "prompt": "小悪魔リリムリリィちゃんが　スーパーファミコンのゲームだったときのポスターを考えて"
+  },
+  {
+    "id": "nb21-vienna-clock",
+    "slug": "nb21-vienna-clock",
+    "title": "Viennese café brass clock reading 4:37",
+    "titleZh": "维也纳咖啡馆黄铜钟（精准指向 4:37）",
+    "categoryId": "product-commercial",
+    "category": "Product & Precision Detail",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "exact-time",
+      "photorealism",
+      "cafe"
+    ],
+    "author": "@EmilioSchwaiger",
+    "sourceUrl": "https://x.com/EmilioSchwaiger/status/2107916406498984411",
+    "thumbnailUrl": "https://cdn.beatapi.io/model-pages/4c1488c500a9d03a0f640e1c62b34412a32f77f6bbfc454a95158419b158fe22.webp",
+    "imageUrl": "https://cdn.beatapi.io/model-pages/4c1488c500a9d03a0f640e1c62b34412a32f77f6bbfc454a95158419b158fe22.webp",
+    "prompt": "A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a steaming melange on the marble table below it"
+  },
+  {
+    "id": "nb21-2107232476905291892",
+    "slug": "nb21-2107232476905291892",
+    "title": "UGC bag photo vs GPT Image 2.5",
+    "titleZh": "UGC 包包实拍风：vs GPT Image 2.5",
+    "summary": "Flow 代号 beluga；左 2.1、右 GPT Image 2.5 Sunburst，极简 UGC 提示。",
+    "summaryZh": "Flow 代号 beluga；左 2.1、右 GPT Image 2.5 Sunburst，极简 UGC 提示。",
+    "categoryId": "product-commercial",
+    "category": "Product",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "product"
+    ],
+    "author": "@modisulak",
+    "sourceUrl": "https://x.com/modisulak/status/2107232476905291892",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT5kIZwbUAE70wR.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT5kIZwbUAE70wR.jpg",
+    "prompt": "A UGC Image of this Bag"
+  },
+  {
+    "id": "nb21-2107213481200292077",
+    "slug": "nb21-2107213481200292077",
+    "title": "Favourite movie collage, end to start",
+    "titleZh": "最爱电影从结尾到开头：拼贴画首测",
+    "summary": "Google Flow 上 Nano Banana 2.1 发布首日热帖：一句提示词做出电影画面拼贴，1.8 万收藏级传播。",
+    "summaryZh": "Google Flow 上 Nano Banana 2.1 发布首日热帖：一句提示词做出电影画面拼贴，1.8 万收藏级传播。",
+    "categoryId": "creative-editing",
+    "category": "Other",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "other"
+    ],
+    "author": "@chetaslua",
+    "sourceUrl": "https://x.com/chetaslua/status/2107213481200292077",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT5TESIbgAAeU4t.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT5TESIbgAAeU4t.jpg",
+    "prompt": "make a collage of your favourite movie from end to start"
+  },
+  {
+    "id": "nb21-2107215302320947424",
+    "slug": "nb21-2107215302320947424",
+    "title": "3 centaurs doing backflips",
+    "titleZh": "三只半人马后空翻：Flow 首测",
+    "summary": "极简英文提示词，动作与构图一次成型，作者称「perfect shot」。",
+    "summaryZh": "极简英文提示词，动作与构图一次成型，作者称「perfect shot」。",
+    "categoryId": "creative-editing",
+    "category": "Other",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "other"
+    ],
+    "author": "@HarshithLucky3",
+    "sourceUrl": "https://x.com/HarshithLucky3/status/2107215302320947424",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT5VJG-aoAACHaC.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT5VJG-aoAACHaC.jpg",
+    "prompt": "3 centaurs doing backflips"
+  },
+  {
+    "id": "nb21-2107505017905467481",
+    "slug": "nb21-2107505017905467481",
+    "title": "Asked for a MacBook, got a banana",
+    "titleZh": "生日前想要 MacBook：结果给你一根香蕉",
+    "summary": "Gemini / Flow / AI Studio 上线后的幽默测梗：硬基准「生日前给我一台 MacBook」，模型直出香蕉图。",
+    "summaryZh": "Gemini / Flow / AI Studio 上线后的幽默测梗：硬基准「生日前给我一台 MacBook」，模型直出香蕉图。",
+    "categoryId": "creative-editing",
+    "category": "Other",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "other"
+    ],
+    "author": "@SahilPanhotra",
+    "sourceUrl": "https://x.com/SahilPanhotra/status/2107505017905467481",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT9cNzUbYAAMF4c.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT9cNzUbYAAMF4c.jpg",
+    "prompt": "can it get me a macbook before my birthday?"
+  },
+  {
+    "id": "nb21-2107215658031439963",
+    "slug": "nb21-2107215658031439963",
+    "title": "Favourite movie collage end→start (Chinese prompt)",
+    "titleZh": "最爱电影从结尾到开头：中文拼贴提示",
+    "summary": "发布日中文圈热帖：一句中文提示词在 Google Flow 做电影画面拼贴。",
+    "summaryZh": "发布日中文圈热帖：一句中文提示词在 Google Flow 做电影画面拼贴。",
+    "categoryId": "creative-editing",
+    "category": "Other",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "other"
+    ],
+    "author": "@xiax0603",
+    "sourceUrl": "https://x.com/xiax0603/status/2107215658031439963",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HT5Vc67a8AE1W0H.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HT5Vc67a8AE1W0H.jpg",
+    "prompt": "用你最喜欢的电影从结尾到开头的画面制作一张拼贴画"
+  },
+  {
+    "id": "nb21-2107699973869494754",
+    "slug": "nb21-2107699973869494754",
+    "title": "Chessboard shadows as city skyline: 2 Lite vs 2.1",
+    "titleZh": "棋盘暮影成城市天际线：2 Lite vs 2.1",
+    "summary": "同 prompt 左右对比 Nano Banana 2 Lite 与 2.1：棋子长影拼出城市轮廓。",
+    "summaryZh": "同 prompt 左右对比 Nano Banana 2 Lite 与 2.1：棋子长影拼出城市轮廓。",
+    "categoryId": "creative-editing",
+    "category": "Compare",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "compare"
+    ],
+    "author": "@EmilioSchwaiger",
+    "sourceUrl": "https://x.com/EmilioSchwaiger/status/2107699973869494754",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUAN9ARWQAAeoUi.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUAN9ARWQAAeoUi.jpg",
+    "prompt": "A top-down photo of a chessboard mid-game, the long shadows of the pieces cast by low evening sun form the silhouette of a city skyline across the board"
+  },
+  {
+    "id": "nb21-2107715555411247528",
+    "slug": "nb21-2107715555411247528",
+    "title": "Hollywood sci-fi OTS still: multi-model same prompt",
+    "titleZh": "好莱坞科幻过肩镜头：多模型同 prompt",
+    "summary": "同 prompt 对比 Pro / Seedance / Image 2.5 / 2.1；第二张为调色参考，多图参考合成。",
+    "summaryZh": "同 prompt 对比 Pro / Seedance / Image 2.5 / 2.1；第二张为调色参考，多图参考合成。",
+    "categoryId": "creative-editing",
+    "category": "Compare",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "compare"
+    ],
+    "author": "@Gertywood5",
+    "sourceUrl": "https://x.com/Gertywood5/status/2107715555411247528",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUAbl0la0AA74FE.png",
+    "imageUrl": "https://pbs.twimg.com/media/HUAbl0la0AA74FE.png",
+    "prompt": "still from a hollywood scifi movie. over the shoulder of the man in image 1. he's on frame left in the foreground. woman from image 2 is on frame right in focus. setting is a different angle of image 3. use image 4 as the influence for the color grade, the lighting, the style, and the film stock type."
+  },
+  {
+    "id": "nb21-2107911336298500547",
+    "slug": "nb21-2107911336298500547",
+    "title": "Cinematic corporate executive portrait template",
+    "titleZh": "电影感企业高管肖像模板（方括号变量）",
+    "summary": "Google Flow 实测：暖色戏剧侧光、浅景深、晚间环境光虚化；替换 [方括号] 里的景别、人物、西装颜色与情绪即可复用。作者认为光影理解出色，但皮肤仍略显塑料感。提示词来自作者回复。",
+    "summaryZh": "Google Flow 实测：暖色戏剧侧光、浅景深、晚间环境光虚化；替换 [方括号] 里的景别、人物、西装颜色与情绪即可复用。作者认为光影理解出色，但皮肤仍略显塑料感。提示词来自作者回复。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@westkast",
+    "sourceUrl": "https://x.com/westkast/status/2107911336298500547",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUDOMIMWAAAGERY.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUDOMIMWAAAGERY.jpg",
+    "prompt": "A cinematic [medium close-up] portrait of a [black man] [middle-aged] executive in a [dark] business suit, captured in a [contemplative] moment. The image features warm, dramatic side lighting that creates depth and atmosphere, while the shallow depth of field isolates [him] against a softly blurred background of ambient evening lighting. His intense, focused expression and thoughtful gesture are emphasized by the intimate framing and professional cinematography.\n\nPrompt Customization:\nChange the words between brackets."
+  },
+  {
+    "id": "nb21-2108033000432906246",
+    "slug": "nb21-2108033000432906246",
+    "title": "Curly-haired bearded man, cinematic blue-orange portrait",
+    "titleZh": "卷发络腮胡男士：蓝橙电影感肖像",
+    "summary": "SocialSight 上 Nano Banana 2.1 生成：深蓝背景配右侧橙红暖光、蓝色轮廓光，85mm f/2 胸像，强调真实肤质与发须细节。提示词来自作者回复。",
+    "summaryZh": "SocialSight 上 Nano Banana 2.1 生成：深蓝背景配右侧橙红暖光、蓝色轮廓光，85mm f/2 胸像，强调真实肤质与发须细节。提示词来自作者回复。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@iamsofiaijaz",
+    "sourceUrl": "https://x.com/iamsofiaijaz/status/2108033000432906246",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUE81d-bAAAFoI0.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUE81d-bAAAFoI0.jpg",
+    "prompt": "Photorealistic cinematic portrait of a handsome adult man with thick, naturally curly dark brown hair, neatly groomed full beard, strong jawline, symmetrical facial features, intense calm expression, looking directly into the camera. He wears a minimalist oversized dark navy/black hooded sweatshirt with the hood resting around his shoulders and a small white crew-neck shirt visible underneath. Dramatic studio lighting, cool deep-blue background with subtle atmospheric haze and a warm orange-red glow on the right side, strong blue rim light along the hair and shoulders, soft warm key light illuminating the face, high contrast, realistic skin texture, detailed beard and hair, shallow depth of field, centered composition, chest-up portrait, eye-level camera, 85mm portrait lens, f/2, cinematic color grading, premium fashion/editorial photography, ultra-detailed, photorealistic, sharp eyes, natural proportions, 4K."
+  },
+  {
+    "id": "nb21-2108357829153132776",
+    "slug": "nb21-2108357829153132776",
+    "title": "Flow lifestyle photo series, Japanese film snapshot",
+    "titleZh": "Flow 日常生活写真：日系胶片青春系列",
+    "summary": "作者在 Google Flow 用 Nano Banana 2.1 做日常系列写真；提示词在作者回复，强调参考图仅锁五官、场景姿势重新设计。",
+    "summaryZh": "作者在 Google Flow 用 Nano Banana 2.1 做日常系列写真；提示词在作者回复，强调参考图仅锁五官、场景姿势重新设计。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@Tomw852",
+    "sourceUrl": "https://x.com/Tomw852/status/2108357829153132776",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg",
+    "prompt": "場景 + 角色姿勢 + 攝影機角度\n\n參考圖只用於保持同一位成年女性的五官辨識度、臉型、眼型、鼻唇比例與自然膚色；髮型、服裝、妝容及表情依本張描述重新設計。單張照片，不生成角色卡或拼貼。日本青春生活寫真，35mm 傻瓜膠片相機快照，低對比度、低銳利度、高色彩飽和度；黑位輕微抬起，陰影柔和，高光緩慢溢出，紅、綠、藍鮮明飽滿但保留自然膚色，細膩膠片顆粒、輕微色暈與偶發對焦偏差，中等景深，保留環境辨識度，朋友隨手按下快門的生活感。"
+  },
+  {
+    "id": "nb21-2108345567810338821",
+    "slug": "nb21-2108345567810338821",
+    "title": "Extreme beauty macro close-up (author replies 1/2+2/2)",
+    "titleZh": "极致美妆微距特写（作者回复 1/2+2/2）",
+    "summary": "作者称 2.1 写实到需要二次确认；完整提示词拆成两条作者回复（柔光箱、四分之三取景）。",
+    "summaryZh": "作者称 2.1 写实到需要二次确认；完整提示词拆成两条作者回复（柔光箱、四分之三取景）。",
+    "categoryId": "editorial-photography",
+    "category": "Portrait",
+    "modelTag": "Nano Banana 2.1 Baseline",
+    "tags": [
+      "portrait"
+    ],
+    "author": "@nb28511",
+    "sourceUrl": "https://x.com/nb28511/status/2108345567810338821",
+    "thumbnailUrl": "https://pbs.twimg.com/media/HUJZGgSbUAAmvp8.jpg",
+    "imageUrl": "https://pbs.twimg.com/media/HUJZGgSbUAAmvp8.jpg",
+    "prompt": "Photographic extreme beauty macro of the woman from the reference image, keeping recognizable facial features, natural skin tone, and nose stud. Precise eyelash definition, subtle glossy rose lips, natural soft skin texture. Large softbox lighting casting gentle gradients across cheeks against warm beige. Three-quarter angle framing from chin to forehead, modest covered neckline. True photographic realism."
+  }
+]
