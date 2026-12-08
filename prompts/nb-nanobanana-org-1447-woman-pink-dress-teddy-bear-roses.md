@@ -1,14 +1,16 @@
 # Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.webp" alt="Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses" width="720" />
+> 粉裙、泰迪熊与玫瑰
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/32477b2d56eebb9877ebc0c958885c3fe7ad9c711650a1149066a7a11498d764.webp" alt="Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@nanobanana.org](https://nanobanana.org/banana-prompts#inspiration-1447)
+- **Published:** 2026-05-25
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @nanobanana.org
 
 ## Prompt
 
@@ -44,4 +46,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

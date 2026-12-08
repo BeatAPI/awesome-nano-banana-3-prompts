@@ -1,14 +1,16 @@
 # Ultra Realistic Luxury Lifestyle Portrait Beautiful Young
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.webp" alt="Ultra Realistic Luxury Lifestyle Portrait Beautiful Young" width="720" />
+> 铂金发色时尚人像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/4c7ecfe7665e9cd0381b9dbb83ae7d21365f1f1e0ffb04f98bcdc9a95c6e3e66.webp" alt="Ultra Realistic Luxury Lifestyle Portrait Beautiful Young" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@Document195](https://x.com/Document195/status/2061418566575087804)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @Document195
 
 ## Prompt
 
@@ -18,4 +20,4 @@ Ultra-realistic luxury lifestyle portrait of a beautiful young woman with long w
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

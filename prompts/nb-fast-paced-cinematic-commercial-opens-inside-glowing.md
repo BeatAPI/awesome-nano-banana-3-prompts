@@ -1,14 +1,16 @@
 # Fast Paced Cinematic Commercial Opens Inside Glowing
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-fast-paced-cinematic-commercial-opens-inside-glowing.webp" alt="Fast Paced Cinematic Commercial Opens Inside Glowing" width="720" />
+> 霓虹都市商业广告
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/feaf63077073633653f45278434ed3a0e6d4c92ea5670373122c8647dd003f1e.webp" alt="Fast Paced Cinematic Commercial Opens Inside Glowing" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@UrMeer289](https://x.com/UrMeer289/status/2058397766163054705)
+- **Published:** 2026-05-24
 - **Tags:** product, self-hosted
-- **Creator Credit:** @UrMeer289
 
 ## Prompt
 
@@ -32,4 +34,4 @@ Style: High-energy fast-food commercial, ultra appetizing food cinematography, g
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

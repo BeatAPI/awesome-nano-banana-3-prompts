@@ -1,14 +1,16 @@
 # Stunning American Air Hostess Sharp Beautiful Facial
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-stunning-american-air-hostess-sharp-beautiful-facial.webp" alt="Stunning American Air Hostess Sharp Beautiful Facial" width="720" />
+> 空乘人员时装肖像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/f1bf03db16f2beb26649c5a2a0109b82b1650513b6dd2f0926aaf73c66cf9e95.webp" alt="Stunning American Air Hostess Sharp Beautiful Facial" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@KeorUnreal](https://x.com/KeorUnreal/status/2057463250048987153)
+- **Published:** 2026-05-21
 - **Tags:** product, self-hosted
-- **Creator Credit:** @KeorUnreal
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A stunning American air hostess with sharp beautiful facial features, long volum
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

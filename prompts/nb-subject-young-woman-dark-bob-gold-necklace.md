@@ -1,14 +1,16 @@
 # Subject Young Woman Dark Bob Gold Necklace
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-subject-young-woman-dark-bob-gold-necklace.webp" alt="Subject Young Woman Dark Bob Gold Necklace" width="720" />
+> 金饰与短发镜面自拍
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/df759f0dd0155e7984b01486652fff7b86a329fe168ea34984ba28604a0eda36.webp" alt="Subject Young Woman Dark Bob Gold Necklace" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@_Shadow__byte_](https://x.com/_Shadow__byte_/status/2061098693432877481)
+- **Published:** 2026-05-31
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @_Shadow__byte_
 
 ## Prompt
 
@@ -21,4 +23,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

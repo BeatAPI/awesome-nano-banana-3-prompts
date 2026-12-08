@@ -1,14 +1,16 @@
 # Vintage Style Illustration Depicts Surreal Scene Cat
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-vintage-style-illustration-depicts-surreal-scene-cat.webp" alt="Vintage Style Illustration Depicts Surreal Scene Cat" width="720" />
+> 飞碟与猫的复古插画
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/a51aaddb30d173d406ad27943335cabea6d02c5d53b3d80cb53b63a8e2a6b771.webp" alt="Vintage Style Illustration Depicts Surreal Scene Cat" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Creative & Illustration
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@heathergreen](https://x.com/heathergreen/status/2058714673072292131)
+- **Published:** 2026-05-25
 - **Tags:** creative, self-hosted
-- **Creator Credit:** @heathergreen
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A vintage-style illustration depicts a surreal scene of a cat being abducted by 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

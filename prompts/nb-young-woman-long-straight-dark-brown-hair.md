@@ -1,14 +1,16 @@
 # Young Woman Long Straight Dark Brown Hair
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-young-woman-long-straight-dark-brown-hair.webp" alt="Young Woman Long Straight Dark Brown Hair" width="720" />
+> 自然光下的长发肖像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/7bee0e88d76047abb21c5e5252491b6e6cca8d784ec154a8011c8c9c1ae92133.webp" alt="Young Woman Long Straight Dark Brown Hair" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@RuzainaMeer](https://x.com/RuzainaMeer/status/2058727643022012553)
+- **Published:** 2026-05-25
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @RuzainaMeer
 
 ## Prompt
 
@@ -18,4 +20,4 @@ Young woman with long straight dark brown hair, brown eyes, light olive skin, so
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

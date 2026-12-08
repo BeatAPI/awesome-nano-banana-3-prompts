@@ -1,14 +1,16 @@
 # Create Ultra Realistic Luxury Pink Balletcore Editorial
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp" alt="Create Ultra Realistic Luxury Pink Balletcore Editorial" width="720" />
+> 芭蕾风粉色时尚四格
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/297b4c1bc316e4ef35d01cec59724d09727703163523e5949bb3aabebe209105.webp" alt="Create Ultra Realistic Luxury Pink Balletcore Editorial" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@astronomerozge1](https://x.com/astronomerozge1/status/2057120431337841002)
+- **Published:** 2026-05-20
 - **Tags:** product, self-hosted
-- **Creator Credit:** @astronomerozge1
 
 ## Prompt
 
@@ -34,4 +36,4 @@ Keep everything premium, realistic, sharp and editorial. Same identity across al
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

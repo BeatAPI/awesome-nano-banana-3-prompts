@@ -1,14 +1,16 @@
 # Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.webp" alt="Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic" width="720" />
+> 玩偶与怀旧胶片色调
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/5d06673e65486050c85ca1291382ea54a266e9420dfde376da1b23c35738f8c1.webp" alt="Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@nanobanana.org](https://nanobanana.org/banana-prompts#inspiration-1430)
+- **Published:** 2026-05-25
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @nanobanana.org
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A cinematic video of a girl playing with a doll, depicted in soft, film-like col
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

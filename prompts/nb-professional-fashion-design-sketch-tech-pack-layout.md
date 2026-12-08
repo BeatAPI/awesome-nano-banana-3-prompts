@@ -1,14 +1,16 @@
 # Professional Fashion Design Sketch Tech Pack Layout
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-professional-fashion-design-sketch-tech-pack-layout.webp" alt="Professional Fashion Design Sketch Tech Pack Layout" width="720" />
+> 时装设计图与工艺说明
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/fa6785c5b509569c1a2fefb837e6e958ba53bddb12de408d7bef37ff571a6f22.webp" alt="Professional Fashion Design Sketch Tech Pack Layout" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@Minahil42298354](https://x.com/Minahil42298354/status/2061369866079080662)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @Minahil42298354
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A professional fashion design sketch and tech pack layout presented on a texture
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

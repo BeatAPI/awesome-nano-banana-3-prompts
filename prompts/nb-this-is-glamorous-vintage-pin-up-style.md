@@ -1,14 +1,16 @@
 # This Is Glamorous Vintage Pin Up Style
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-this-is-glamorous-vintage-pin-up-style.webp" alt="This Is Glamorous Vintage Pin Up Style" width="720" />
+> 红色后台的复古人像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/106daf78e9e9ecc5b4a6dc19dd1770a7bf79c2939065aa9ddf2213a1a80e7261.webp" alt="This Is Glamorous Vintage Pin Up Style" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@KeorUnreal](https://x.com/KeorUnreal/status/2061172944039260593)
+- **Published:** 2026-05-31
 - **Tags:** product, self-hosted
-- **Creator Credit:** @KeorUnreal
 
 ## Prompt
 
@@ -31,4 +33,4 @@ Overall vibe: Sultry, confident, and retro-inspired burlesque/pin-up aesthetics 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

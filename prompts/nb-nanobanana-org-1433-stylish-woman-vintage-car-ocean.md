@@ -1,14 +1,16 @@
 # Nanobanana Org 1433 Stylish Woman Vintage Car Ocean
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.webp" alt="Nanobanana Org 1433 Stylish Woman Vintage Car Ocean" width="720" />
+> 海边的老爷车人像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/d7466362bc843101a502a289661ca5cb8169ee016cf604aa26b07e3a38883445.webp" alt="Nanobanana Org 1433 Stylish Woman Vintage Car Ocean" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@nanobanana.org](https://nanobanana.org/banana-prompts#inspiration-1433)
+- **Published:** 2026-05-25
 - **Tags:** product, self-hosted
-- **Creator Credit:** @nanobanana.org
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A stylish young woman with short pastel blue hair and red sunglasses stands conf
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

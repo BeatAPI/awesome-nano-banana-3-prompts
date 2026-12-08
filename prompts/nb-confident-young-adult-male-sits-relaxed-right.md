@@ -1,14 +1,16 @@
 # Confident Young Adult Male Sits Relaxed Right
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-confident-young-adult-male-sits-relaxed-right.webp" alt="Confident Young Adult Male Sits Relaxed Right" width="720" />
+> 坐姿男性正面肖像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/82cf6de93e15fe3f3da0880b9d849cd18fd59a667ddddeaea07a463cddfb7519.webp" alt="Confident Young Adult Male Sits Relaxed Right" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@pictsbyai](https://x.com/pictsbyai/status/2058105672575635856)
+- **Published:** 2026-05-23
 - **Tags:** product, self-hosted
-- **Creator Credit:** @pictsbyai
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A confident young adult male sits relaxed in the right side of the frame, angled
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

@@ -1,14 +1,16 @@
 # Shot Type 4 Panel Photobooth Strip Layout
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-shot-type-4-panel-photobooth-strip-layout.webp" alt="Shot Type 4 Panel Photobooth Strip Layout" width="720" />
+> 四格拍贴照片
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/7afd372f9c8e45342de6eacaf9496248b557f917a7470a59f8710f73af7e07a1.webp" alt="Shot Type 4 Panel Photobooth Strip Layout" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@ZaraIrahh](https://x.com/ZaraIrahh/status/2061388754548412771)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @ZaraIrahh
 
 ## Prompt
 
@@ -38,4 +40,4 @@ Setting & Lighting:
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

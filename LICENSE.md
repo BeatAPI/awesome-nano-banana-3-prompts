@@ -23,3 +23,7 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 ## Creator Prompts & Media
 
 All third-party prompts, linked posts, and media outputs remain the property of their respective original creators. Every entry credits the original creator and links to the primary source post. If you are a creator and want an entry updated, credited differently, or removed, please open an issue and we will act promptly.
+
+## Dataset distribution
+
+BeatAPI also offers its original catalog captions, metadata and compilation under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit BeatAPI, link this collection and the license, and indicate changes. Third-party prompts, images and linked posts retain their original rights.

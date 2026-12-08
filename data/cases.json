@@ -1,12 +1,138 @@
 [
   {
+    "id": "flying-ramen",
+    "slug": "flying-ramen",
+    "title": "Ramen noodles suspended above a bowl",
+    "titleZh": "腾空的拉面与溏心蛋",
+    "titleJa": "宙に浮かぶラーメンと半熟卵",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "food photography"
+    ],
+    "author": "@pankajkumar_dev",
+    "sourceUrl": "https://x.com/pankajkumar_dev/status/2130220589290029274",
+    "publishedAt": "Tue Dec 08 08:39:00 +0000 2026",
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/flying-ramen-a96421493967.webp",
+    "width": 1530,
+    "height": 2720,
+    "sha256": "a964214939677d46235328af186e3fceda2c78c74000d2a5b1300d557376c3a6"
+  },
+  {
+    "id": "li-bai-bring-in-the-wine",
+    "slug": "li-bai-bring-in-the-wine",
+    "title": "Li Bai’s Bring in the Wine as a textbook page",
+    "titleZh": "李白《将进酒》教材页",
+    "titleJa": "李白「将進酒」の教科書ページ",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "Chinese typography"
+    ],
+    "author": "@leo114119",
+    "sourceUrl": "https://x.com/leo114119/status/2130164486854340878",
+    "publishedAt": "Tue Dec 08 04:56:04 +0000 2026",
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/li-bai-bring-in-the-wine-b72c5ef84705.webp",
+    "width": 1752,
+    "height": 2336,
+    "sha256": "b72c5ef84705f4f823c85383b3cc3defba5ef786e2839c2d993e9170142ff6cc"
+  },
+  {
+    "id": "nintendo-figurines",
+    "slug": "nintendo-figurines",
+    "title": "Nintendo characters on a figurine stand",
+    "titleZh": "展示台上的任天堂角色全家福",
+    "titleJa": "ひな壇に並ぶ任天堂キャラクター",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "figurines"
+    ],
+    "author": "@yygqdkqk",
+    "sourceUrl": "https://x.com/yygqdkqk/status/2130315215724224703",
+    "publishedAt": "Tue Dec 08 14:55:01 +0000 2026",
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/nintendo-figurines-cef2559e9d93.webp",
+    "width": 2720,
+    "height": 1530,
+    "sha256": "cef2559e9d932697c779d54a45c006e03d79fb660bf03117185cb31e09bf5eb8"
+  },
+  {
+    "id": "maple-bridge",
+    "slug": "maple-bridge",
+    "title": "Night Mooring by Maple Bridge with an ink landscape",
+    "titleZh": "《枫桥夜泊》与水墨河景",
+    "titleJa": "「楓橋夜泊」と水墨の川辺",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "illustrated poetry"
+    ],
+    "author": "@lingo24",
+    "sourceUrl": "https://x.com/lingo24/status/2130208158769660191",
+    "publishedAt": "Tue Dec 08 07:49:37 +0000 2026",
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/maple-bridge-b5dfbc90eb55.webp",
+    "width": 1752,
+    "height": 2336,
+    "sha256": "b5dfbc90eb55d4660a8f5f33e47678a4c5ed133abb0443d759aa940393caa5e2"
+  },
+  {
+    "id": "the-road-to-shu",
+    "slug": "the-road-to-shu",
+    "title": "The Road to Shu in an illustrated poetry textbook",
+    "titleZh": "《蜀道难》长诗排版",
+    "titleJa": "挿絵を添えた「蜀道難」の組版",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "long-form text"
+    ],
+    "author": "@meishengsimon",
+    "sourceUrl": "https://x.com/meishengsimon/status/2130271172717593072",
+    "publishedAt": "Tue Dec 08 12:00:00 +0000 2026",
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/the-road-to-shu-f1a6407afa8f.webp",
+    "width": 900,
+    "height": 1200,
+    "sha256": "f1a6407afa8ff626fca3a24d433db7807f00cf2a4623204a5cc5c68d59383db3"
+  },
+  {
+    "id": "ballad-of-long-song",
+    "slug": "ballad-of-long-song",
+    "title": "Ballad of the Long Song with small-print reading questions",
+    "titleZh": "《长歌行》与小字号阅读题",
+    "titleJa": "「長歌行」と小さな活字の設問",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "small print"
+    ],
+    "author": "@ysoke145",
+    "sourceUrl": "https://x.com/ysoke145/status/2130225506180325425",
+    "publishedAt": "Tue Dec 08 08:58:33 +0000 2026",
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/ballad-of-long-song-181806a80a3f.webp",
+    "width": 900,
+    "height": 1200,
+    "sha256": "181806a80a3f9981598413585f804173817d2ef1f44ec95af78f22d8f6e4bb6b"
+  },
+  {
     "id": "nb21-yellow-staircase",
     "slug": "nb21-yellow-staircase",
     "title": "Yellow staircase and emerald dress",
-    "titleZh": "芥末黄楼梯与祖母绿连衣裙电影剧照",
+    "titleZh": "黄色楼梯与绿裙",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana 2.1 Baseline",
+    "modelTag": "Nano Banana 2.1",
     "tags": [
       "cinematic",
       "color-clash"
@@ -14,33 +140,43 @@
     "author": "Google DeepMind",
     "localPreview": "./assets/previews/nb21-yellow-staircase.webp",
     "prompt": "A 16:9 horizontal cinematic still, shot from street level looking up at the sharp diagonal steel exterior staircase of a two-story retro motel painted vibrant mustard-yellow against a flamingo-pink stucco facade. An adult woman in an emerald-green mini dress descends the staircase, her hand trailing along the yellow railing. The bright yellow, pink, and green color clash creates a delightful, sun-drenched cinematic mood.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-yellow-staircase.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/92e8f59a7b9800a91c73ed390f51c2bb6cbea7fff98cc3fc688d89e436226886.webp",
+    "sourceUrl": "https://deepmind.google/models/gemini-image/flash/#caption-10f88f33-6bf4-4a23-bc28-4c45e05ee853",
+    "titleJa": "黄色い階段と緑のドレス",
+    "width": 640,
+    "height": 360,
+    "sha256": "92e8f59a7b9800a91c73ed390f51c2bb6cbea7fff98cc3fc688d89e436226886"
   },
   {
     "id": "nb21-circular-stairwell",
     "slug": "nb21-circular-stairwell",
     "title": "Circular concrete stairwell portrait",
-    "titleZh": "黑白粗野主义圆形楼梯间人像",
+    "titleZh": "圆形楼梯间人像",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana 2.1 Baseline",
+    "modelTag": "Nano Banana 2.1",
     "tags": [
       "portrait",
       "bw"
     ],
     "author": "@ChillaiKalan__",
     "localPreview": "./assets/previews/nb21-circular-stairwell.webp",
-    "prompt": "Black and white fine-art architectural portrait photography, vertical 4:5 portrait format. A perfectly circular porthole-shaped cutout reveals a brutalist concrete stairwell, while everything outside the circle is flat, solid near-black charcoal (#161616), with a thin crisp white rectangular border line inset a few millimeters from the frame edge. Inside the circle: wide concrete steps rising diagonally from left to right, a slim dark metal handrail, a lone man walking up the stairs looking directly into the 85mm f/1.4 portrait lens, sharp eye contact, fine film grain, no color, no text.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-circular-stairwell.webp"
+    "prompt": "Black and white fine-art architectural portrait photography, vertical 4:5 portrait format. A perfectly circular porthole-shaped cutout reveals a brutalist concrete stairwell, while everything outside the circle is flat, solid near-black charcoal (#161616), with a thin crisp white rectangular border line inset a few millimeters from the frame edge. The circle sits slightly above center, with the thick, weathered concrete ring edge visible on the left side.\n\nInside the circle: wide concrete steps rising diagonally from left to right, a slim dark metal handrail running parallel along the diagonal, a large curved concrete wall on the right catching a hard shaft of direct sunlight that creates a bright white diagonal shape, a dark curved ceiling overhang at the top right, and rough concrete texture on the left wall. Extremely high contrast, deep crushed blacks, bright highlights, strong geometric lines and curves.\n\nA lone man is walking up the stairs in the lower right of the circle, caught mid-step, one hand lightly sliding along the metal handrail. His body is angled up the staircase, but his head is turned and he looks directly into the camera lens, making strong eye contact with the viewer. He is clearly visible, not a silhouette: bareheaded with short dark hair, no hat, no cap, wearing a dark long coat, face lit by the sunbeam on one side, with a calm, serious expression. His face is the sharpest point in the image, with crisp eyes, skin texture, and defined jawline, in razor-sharp focus.\n\nShot on an 85mm f/1.4 portrait lens, shallow depth of field, the stairs, handrail, and concrete walls behind and in front of him fall into a soft, creamy blur, with gentle compression of the stairwell geometry. Moody, minimalist, cinematic, fine film grain, no color, no text.",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/9522f5202ad35004bb6518b58f1cc9c6631326941e2c636bad0cca273a6ef6ae.webp",
+    "sourceUrl": "https://x.com/ChillaiKalan__/status/2107688620081738000",
+    "titleJa": "円形の階段室で撮るポートレート",
+    "width": 640,
+    "height": 857,
+    "sha256": "9522f5202ad35004bb6518b58f1cc9c6631326941e2c636bad0cca273a6ef6ae"
   },
   {
     "id": "nb21-vienna-clock",
     "slug": "nb21-vienna-clock",
     "title": "Viennese café brass clock reading 4:37",
-    "titleZh": "维也纳咖啡馆黄铜钟（精准指向 4:37）",
+    "titleZh": "维也纳咖啡馆里的铜钟",
     "categoryId": "product-commercial",
     "category": "Product & Precision Detail",
-    "modelTag": "Nano Banana 2.1 Baseline",
+    "modelTag": "Nano Banana 2.1",
     "tags": [
       "exact-time",
       "photorealism"
@@ -48,16 +184,21 @@
     "author": "@EmilioSchwaiger",
     "localPreview": "./assets/previews/nb21-vienna-clock.webp",
     "prompt": "A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a steaming melange on the marble table below it",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-vienna-clock.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/7cc36d3fc1678063c038644cb1ca1427128ab53b76c761013cc185d09fc9b6a4.webp",
+    "sourceUrl": "https://x.com/EmilioSchwaiger/status/2107916406498984411",
+    "titleJa": "ウィーンのカフェの真鍮時計",
+    "width": 640,
+    "height": 640,
+    "sha256": "7cc36d3fc1678063c038644cb1ca1427128ab53b76c761013cc185d09fc9b6a4"
   },
   {
     "id": "nbpro-abc-of-jobs",
     "slug": "nbpro-abc-of-jobs",
     "title": "ABC of Jobs illustrated poster",
-    "titleZh": "A–Z 职业字母表儿童插画海报",
+    "titleZh": "职业字母表海报",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro Baseline",
+    "modelTag": "Nano Banana Pro",
     "tags": [
       "poster",
       "typography"
@@ -65,33 +206,43 @@
     "author": "@LamarMandrews",
     "localPreview": "./assets/previews/nbpro-abc-of-jobs.webp",
     "prompt": "Create a colorful ‘ABC of Jobs’ poster for kids with cute illustrations for each letter A–Z. Bright colors, bold letters, simple details, clean layout.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nbpro-abc-of-jobs.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/f23fd45fddc00729c3a58a0b9c3603b299ecc2e4f6f383a71e8a071515e0d16d.webp",
+    "sourceUrl": "https://x.com/LamarMandrews/status/1998460480852291892",
+    "titleJa": "職業を学ぶアルファベットポスター",
+    "width": 640,
+    "height": 640,
+    "sha256": "f23fd45fddc00729c3a58a0b9c3603b299ecc2e4f6f383a71e8a071515e0d16d"
   },
   {
     "id": "nbpro-ayam-geprek",
     "slug": "nbpro-ayam-geprek",
     "title": "Deconstructed Ayam Geprek infographic",
-    "titleZh": "印尼脆皮炸鸡分层解构信息图",
+    "titleZh": "印尼脆皮炸鸡分层图解",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro Baseline",
+    "modelTag": "Nano Banana Pro",
     "tags": [
       "infographic",
       "food"
     ],
     "author": "@woleswoosh",
     "localPreview": "./assets/previews/nbpro-ayam-geprek.webp",
-    "prompt": "Create a hyper-realistic infographic of authentic Ayam Geprek (crushed whole leg), deconstructed to show the texture of the crispy golden-brown fried chicken batter, the tender smashed meat, and the glistening sambal bawang topping. Label each layer including the steaming white rice and fresh cucumber garnish (on an ayam jago plate) with its flavor profile.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nbpro-ayam-geprek.webp"
+    "prompt": "Create a hyper-realistic infographic of authentic Ayam Geprek (chrused whole leg), deconstructed to show the texture of the crispy golden-brown fried chicken batter, the tender smashed meat, and the glistening, sambal bawang topping. Label each layer including the steaming white rice and fresh cucumber garnish (on a ayam jago plate) with its flavor profile.",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/f5e265aba513592df241536cd52f8a081c4f1724be5adba359a871490a3d9e6c.webp",
+    "sourceUrl": "https://x.com/woleswoosh/status/1994773362875535462",
+    "titleJa": "インドネシア風フライドチキンの分解図",
+    "width": 640,
+    "height": 349,
+    "sha256": "f5e265aba513592df241536cd52f8a081c4f1724be5adba359a871490a3d9e6c"
   },
   {
     "id": "nb-scene-setting-minimalist-high-fashion-studio-portrait",
     "slug": "nb-scene-setting-minimalist-high-fashion-studio-portrait",
     "title": "Scene Setting Minimalist High Fashion Studio Portrait",
-    "titleZh": "Scene Setting Minimalist High Fashion Studio Portrait",
+    "titleZh": "极简时装棚拍",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -99,16 +250,22 @@
     "author": "@GlenaJenne",
     "localPreview": "./assets/previews/nb-scene-setting-minimalist-high-fashion-studio-portrait.webp",
     "prompt": "{\n  \"scene\": {\n    \"setting\": \"minimalist high-fashion studio portrait\",\n    \"background\": \"clean seamless light gray studio backdrop with subtle tonal gradients, smooth professional photography environment, distraction-free luxury editorial setting\",\n    \"lighting\": \"soft diffused beauty lighting from large studio softboxes, gentle wraparound illumination, realistic skin highlights, balanced shadows, natural light falloff, premium fashion campaign lighting\"\n  },\n  \"subject\": {\n    \"type\": \"female\",\n    \"pose\": \"seated on a minimalist rectangular pedestal, one leg crossed elegantly over the other, hands naturally holding cardigan belt, torso facing camera, relaxed and refined posture\",\n    \"expression\": \"soft open-mouth expression, calm and effortless confidence, subtle luxury fashion mood\",\n    \"face\": \"Use uploaded reference image, keep identity exact, preserve facial proportions, realistic skin texture with visible pores, natural complexion variation, authentic beauty details\",\n    \"hair\": \"Use uploaded reference image color, keep identity exact, shoulder-lengt with soft waves and natural volume, realistic individual strands, light movement around face\",\n    \"eyes\": \"Use uploaded reference image, keep identity exact, natural catchlights and realistic eye detail\",\n    \"skin\": \"natural skin tone with realistic texture, visible pores, subtle imperfections, soft daylight highlights, authentic subsurface scattering\",\n    \"body\": \"accurate anatomy, realistic proportions, natural posture and body structure\"\n  },\n  \"clothing\": {\n    \"outfit\": \"oversized orange luxury knit cardigan dress with black contrast piping, deep V neckline, decorative pockets, premium cashmere texture, realistic fabric folds, natural draping and button details\",\n    \"footwear\": \"metallic champagne gold strappy high-heel sandals with realistic leather texture and reflective surfaces\",\n    \"accessories\": \"minimal jewelry, understated luxury styling\"\n  },\n  \"environment_details\": {\n    \"props\": \"minimalist studio pedestal with smooth matte finish\",\n    \"atmosphere\": \"clean luxury fashion editorial, sophisticated magazine photoshoot environment\",\n    \"details\": \"realistic knit texture, natural fabric compression, subtle shadow gradients, authentic studio reflections, premium fashion styling\"\n  },\n  \"camera\": {\n    \"angle\": \"eye-level fashion portrait angle\",\n    \"framing\": \"full-body vertical composition centered on subject\",\n    \"focus\": \"sharp focus on subject with subtle background separation\",\n    \"lens\": \"85mm professional portrait lens with natural compression and realistic depth\",\n    \"settings\": \"f/2.8 aperture, ISO 100, 1/200 shutter speed, full-frame mirrorless camera\"\n  },\n  \"style\": {\n    \"realism\": \"ultra realistic luxury fashion photography\",\n    \"color_tone\": \"soft blush pinks, neutral grays, warm skin tones, refined editorial palette\",\n    \"effects\": \"natural studio lighting, realistic skin rendering, subtle dynamic range enhancement, authentic optical behavior\",\n    \"details\": \"high-detail textures, visible skin pores, realistic hair strands, premium fabric rendering, natural imperfections preserved, DSLR realism, non-CGI appearance\"\n  },\n  \"post_processing\": {\n    \"retouching\": \"minimal professional editorial retouching while preserving natural skin texture\",\n    \"sharpening\": \"selective detail enhancement on face, hair and clothing textures\",\n    \"grain\": \"very subtle luxury fashion film grain\",\n    \"watermark\": \"glenajenner in white text at bottom-left corner\"\n  }\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-scene-setting-minimalist-high-fashion-studio-portrait.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/291278bbbc3dcb22721874ba8f2fb4076d2efcadba7db5c5919aa6d765ae9871.webp",
+    "sourceUrl": "https://x.com/GlenaJenne/status/2061448586735571307",
+    "publishedAt": "2026-06-01",
+    "titleJa": "ミニマルなスタジオ撮影",
+    "width": 640,
+    "height": 953,
+    "sha256": "291278bbbc3dcb22721874ba8f2fb4076d2efcadba7db5c5919aa6d765ae9871"
   },
   {
     "id": "nb-scene-setting-elegant-vintage-inspired-indoor-fashion",
     "slug": "nb-scene-setting-elegant-vintage-inspired-indoor-fashion",
     "title": "Scene Setting Elegant Vintage Inspired Indoor Fashion",
-    "titleZh": "Scene Setting Elegant Vintage Inspired Indoor Fashion",
+    "titleZh": "复古粉色时装摄影棚",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -116,16 +273,22 @@
     "author": "@GlenaJenne",
     "localPreview": "./assets/previews/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.webp",
     "prompt": "{\n  \"scene\": {\n    \"setting\": \"elegant vintage-inspired indoor fashion studio\",\n    \"background\": \"soft pastel pink paneled walls with delicate floral wallpaper above, subtle decorative wall ornaments, warm wooden parquet flooring with natural texture and slight wear marks, refined feminine atmosphere\",\n    \"lighting\": \"soft diffused studio daylight mixed with gentle window light, realistic skin highlights, smooth shadow transitions, subtle ambient bounce lighting, natural light falloff across room\"\n  },\n  \"subject\": {\n    \"type\": \"female\",\n    \"pose\": \"low crouching pose with knees bent, body angled sideways toward camera, arms resting naturally forward, shoulders relaxed, graceful posture emphasizing elegance and confidence\",\n    \"expression\": \"eyes closed with relaxed facial muscles, soft parted lips, serene and dreamy mood, calm luxurious presence\",\n    \"face\": \"Use uploaded reference image, keep identity exact, preserve natural facial proportions, realistic skin texture with visible pores, subtle peach fuzz, natural imperfections, no artificial smoothing\",\n    \"hair\": \"Use uploaded reference image, keep identity exact, shoulder-length hair with soft natural waves, realistic individual strands, slight volume and natural movement\",\n    \"eyes\": \"Use uploaded reference image, keep identity exact, closed eyes with natural eyelash detail\",\n    \"skin\": \"natural skin tone with realistic subsurface scattering, soft highlights on cheeks, shoulders and legs, authentic texture and natural tonal variation\",\n    \"body\": \"accurate anatomy, realistic proportions, natural muscle structure and posture\"\n  },\n  \"clothing\": {\n    \"outfit\": \"luxury white satin corset mini dress with lace detailing, off-shoulder straps, delicate fabric folds, realistic satin sheen, lace trim and pearl embellishments around waist\",\n    \"footwear\": \"white pointed high heels with decorative bow accents and realistic leather texture\",\n    \"accessories\": \"layered pearl necklaces, pearl earrings, sheer translucent opera gloves, subtle elegant styling\"\n  },\n  \"environment_details\": {\n    \"props\": \"decorative wall moldings, floral wallpaper details, polished wooden floor reflections\",\n    \"atmosphere\": \"romantic luxury fashion editorial with vintage French-inspired aesthetics\",\n    \"details\": \"realistic fabric physics, authentic lace texture, natural floor reflections, subtle shadow gradients, fine jewelry reflections, delicate glove transparency\"\n  },\n  \"camera\": {\n    \"angle\": \"eye-level fashion portrait perspective\",\n    \"framing\": \"full-body vertical composition capturing entire pose and surrounding environment\",\n    \"focus\": \"sharp focus on subject with gentle background depth separation\",\n    \"lens\": \"50mm professional full-frame lens, realistic optical compression, natural depth of field\",\n    \"settings\": \"f/2.8 aperture, ISO 200, 1/160 shutter speed, high-end mirrorless camera\"\n  },\n  \"style\": {\n    \"realism\": \"ultra realistic luxury fashion photography\",\n    \"color_tone\": \"soft pastel pinks, warm whites, natural skin tones, elegant muted palette\",\n    \"effects\": \"natural lighting, realistic skin rendering, subtle filmic dynamic range, authentic lens characteristics\",\n    \"details\": \"extreme detail preservation, visible skin pores, realistic hair strands, natural imperfections, true-to-life textures, professional editorial quality, DSLR realism, non-CGI appearance\"\n  },\n  \"post_processing\": {\n    \"retouching\": \"minimal professional beauty retouching while preserving natural skin texture\",\n    \"sharpening\": \"selective facial and fabric detail enhancement\",\n    \"grain\": \"very subtle professional film grain\",\n    \"watermark\": \"glenajenner in white text at bottom-left corner\"\n  }\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/320272106de9ab164b6c6b825d133d4741d7919976a9b6ab8ec4ddcde92bf8c5.webp",
+    "sourceUrl": "https://x.com/GlenaJenne/status/2061441413385277928",
+    "publishedAt": "2026-06-01",
+    "titleJa": "淡いピンクのレトロな撮影室",
+    "width": 640,
+    "height": 1146,
+    "sha256": "320272106de9ab164b6c6b825d133d4741d7919976a9b6ab8ec4ddcde92bf8c5"
   },
   {
     "id": "nb-take-still-shots-both-main-characters-woman",
     "slug": "nb-take-still-shots-both-main-characters-woman",
     "title": "Take Still Shots Both Main Characters Woman",
-    "titleZh": "Take Still Shots Both Main Characters Woman",
+    "titleZh": "飞行员与搭档的双人剧照",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -133,16 +296,22 @@
     "author": "@Framer_X",
     "localPreview": "./assets/previews/nb-take-still-shots-both-main-characters-woman.webp",
     "prompt": "take still shots of both main characters (the woman with the horns and the main pilot), and use the following prompt to create their children characters:\n\n\"Based on the attached images, create 2 kids of these characters sitting on a sofa in a retro-futuristic living room.\n\nThe younger boy should have blue skin like the woman and wear a purple pilot suit like the man and look surprised.\n\nThe older girl should have Aries-like hair horns like the woman and white skin like the man. She should wear a blue futuristic costume and look bored.\"",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-take-still-shots-both-main-characters-woman.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/67ef0aef1970f980a2b73c477be35e7f69e3daa7b9a4e6260fa5932dc4a2e419.webp",
+    "sourceUrl": "https://x.com/Framer_X/status/2061440508497637649",
+    "publishedAt": "2026-06-01",
+    "titleJa": "パイロットと相棒のスチル",
+    "width": 640,
+    "height": 319,
+    "sha256": "67ef0aef1970f980a2b73c477be35e7f69e3daa7b9a4e6260fa5932dc4a2e419"
   },
   {
     "id": "nb-4k-raw-hd-photograph-sydney-sweeney-long",
     "slug": "nb-4k-raw-hd-photograph-sydney-sweeney-long",
     "title": "4K Raw Hd Photograph Sydney Sweeney Long",
-    "titleZh": "4K Raw Hd Photograph Sydney Sweeney Long",
+    "titleZh": "深焦室内人像",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -150,16 +319,22 @@
     "author": "@Ankit_patel211",
     "localPreview": "./assets/previews/nb-4k-raw-hd-photograph-sydney-sweeney-long.webp",
     "prompt": "A 4K raw HD photograph of Sydney Sweeney with long blonde hair, captured in an ultra-sharp deep-focus indoor scene with absolutely no background blur. She stands with her body bent forward and both hands resting naturally on a dark teal velvet stool while looking back over her shoulder toward the camera. She wears a fitted white halter crop top with a small elegant 'Love' detail near the hem, a blue denim pleated skirt, and clear platform high heels. Every detail from skin texture and fabric weave to wood grain flooring and background objects is rendered with extreme clarity. Behind her are sheer off-white curtains with visible texture, assorted green potted plants, a black abstract metal floor sculpture, and a subtle purple neon 'Love' sign in the backdrop. Natural high dynamic range lighting with realistic film grain, Sony A7R IV, 35mm lens, f/16 deep focus, hyper-realistic editorial photography, 4K RAW aesthetic. Aspect ratio: 4:5.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-4k-raw-hd-photograph-sydney-sweeney-long.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/9a9a8268c05eef211fa5a541a825310d6d7b3badab0f64f0a7188c3ab43b2e36.webp",
+    "sourceUrl": "https://x.com/Ankit_patel211/status/2061434976755986561",
+    "publishedAt": "2026-06-01",
+    "titleJa": "室内でのパンフォーカス撮影",
+    "width": 640,
+    "height": 794,
+    "sha256": "9a9a8268c05eef211fa5a541a825310d6d7b3badab0f64f0a7188c3ab43b2e36"
   },
   {
     "id": "nb-4k-raw-hd-photograph-devoid-all-background",
     "slug": "nb-4k-raw-hd-photograph-devoid-all-background",
     "title": "4K Raw Hd Photograph Devoid All Background",
-    "titleZh": "4K Raw Hd Photograph Devoid All Background",
+    "titleZh": "天鹅绒圆凳旁的人像",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -167,16 +342,22 @@
     "author": "@KeorUnreal",
     "localPreview": "./assets/previews/nb-4k-raw-hd-photograph-devoid-all-background.webp",
     "prompt": "A 4K raw HD photograph, devoid of all background blur and exhibiting deep depth of field, captures the young woman from image_0.png with bent forward body and hands resting on dark teal velvet stool. She retains her long brown hair, pose, expression, white halter crop top, blue denim pleated skirt, and clear platform high heels. Her body and all clothing details are rendered with extreme, tactile sharpness. The entire indoor scene, from the woman and the stool in the foreground to the potted plants, the sheered curtains, and the black metal floor sculpture in the background, is in sharp, crisp focus, showing fine textures like wood grain on the floor, individual fabric weaves, and the sculpture's intricate metallic structure. The image has the uncompressed, high dynamic range look of a raw photo file with natural grain. Lighting is even and detailed. The perspective is eye-level, capturing the whole scene clearly. Aspect ratio: 4:5.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-4k-raw-hd-photograph-devoid-all-background.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/e73c779be6733ecb0e167096b9ee61a28799768fbd3ce8916cfce9e1bce071e2.webp",
+    "sourceUrl": "https://x.com/KeorUnreal/status/2061425365197746295",
+    "publishedAt": "2026-06-01",
+    "titleJa": "ベルベットのスツールと人物",
+    "width": 640,
+    "height": 1146,
+    "sha256": "e73c779be6733ecb0e167096b9ee61a28799768fbd3ce8916cfce9e1bce071e2"
   },
   {
     "id": "nb-core-concept-streetwear-product-catalog-layout-showcasing",
     "slug": "nb-core-concept-streetwear-product-catalog-layout-showcasing",
     "title": "Core Concept Streetwear Product Catalog Layout Showcasing",
-    "titleZh": "Core Concept Streetwear Product Catalog Layout Showcasing",
+    "titleZh": "台语主题街头服装目录",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -184,16 +365,22 @@
     "author": "@7FadedMoons",
     "localPreview": "./assets/previews/nb-core-concept-streetwear-product-catalog-layout-showcasing.webp",
     "prompt": "{\n  \"core_concept\": \"A streetwear product catalog layout showcasing a vibrant apparel line promoting the Taiwanese language, blending dynamic lifestyle photography with clean product inserts.\",\n  \"layout_and_composition\": \"A main background image of models walking down a street, overlaid with clean, white-bordered inset boxes displaying individual clothing items. The layout features a clean grid aesthetic and is completely free of any price tags, text labels, or product descriptions.\",\n  \"subjects\": {\n    \"models\": \"A diverse group of young Taiwanese adults and an energetic kid.\",\n    \"poses\": \"Dynamic, in-motion, laughing, confident street-style posing in the main lifestyle image.\",\n    \"apparel_and_accessories\": [\n      \"Oversized graphic t-shirts\",\n      \"Structured baseball hats\",\n      \"Canvas tote bags\",\n      \"Denim jackets with large back patches\",\n      \"Bucket hats\",\n      \"Pullover hoodies\",\n      \"Enamel pins and badges\"\n    ]\n  },\n  \"typography_and_logos\": {\n    \"phrases\": [\n      \"You need to learn Taiwanese\",\n      \"你 ài 學台灣話\"\n    ],\n    \"style\": \"Bold, colorful, vibrant and contemporary streetwear typography, highly legible, modern graphic design.\",\n    \"placement\": \"Prominently featured on all items: chest of t-shirts and hoodies, embroidered on baseball and bucket hats, printed on tote bags, and displayed on enamel pins.\"\n  },\n  \"aesthetic_parameters\": {\n    \"style\": \"Urban streetwear lookbook combined with a modern e-commerce catalog layout.\",\n    \"lighting\": \"Bright natural sunlight for the lifestyle shot, mixed with clean, even studio lighting for the isolated product insets.\",\n    \"setting\": \"A blurred, bustling modern Taiwanese cityscape in the background of the main image to make the subjects pop.\"\n  },\n  \"generation_settings\": {\n    \"aspect_ratio\": \"16:9\",\n    \"negative_prompt\": \"price tags, price text, numbers, dollar signs, currency symbols, product labels, description text boxes, blurry, misspelled text, distorted faces, stiff and unnatural poses, dull colors, generic stock photo look, poorly integrated logos.\"\n  }\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-core-concept-streetwear-product-catalog-layout-showcasing.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/4d41743effdc6b0b41565373534713aef533a7573abe3e41b3aed4123c70b8f4.webp",
+    "sourceUrl": "https://x.com/7FadedMoons/status/2061424768038187138",
+    "publishedAt": "2026-06-01",
+    "titleJa": "台湾語をテーマにしたストリートウェアのカタログ",
+    "width": 640,
+    "height": 357,
+    "sha256": "4d41743effdc6b0b41565373534713aef533a7573abe3e41b3aed4123c70b8f4"
   },
   {
     "id": "nb-dont-sleep-this-make-yours-now-prompt",
     "slug": "nb-dont-sleep-this-make-yours-now-prompt",
     "title": "Dont Sleep This Make Yours Now Prompt",
-    "titleZh": "Dont Sleep This Make Yours Now Prompt",
+    "titleZh": "夜生活时尚人像",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -201,16 +388,22 @@
     "author": "@NattyWindstorm",
     "localPreview": "./assets/previews/nb-dont-sleep-this-make-yours-now-prompt.webp",
     "prompt": "Don’t sleep on this!!\n\nMake yours now📷 🤩\n\n{\n  \"prompt\": \"Ultra-realistic luxury nightlife portrait of a beautiful blonde woman sitting inside a premium luxury SUV at night. She has straight shoulder-length platinum blonde hair, luminous skin, light-colored eyes, soft glam makeup, glossy nude lips, subtle contouring, and a confident editorial expression. She is wearing a fitted leopard-print satin camisole with delicate black lace trim and thin spaghetti straps, paired with high-waisted light-wash denim jeans. Elegant gold bracelets and rings adorn her wrists and fingers, adding a sophisticated luxury touch. She is seated casually across the cream leather passenger seat, one arm resting naturally on the seatback while maintaining direct eye contact with the camera. The vehicle interior features premium beige leather upholstery, luxury trim details, and modern cabin design. Outside the windows, a nighttime cityscape with soft bokeh lights creates an exclusive urban atmosphere. Captured using direct flash photography, producing crisp details, glossy skin highlights, realistic shadows, and a high-fashion candid aesthetic. Celebrity off-duty style, luxury lifestyle editorial, modern nightlife fashion campaign, photorealistic textures, natural skin pores, realistic hair strands, magazine-quality photography, luxury SUV ambiance.\",\n\n  \"negative_prompt\": \"blurry, low quality, low resolution, bad anatomy, extra fingers, extra limbs, distorted hands, deformed face, asymmetrical eyes, crossed eyes, duplicate body parts, unrealistic proportions, cartoon, anime, CGI, 3D render, plastic skin, excessive smoothing, oversaturated colors, washed out image, harsh artifacts, watermark, logo, text, grainy image, poor lighting, motion blur, cropped face, unnatural pose, unrealistic jewelry, distorted vehicle interior\",\n\n  \"style\": {\n    \"genre\": \"luxury nightlife editorial\",\n    \"mood\": \"confident, glamorous, sophisticated, exclusive\",\n    \"lighting\": \"direct flash photography with ambient city night lighting\",\n    \"color_palette\": \"cream leather, gold accents, leopard print, black night tones, warm skin tones\",\n    \"aesthetic\": \"celebrity off-duty, luxury lifestyle, fashion editorial, modern nightlife\"\n  },\n\n  \"camera\": {\n    \"camera_model\": \"Canon EOS R5\",\n    \"lens\": \"35mm f/1.4\",\n    \"aperture\": \"f/2.0\",\n    \"iso\": 400,\n    \"shutter_speed\": \"1/200s\",\n    \"flash\": \"on-camera direct flash\",\n    \"focus\": \"sharp focus on eyes and facial details\",\n    \"depth_of_field\": \"moderately shallow\",\n    \"composition\": \"vertical portrait, seated framing, centered subject\"\n  },\n\n  \"environment\": {\n    \"location\": \"luxury SUV interior at night\",\n    \"details\": [\n      \"cream leather seats\",\n      \"city lights through windows\",\n      \"premium vehicle trim\",\n      \"nighttime urban atmosphere\",\n      \"soft bokeh reflections\"\n    ]\n  },\n\n  \"quality_tags\": [\n    \"photorealistic\",\n    \"ultra detailed\",\n    \"8k\",\n    \"HDR\",\n    \"realistic skin texture\",\n    \"natural hair strands\",\n    \"luxury editorial\",\n    \"fashion photography\",\n    \"high-end retouching\",\n    \"cinematic contrast\",\n    \"professional lighting\",\n    \"magazine quality\"\n  ]\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-dont-sleep-this-make-yours-now-prompt.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/85b0b33b00b548819c067dd0830ce2e4d2e0897144c16188dfa237d8a790a25c.webp",
+    "sourceUrl": "https://x.com/NattyWindstorm/status/2061419762228568538",
+    "publishedAt": "2026-06-01",
+    "titleJa": "夜の街のファッションポートレート",
+    "width": 640,
+    "height": 857,
+    "sha256": "85b0b33b00b548819c067dd0830ce2e4d2e0897144c16188dfa237d8a790a25c"
   },
   {
     "id": "nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young",
     "slug": "nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young",
     "title": "Ultra Realistic Luxury Lifestyle Portrait Beautiful Young",
-    "titleZh": "Ultra Realistic Luxury Lifestyle Portrait Beautiful Young",
+    "titleZh": "铂金发色时尚人像",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -218,16 +411,22 @@
     "author": "@Document195",
     "localPreview": "./assets/previews/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.webp",
     "prompt": "Ultra-realistic luxury lifestyle portrait of a beautiful young woman with long wavy platinum-blonde hair, fair luminous skin, light green eyes, and soft natural glam makeup. She is seated elegantly on a cream-colored designer sofa inside an upscale modern café with warm wooden architecture, curved archways, floor-to-ceiling glass walls, and sophisticated interior design. She wears a fitted ivory ribbed athleisure set consisting of a one-shoulder crop top and high-waisted leggings that create a sleek minimalist silhouette. A navy luxury baseball cap and premium black over-ear wireless headphones complete the look. Her hands gently rest on both sides of the headphones while maintaining calm direct eye contact with the camera. A designer monogram shoulder bag with gold hardware sits beside her on the sofa. Natural daylight streams through the café, creating soft highlights, realistic shadows, and warm reflections on the wood surfaces. The atmosphere feels luxurious, relaxed, modern, and effortlessly stylish. Quiet luxury aesthetic, fashion influencer lifestyle, premium travel content, editorial photography, photorealistic skin texture, detailed hair strands, realistic fabric texture, luxury resort café ambiance, magazine-quality image.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-luxury-lifestyle-portrait-beautiful-young.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/4c7ecfe7665e9cd0381b9dbb83ae7d21365f1f1e0ffb04f98bcdc9a95c6e3e66.webp",
+    "sourceUrl": "https://x.com/Document195/status/2061418566575087804",
+    "publishedAt": "2026-06-01",
+    "titleJa": "プラチナブロンドのポートレート",
+    "width": 640,
+    "height": 857,
+    "sha256": "4c7ecfe7665e9cd0381b9dbb83ae7d21365f1f1e0ffb04f98bcdc9a95c6e3e66"
   },
   {
     "id": "nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio",
     "slug": "nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio",
     "title": "Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio",
-    "titleZh": "Modern Sculpture Monochrome Triptych 9X16 Aspect Ratio",
+    "titleZh": "黑白雕塑感三联画",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -235,16 +434,22 @@
     "author": "@frametheory058",
     "localPreview": "./assets/previews/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.webp",
     "prompt": "{\n \"Modern_Sculpture_Monochrome_Triptych_9x16\",\n\"aspect_ratio\": \"9:16\",\n\"style\": \"Minimalist monochrome fashion editorial inspired by modern sculpture aesthetics\",\n\"composition\": {\n\"layout\": \"Three horizontal panels stacked vertically within a 9:16 canvas\",\n\"background\": \"Seamless grey-white studio backdrop with soft gradient falloff\",\n\"continuity_elements\": \"Minimal white crew-neck T-shirt and subtle gold necklace across all frames\"\n},\n\"subject\": {\n\"description\": \"Young male model with short textured dark hair, neatly edged groomed beard, symmetrical bone structure, defined cheekbones\",\n\"expression_tone\": \"Calm, confident, introspective masculinity\",\n\"skin_detail\": \"Authentic skin pores, natural texture, no over-smoothing\"\n},\n\"frames\": [\n{\n\"frame_number\": 1,\n\"type\": \"Half-lit portrait\",\n\"pose\": \"Facing camera, one hand brushing casually through hair\",\n\"lighting\": {\n\"style\": \"Split lighting\",\n\"key_light_position\": \"Camera right at 45 degrees\",\n\"effect\": \"One side illuminated, opposite side fades into soft shadow\",\n\"contrast\": \"Medium-high contrast with controlled shadow rolloff\"\n},\n\"focus\": \"Bone structure and facial symmetry\"\n},\n{\n\"frame_number\": 2,\n\"type\": \"Close crop detail shot\",\n\"pose\": \"Neutral posture, frame tightly cropped\",\n\"lighting\": {\n\"style\": \"Soft directional window light\",\n\"direction\": \"Camera left\",\n\"quality\": \"Diffused natural light\"\n},\n\"focus\": \"Lips, beard texture, collarbone detail\",\n\"depth_of_field\": \"Shallow for background separation\"\n},\n{\n\"frame_number\": 3,\n\"type\": \"Subtle forward lean portrait\",\n\"pose\": \"Slight lean toward camera, shoulders relaxed\",\n\"expression\": \"Confident but calm eye contact\",\n\"lighting\": {\n\"style\": \"Balanced soft studio lighting\",\n\"highlight_detail\": \"Gold necklace catching subtle highlight reflections\"\n}\n}\n],\n\"camera_settings\": {\n\"camera_type\": \"High-end full-frame mirrorless\",\n\"lens\": \"50mm prime lens\",\n\"aperture\": \"f/2.0\",\n\"shutter_speed\": \"1/200\",\n\"iso\": \"100\",\n\"focus_mode\": \"Eye autofocus\",\n\"sharpness\": \"Premium editorial sharpness with natural detail retention\"\n},\n\"color_grading\": {\n\"mode\": \"Black and white conversion\",\n\"contrast_curve\": \"Balanced highlights with controlled shadow depth\",\n\"grain\": \"Subtle fine grain for magazine realism\",\n\"finish\": \"High-end commercial editorial polish\"\n},\n\"quality_tags\": [\n\"cinematic\",\n\"minimalist\",\n\"luxury editorial\",\n\"elegant masculinity\",\n\"modern sculpture aesthetic\",\n\"high detail\",\n\"professional studio photography\"\n]\n}\nRatio 4:5\nHighly realistic 8k quality",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-modern-sculpture-monochrome-triptych-9x16-aspect-ratio.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/11eb62efda86f6172a7bdf94d11c8df80d340ae603b16f57fa976f11b83bccea.webp",
+    "sourceUrl": "https://x.com/frametheory058/status/2061418136084365675",
+    "publishedAt": "2026-06-01",
+    "titleJa": "彫刻を思わせるモノクロ三連画",
+    "width": 640,
+    "height": 640,
+    "sha256": "11eb62efda86f6172a7bdf94d11c8df80d340ae603b16f57fa976f11b83bccea"
   },
   {
     "id": "nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful",
     "slug": "nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful",
     "title": "Ultra Realistic Gothic Luxury Birthday Portrait Beautiful",
-    "titleZh": "Ultra Realistic Gothic Luxury Birthday Portrait Beautiful",
+    "titleZh": "哥特风生日肖像",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -252,16 +457,22 @@
     "author": "@mizq06",
     "localPreview": "./assets/previews/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.webp",
     "prompt": "Ultra-realistic gothic luxury birthday portrait of a beautiful young woman with long silky copper-red hair, porcelain skin, sharp cat-eye eyeliner, glossy nude lips, and soft glam makeup. She is wearing a strapless black satin corset dress, long black velvet opera gloves, and a silver gothic cross necklace. She is elegantly holding a vintage white celebration cake decorated with black satin ribbon bows and delicate piped frosting. The cake features black icing text reading '100K' and three lit black candles with warm glowing flames. The woman leans slightly forward toward the camera with a confident, soft smile and captivating gaze. Dark moody background with cinematic shadows, luxury editorial atmosphere, gothic glamour aesthetic, dark feminine energy, sophisticated celebration mood. Professional fashion photography, direct flash mixed with candlelight, rich contrast, realistic skin texture, detailed eyes, natural hair strands, premium black satin fabric, magazine-quality retouching, luxury birthday campaign, Vogue editorial style, photorealistic, ultra detailed, high-end beauty portrait.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/16ddfbbc991eb2467c452e7f6cf8d2ce09e34e39d04564b95f2bf93cf877e144.webp",
+    "sourceUrl": "https://x.com/mizq06/status/2061417398234976719",
+    "publishedAt": "2026-06-01",
+    "titleJa": "ゴシック調のバースデーポートレート",
+    "width": 640,
+    "height": 857,
+    "sha256": "16ddfbbc991eb2467c452e7f6cf8d2ce09e34e39d04564b95f2bf93cf877e144"
   },
   {
     "id": "nb-preserve-as-much-my-image-as-possible",
     "slug": "nb-preserve-as-much-my-image-as-possible",
     "title": "Preserve As Much My Image As Possible",
-    "titleZh": "Preserve As Much My Image As Possible",
+    "titleZh": "参考图的写实重绘",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -269,16 +480,22 @@
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/nb-preserve-as-much-my-image-as-possible.webp",
     "prompt": "Preserve as much of my image as\npossible and make it photorealistic",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-preserve-as-much-my-image-as-possible.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/7e4b0c21f513c9ecb533f8a566ae46ef9981a6aa73922051823f38417d6d2254.webp",
+    "sourceUrl": "https://x.com/michaelrabone/status/2061402388079038497",
+    "publishedAt": "2026-06-01",
+    "titleJa": "参考画像を写実的に描き直す",
+    "width": 640,
+    "height": 320,
+    "sha256": "7e4b0c21f513c9ecb533f8a566ae46ef9981a6aa73922051823f38417d6d2254"
   },
   {
     "id": "nb-shot-type-4-panel-photobooth-strip-layout",
     "slug": "nb-shot-type-4-panel-photobooth-strip-layout",
     "title": "Shot Type 4 Panel Photobooth Strip Layout",
-    "titleZh": "Shot Type 4 Panel Photobooth Strip Layout",
+    "titleZh": "四格拍贴照片",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -286,16 +503,22 @@
     "author": "@ZaraIrahh",
     "localPreview": "./assets/previews/nb-shot-type-4-panel-photobooth-strip-layout.webp",
     "prompt": "Shot Type:\n4-panel photobooth strip layout, a single composite image of a 2x2 grid. Vibe: Playful, candid, youthful, and intimate, mimicking an instant photo booth strip. The entire grid is framed by a black border with white text.\n\nSubject & Beauty Signature (Glo Persona):\nA young couple from reference image.\n* **Skin:** The woman's 'Signature Gloorv' (dewy porcelain glass skin) is prominently featured, looking perfectly flawless, hydrated, and radiant under the photobooth flash. The man has healthy-looking skin and clean grooming.\n* **Hair & Makeup:** The woman has long, dark, casually styled hair. Her makeup is natural, with a focus on a dewy complexion, soft eyeliner, and natural-toned lips. The man has a short haircut.\n\nOutfit & Accessories:\n* **Woman:** Fitted white ribbed short-sleeve crop top, light wash high-waisted denim jeans. She wears a silver pendant necklace, a simple silver bracelet.\n* **Man:** Plain black short-sleeve crew-neck t-shirt. He wears a stainless steel watch on his left wrist.\n\nPose & Expression (detailed for each panel):\n* **Panel 1 (Top Left):** The woman leans her head on the man's shoulder, smiling softly. The man stands and looks forward with a calm expression.\n* **Panel 2 (Top Right):** They stand closer, both looking directly forward. He has his arm around her waist. She has her hands on her hips/jeans. Their expressions are neutral-to-softly pleasant.\n* **Panel 3 (Bottom Left):** Silly faces. The woman is jokingly pulling the man's cheek, and they are both making expressive, contorted faces at the camera.\n* **Panel 4 (Bottom Right):** Playful and slightly possessive. The man holds the woman's face firmly with one hand, making a mock-serious, humorous face. She makes a funny, slightly squished face.\n\nSetting & Lighting:\n* **Background:** A solid, slightly muted dusty-mauve backdrop inside the photobooth. The black frame.\n* **Lighting:** Flat, direct, even photobooth flash, creating a specific, slightly direct-lit aesthetic typical of a booth. The lighting is bright and clean.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-shot-type-4-panel-photobooth-strip-layout.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/7afd372f9c8e45342de6eacaf9496248b557f917a7470a59f8710f73af7e07a1.webp",
+    "sourceUrl": "https://x.com/ZaraIrahh/status/2061388754548412771",
+    "publishedAt": "2026-06-01",
+    "titleJa": "フォトブースの四連写真",
+    "width": 640,
+    "height": 953,
+    "sha256": "7afd372f9c8e45342de6eacaf9496248b557f917a7470a59f8710f73af7e07a1"
   },
   {
     "id": "nb-core-content-main-description-young-woman-blonde",
     "slug": "nb-core-content-main-description-young-woman-blonde",
     "title": "Core Content Main Description Young Woman Blonde",
-    "titleZh": "Core Content Main Description Young Woman Blonde",
+    "titleZh": "躺椅上的金发人物",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -303,16 +526,22 @@
     "author": "@NameIsSudee",
     "localPreview": "./assets/previews/nb-core-content-main-description-young-woman-blonde.webp",
     "prompt": "{\n  \"core_content\": {\n    \"main_description\": \"A young woman with blonde curly hair relaxes on a plush white chaise lounge on a sunny balcony, holding an iced coffee and looking off into the distance with a serene expression.\"\n  },\n  \"subjects\": [\n    {\n      \"type\": \"Person\",\n      \"identity\": \"Woman\",\n      \"spatial_position\": {\n        \"placement\": \"Center frame\",\n        \"scale\": \"Medium shot (Upper body visible, legs spread)\",\n        \"dynamic_framing\": {\n          \"visual_vector\": \"Looking to the right, out of frame\",\n          \"frame_interaction\": \"Legs extend towards the foreground and right edge, torso is cropped at the shoulders.\"\n        }\n      },\n      \"pose\": {\n        \"body_narrative\": \"Seated with legs widely spread and bent, the subject leans back into the chaise lounge, creating a relaxed and casual posture. Her upper body is slightly twisted towards the camera.\",\n        \"hand_gesture\": \"Right hand holding a glass of iced coffee, with her left hand resting on her thigh.\"\n      },\n      \"eye_gaze\": {\n        \"direction\": \"To the right\",\n        \"contact\": \"Averted\",\n        \"focus\": \"Soft, looking into the distance\"\n      },\n      \"appearance\": {\n        \"features\": \"Fair skin, blonde wavy hair, light freckles\",\n        \"expression\": \"Calm, contemplative\"\n      },\n      \"attire\": {\n        \"top\": \"Red long-sleeved wrap top with a deep V-neck tied with strings\",\n        \"bottom\": \"Denim shorts (partially visible)\",\n        \"details\": \"Ribbed texture on the top\"\n      }\n    }\n  ],\n  \"environment\": {\n    \"scene\": \"Balcony cafe with a city view\",\n    \"background_elements\": [\n      {\n        \"object\": \"Building awnings\",\n        \"description\": \"Striped beige and white awning overhead\"\n      },\n      {\n        \"object\": \"Plants\",\n        \"description\": \"Green potted plants and lavender bushes\"\n      },\n      {\n        \"object\": \"Wicker basket\",\n        \"description\": \"Wicker basket with handles\"\n      },\n      {\n        \"object\": \"Buildings\",\n        \"description\": \"Distant city skyline with modern and traditional architecture\"\n      },\n      {\n        \"object\": \"Table\",\n        \"description\": \"White outdoor table with another iced drink\"\n      },\n      {\n        \"object\": \"Railing\",\n        \"description\": \"Balcony railing\"\n      }\n    ]\n  },\n  \"aesthetics\": {\n    \"art_style\": \"Realistic Photography with warm, natural tones\",\n    \"lighting\": {\n      \"key_light\": \"Bright, warm sunlight from the right, creating soft shadows\",\n      \"shadows\": \"Soft shadows on the subject and surroundings, indicating a sunny day.\"\n    },\n    \"camera\": {\n      \"angle\": \"Eye-level\",\n      \"lens\": \"Likely a moderate telephoto lens, creating a slight compression and shallow depth of field.\"\n    }\n  }\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-core-content-main-description-young-woman-blonde.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/cfef6c0c0fadd1110e8823482808f807977bc19f08fd60299e4d42d23515183d.webp",
+    "sourceUrl": "https://x.com/NameIsSudee/status/2061373514276651047",
+    "publishedAt": "2026-06-01",
+    "titleJa": "白い長椅子にくつろぐ人物",
+    "width": 640,
+    "height": 859,
+    "sha256": "cfef6c0c0fadd1110e8823482808f807977bc19f08fd60299e4d42d23515183d"
   },
   {
     "id": "nb-professional-fashion-design-sketch-tech-pack-layout",
     "slug": "nb-professional-fashion-design-sketch-tech-pack-layout",
     "title": "Professional Fashion Design Sketch Tech Pack Layout",
-    "titleZh": "Professional Fashion Design Sketch Tech Pack Layout",
+    "titleZh": "时装设计图与工艺说明",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -320,16 +549,22 @@
     "author": "@Minahil42298354",
     "localPreview": "./assets/previews/nb-professional-fashion-design-sketch-tech-pack-layout.webp",
     "prompt": "A professional fashion design sketch and tech pack layout presented on a textured, off-white background with a vertical orientation. The central focus is a full-length illustration of a blonde female model with wavy hair, posing in a three-quarter stance, wearing a coastal-inspired resort maxi dress. The dress features a high structured collar, a laser-cut coral-patterned front panel, split-sleeve details with button closures, and a tiered, pleated A-line skirt with a braided rope belt in shades of linen-beige and seafoam blue. To the right, smaller detailed sketches display the back view of the garment, a close-up of the hand-cut linen appliqué embellishment, and a minimalist silhouette breakdown. Surrounding the illustrations are elegant handwritten design notes, a \"COASTAL ELEGANCE RESORT '25 COLLECTION\" title in a flowing script, a soft coastal color palette scheme, a small textured fabric swatch, and a poetic quote at the bottom flanked by a subtle seashell emblem and a stylized monogram logo instead of a signature name.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-professional-fashion-design-sketch-tech-pack-layout.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/fa6785c5b509569c1a2fefb837e6e958ba53bddb12de408d7bef37ff571a6f22.webp",
+    "sourceUrl": "https://x.com/Minahil42298354/status/2061369866079080662",
+    "publishedAt": "2026-06-01",
+    "titleJa": "ファッションのデザイン画と仕様書",
+    "width": 640,
+    "height": 857,
+    "sha256": "fa6785c5b509569c1a2fefb837e6e958ba53bddb12de408d7bef37ff571a6f22"
   },
   {
     "id": "nb-handsome-young-adult-male-exudes-carefree-summer",
     "slug": "nb-handsome-young-adult-male-exudes-carefree-summer",
     "title": "Handsome Young Adult Male Exudes Carefree Summer",
-    "titleZh": "Handsome Young Adult Male Exudes Carefree Summer",
+    "titleZh": "夏日男性坐姿人像",
     "categoryId": "typography-posters",
     "category": "Typography, Posters & Infographics",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "typography",
       "self-hosted"
@@ -337,16 +572,22 @@
     "author": "@pictsbyai",
     "localPreview": "./assets/previews/nb-handsome-young-adult-male-exudes-carefree-summer.webp",
     "prompt": "A handsome young adult male exudes carefree summer energy sitting slightly right of center and leaning comfortably back onto warm gray lounge cushions. He is dressed in a highly textured warm cream knit polo with pushed-up sleeves and crisp white linen pants, accessorized with a delicate pearl necklace. His tan skin glows, and his dark hair is styled in a natural, windswept textured quiff with subtle flyaways catching the light. His head is turned in profile to the left, his eyes relaxed and squinting slightly as he gazes thoughtfully out of frame, his face lit up by a broad, candid, open-mouth smile showing his upper teeth. His relaxed left hand rests naturally over his right hand in his lap, fingers gently draped over the bottom hand's loosely curled inward fingers, prominently displaying a silver watch with a bright, clear blue dial and matching strap. Beneath him in the foreground, pristine, smooth beige cushions fold naturally, catching deep cast shadows from his weight. Beyond the crisp foreground, the midground transitions into golden, uneven textured sand dotted with subtle ridges and footprints, curving toward a small, deep blue sliver of ocean visible at the center-left edge. The deep spatial depth concludes with a gently blurred background of towering rocky coastal hills and dunes covered in sparse dry vegetation, sloping downward toward the sweeping clear blue sky that fills the left side of the frame to create an asymmetric balance. Highly directional, hard natural golden sunlight blazes from a 45-degree angle on camera-left, creating a highly saturated, complementary color palette of warm creams, golden tans, and vibrant blues. The intense, single-source light preserves brilliant highlights on the left side of his face, left shoulder, nose, and a sharp specular gleam on the watch face, while casting dramatic, dense, deep black shadows with harsh, defined edges across the right side of his face, beneath his chin, and down the right side of his torso. Captured with realistic digital photography using a portrait lens at a wide aperture, the tack-sharp focus on the subject creates a medium depth of field that beautifully separates him from the softly blurred coastal backdrop. The straight-on perspective, completely free of film grain, mimics a clean, contemporary golden hour vacation editorial with enhanced warmth and high-contrast color grading to make the cool blues pop against the golden skin tones, all flawlessly framed in a 4:5 aspect ratio.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-handsome-young-adult-male-exudes-carefree-summer.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/a7d034b704f69844bdea07cb943a49be70aa05612c4dfb7f0bce298a3e6c67c0.webp",
+    "sourceUrl": "https://x.com/pictsbyai/status/2061356209584603343",
+    "publishedAt": "2026-06-01",
+    "titleJa": "夏の日にくつろぐ男性",
+    "width": 640,
+    "height": 794,
+    "sha256": "a7d034b704f69844bdea07cb943a49be70aa05612c4dfb7f0bce298a3e6c67c0"
   },
   {
     "id": "nb-upload-your-reference-image-write-this-use",
     "slug": "nb-upload-your-reference-image-write-this-use",
     "title": "Upload Your Reference Image Write This Use",
-    "titleZh": "Upload Your Reference Image Write This Use",
+    "titleZh": "保留面部特征的参考图摄影",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -354,16 +595,22 @@
     "author": "@Ozayrr_irl",
     "localPreview": "./assets/previews/nb-upload-your-reference-image-write-this-use.webp",
     "prompt": "[Upload your reference image and write this]\nUse the exact same face from the reference image and generate a  photorealistic colour photo, vertical 9:20, extreme close up.\nHalf of a human face and half of my pet's face pressed closely together, and sharing the same frame equally. Faces are very close to the camera, and intimate contact. Tight crop, one human eye + one cat eye centered, perfectly aligned and both in sharp focus with the same intimate framing. Frame tightly filled with face, background barely visible.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-upload-your-reference-image-write-this-use.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/86dccf6187d90e9443e3f5550e2299691ef922e616e6106505ee7eeb689191ea.webp",
+    "sourceUrl": "https://x.com/Ozayrr_irl/status/2061332108967293372",
+    "publishedAt": "2026-06-01",
+    "titleJa": "顔立ちを保った参考画像のアレンジ",
+    "width": 459,
+    "height": 1024,
+    "sha256": "86dccf6187d90e9443e3f5550e2299691ef922e616e6106505ee7eeb689191ea"
   },
   {
     "id": "nb-celebrity-profile-identity-name-caylee-cowan-birth",
     "slug": "nb-celebrity-profile-identity-name-caylee-cowan-birth",
     "title": "Celebrity Profile Identity Name Caylee Cowan Birth",
-    "titleZh": "Celebrity Profile Identity Name Caylee Cowan Birth",
+    "titleZh": "凯莉·考恩人物设定",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -371,33 +618,45 @@
     "author": "@Anayaa026",
     "localPreview": "./assets/previews/nb-celebrity-profile-identity-name-caylee-cowan-birth.webp",
     "prompt": "{\n  \"celebrity_profile\": {\n    \"identity\": {\n      \"name\": \"Caylee Cowan\",\n      \"birth_date\": \"March 19, 1998\",\n      \"birth_place\": \"Los Angeles, California, U.S.\",\n      \"nationality\": \"American\",\n      \"ethnicity\": \"Mixed (Spanish, German, and Jewish heritage)\"\n    },\n    \"professional_bio\": {\n      \"occupations\": [\n        \"Actress\",\n        \"Model\",\n        \"Producer\"\n      ],\n      \"active_years\": \"2018–Present\",\n      \"agency_representation\": [\n        \"Screen Actors Guild (SAG-AFTRA)\",\n        \"Top-tier fashion and commercial modeling agencies\"\n      ],\n      \"primary_genres\": [\n        \"Independent Cinema\",\n        \"Sci-Fi / Fantasy\",\n        \"Psychological Horror\",\n        \"Romantic Drama\"\n      ]\n    },\n    \"comprehensive_filmography\": {\n      \"feature_films\": [\n        {\n          \"title\": \"Sunrise in Heaven\",\n          \"character\": \"Jan Hurst\",\n          \"year\": 2019,\n          \"notes\": \"Debut leading role in a romantic drama based on Jan Hurst's novel.\"\n        },\n        {\n          \"title\": \"Willy's Wonderland\",\n          \"character\": \"Kathy Barnes\",\n          \"year\": 2021,\n          \"notes\": \"Co-starred alongside Nicolas Cage in this cult-classic action horror film.\"\n        },\n        {\n          \"title\": \"Frank and Penelope\",\n          \"character\": \"Penelope\",\n          \"year\": 2022,\n          \"notes\": \"Lead role in a romantic crime thriller directed by Sean Patrick Flanery.\"\n        },\n        {\n          \"title\": \"Divinity\",\n          \"character\": \"Ziona\",\n          \"year\": 2023,\n          \"notes\": \"Premiered at the Sundance Film Festival; directed by Eddie Alcazar and produced by Steven Soderbergh.\"\n        }\n      ],\n      \"television_and_shorts\": [\n        {\n          \"title\": \"Lethal Weapon\",\n          \"character\": \"Waitress (Uncredited)\",\n          \"year\": 2019,\n          \"format\": \"TV Series\"\n        },\n        {\n          \"title\": \"Pretty Face\",\n          \"character\": \"Fatima\",\n          \"year\": 2021,\n          \"format\": \"Web Series\"\n        }\n      ]\n    },\n    \"visual_and_aesthetic_profile\": {\n      \"physical_attributes\": {\n        \"hair_color\": \"Light Brown / Dark Blonde\",\n        \"eye_color\": \"Greenish-Blue\",\n        \"height\": \"5 ft 6 in (168 cm)\"\n      },\n      \"stills_metadata\": {\n        \"source_project\": \"Divinity (2023) - Production Stills\",\n        \"setting\": \"Industrial scrapyard / dystopian auto body shop background (night shoot layout)\",\n        \"wardrobe_breakdown\": {\n          \"top\": \"Ribbed knit short-sleeve crop top in vibrant pink, featuring an open plunging neckline with a center front-tie knot closure.\",\n          \"bottom\": \"Ultra-short, light-wash denim shorts with heavily frayed and distressed raw hems.\",\n          \"footwear\": \"Stylized mismatched platform combat boots; right foot features a black leather boot with a hot pink lug sole, left foot features a pastel pink leather boot with a thick black lug sole.\",\n          \"accessories\": \"Dual-ring metallic infinity/interlocking circle pendant necklace worn long, resting over the upper abdominal region.\"\n        },\n        \"body_art\": \"A visible fine-line circular or symbolic tattoo located on the midriff area directly below the navel.\"\n      }\n    },\n    \"public_presence_and_branding\": {\n      \"media_footprint\": {\n        \"instagram_aesthetic\": \"High-fashion editorials, behind-the-scenes film sets, and classic Hollywood vintage vibes.\",\n        \"brand_collaborations\": [\n          \"Luxury cosmetics\",\n          \"High-end swimwear and apparel brands\",\n          \"Independent film promotion campaigns\"\n        ]\n      }\n    }\n  }\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-celebrity-profile-identity-name-caylee-cowan-birth.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/fbb7419990f8c40a59b1dcf9583743ab55d776146220230fc7741de0b2736d51.webp",
+    "sourceUrl": "https://x.com/Anayaa026/status/2061327644629647741",
+    "publishedAt": "2026-06-01",
+    "titleJa": "ケイリー・カウアンの人物設定",
+    "width": 640,
+    "height": 960,
+    "sha256": "fbb7419990f8c40a59b1dcf9583743ab55d776146220230fc7741de0b2736d51"
   },
   {
     "id": "nb-higgsfield-let-claude-create-you-prompt-post",
     "slug": "nb-higgsfield-let-claude-create-you-prompt-post",
     "title": "Higgsfield Let Claude Create You Prompt Post",
-    "titleZh": "Higgsfield Let Claude Create You Prompt Post",
+    "titleZh": "社交媒体轮播配图",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
     ],
     "author": "@romanthered_",
     "localPreview": "./assets/previews/nb-higgsfield-let-claude-create-you-prompt-post.webp",
-    "prompt": "on higgsfield\nlet claude create you a prompt\npost slides on TikTok\nmake an easy funnel to OF/Fanvue\nhire 2.5$/hour filipino to sell content\n\ndone.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-higgsfield-let-claude-create-you-prompt-post.webp"
+    "prompt": "",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/383799c3b71e1921b8db93da90beee31f21e23901cd946c635eaedee57964490.webp",
+    "sourceUrl": "https://x.com/romanthered_/status/2061322298909732998",
+    "publishedAt": "2026-06-01",
+    "titleJa": "ソーシャルメディアのスライド画像",
+    "width": 640,
+    "height": 1148,
+    "sha256": "383799c3b71e1921b8db93da90beee31f21e23901cd946c635eaedee57964490"
   },
   {
     "id": "nb-this-is-glamorous-vintage-pin-up-style",
     "slug": "nb-this-is-glamorous-vintage-pin-up-style",
     "title": "This Is Glamorous Vintage Pin Up Style",
-    "titleZh": "This Is Glamorous Vintage Pin Up Style",
+    "titleZh": "红色后台的复古人像",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -405,16 +664,22 @@
     "author": "@KeorUnreal",
     "localPreview": "./assets/previews/nb-this-is-glamorous-vintage-pin-up-style.webp",
     "prompt": "This is a glamorous, vintage pin-up style portrait of Sydney Sweeney posing against a solid, rich moulin rouge backstage setting.\nSubject and Pose:\n•  She is in a confident, three-quarter profile pose, turned slightly to her left while looking directly toward the camera.\n•  Her left hand (viewer’s right) is raised near her shoulder with black-gloved fingers delicately touching her upper back/shoulder area.\n•  Her body is arched to accentuate her curves, with one leg bent and positioned forward through a high slit in her skirt.\nOutfit:\n•  Top: A leopard-print strapless crop top with a structured, supportive shape.\n•  Gloves: Long, elegant black satin opera gloves extending above the elbows.\n•  Skirt: A form-fitting black satin pencil skirt with a dramatic high slit on the left side, revealing a beige stocking top and a small sign 'Keor' embroidered on border.\n•  Shoes: Matching leopard-print stiletto pumps with very high heels and red soles.\nDetails:\n•  She wears bold red lipstick and has visible eye makeup.\n•  Dramatic moulin rouge backstage setting lighting casts a strong shadow of her pose onto the red background, adding depth and mood.\nOverall vibe: Sultry, confident, and retro-inspired burlesque/pin-up aesthetics with a strong contrast between the black satin, leopard print, and vibrant red setting. The composition emphasizes elegance, sensuality, and classic glamour.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-this-is-glamorous-vintage-pin-up-style.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/106daf78e9e9ecc5b4a6dc19dd1770a7bf79c2939065aa9ddf2213a1a80e7261.webp",
+    "sourceUrl": "https://x.com/KeorUnreal/status/2061172944039260593",
+    "publishedAt": "2026-05-31",
+    "titleJa": "赤い舞台裏のレトロポートレート",
+    "width": 640,
+    "height": 1146,
+    "sha256": "106daf78e9e9ecc5b4a6dc19dd1770a7bf79c2939065aa9ddf2213a1a80e7261"
   },
   {
     "id": "nb-vertical-portrait-cute-young-female-sleek-bob",
     "slug": "nb-vertical-portrait-cute-young-female-sleek-bob",
     "title": "Vertical Portrait Cute Young Female Sleek Bob",
-    "titleZh": "Vertical Portrait Cute Young Female Sleek Bob",
+    "titleZh": "蓝色扶手椅上的短发人物",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -422,16 +687,22 @@
     "author": "@Minahil42298354",
     "localPreview": "./assets/previews/nb-vertical-portrait-cute-young-female-sleek-bob.webp",
     "prompt": "A vertical portrait of a cute young female with a sleek bob haircut, sitting comfortably in a cozy blue armchair next to a large window at night. She is wrapped in a warm, patterned blanket with a book resting on her lap, holding a steaming cup of tea in both hands. She looks out the window with a gentle, serene expression. Outside, a gentle rain blurs the vibrant city night lights, creating beautiful bokeh and raindrops streaking across the glass. The indoor scene is softly illuminated by a vintage table lamp on a wooden side table, casting a warm, amber glow throughout the room and creating a perfectly cozy, rainy-day atmosphere.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-vertical-portrait-cute-young-female-sleek-bob.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/3076cb3477ed4565a711dfff1aeb7e1f7a9b98384b55bd65a9af2a59cd35adab.webp",
+    "sourceUrl": "https://x.com/Minahil42298354/status/2061155797875241042",
+    "publishedAt": "2026-05-31",
+    "titleJa": "青い肘掛け椅子のショートヘアの人物",
+    "width": 640,
+    "height": 1146,
+    "sha256": "3076cb3477ed4565a711dfff1aeb7e1f7a9b98384b55bd65a9af2a59cd35adab"
   },
   {
     "id": "nb-make-photo-without-editing-portrait-face-realistic",
     "slug": "nb-make-photo-without-editing-portrait-face-realistic",
     "title": "Make Photo Without Editing Portrait Face Realistic",
-    "titleZh": "Make Photo Without Editing Portrait Face Realistic",
+    "titleZh": "黑发男性写实肖像",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -439,16 +710,22 @@
     "author": "@AiwithLariab",
     "localPreview": "./assets/previews/nb-make-photo-without-editing-portrait-face-realistic.webp",
     "prompt": "Make a photo without editing portrait face, realistic male face, white-pink skin tone, height 180+, slim nose, black hair, head block. Arrange your hair a little. Big fold clothing: oversized black shirt, open chest, open arms. Hand on stainless steel rod, silver watch, small silver necklace, cream casual pants. Soft smile, natural makeup, natural pink lips. Atmosphere: stainless steel rail below with deep blue sea, strong waves, strong wind hitting from front. Posture: standing on stainless steel rod, looking at the camera. Full body drone shot, aspect ratio 3:4.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-make-photo-without-editing-portrait-face-realistic.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/73806a83ff25cf932cfe96307d1aed447771a35332d1b2915676b42daffb6d0b.webp",
+    "sourceUrl": "https://x.com/AiwithLariab/status/2061117387488088391",
+    "publishedAt": "2026-05-31",
+    "titleJa": "黒髪の男性の写実的な肖像",
+    "width": 640,
+    "height": 857,
+    "sha256": "73806a83ff25cf932cfe96307d1aed447771a35332d1b2915676b42daffb6d0b"
   },
   {
     "id": "nb-girl-sitting-behind-transparent-crystal-chessboard-knocking",
     "slug": "nb-girl-sitting-behind-transparent-crystal-chessboard-knocking",
     "title": "Girl Sitting Behind Transparent Crystal Chessboard Knocking",
-    "titleZh": "Girl Sitting Behind Transparent Crystal Chessboard Knocking",
+    "titleZh": "水晶棋盘上的将杀",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -456,16 +733,22 @@
     "author": "@SakiH_AI",
     "localPreview": "./assets/previews/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.webp",
     "prompt": "Girl sitting behind a transparent crystal chessboard, knocking the King of her opponent with her Queen and wins it after checkmate. Only a few chess pieces are left on the chessboard. Cinematic portrait, extreme close up shot, low angle, full frontal, dutch angle. Wearing a white bride's gown. Bokeh on background objects. Focused stage lighting. Focused and cool look. Slightly parted lips. Consistent chess piece size and chess piece colours of her and her opponent's. She is playing with white pieces against her opponent's black pieces. Emphasize the falling of the King chess piece.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/afc62766a58cb9e3c3bc696619c026ea1c4534d33e8227a55bdaca9aaef589bf.webp",
+    "sourceUrl": "https://x.com/SakiH_AI/status/2061104008853651537",
+    "publishedAt": "2026-05-31",
+    "titleJa": "クリスタルの盤上のチェックメイト",
+    "width": 640,
+    "height": 857,
+    "sha256": "afc62766a58cb9e3c3bc696619c026ea1c4534d33e8227a55bdaca9aaef589bf"
   },
   {
     "id": "nb-subject-young-woman-dark-bob-gold-necklace",
     "slug": "nb-subject-young-woman-dark-bob-gold-necklace",
     "title": "Subject Young Woman Dark Bob Gold Necklace",
-    "titleZh": "Subject Young Woman Dark Bob Gold Necklace",
+    "titleZh": "金饰与短发镜面自拍",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -473,16 +756,22 @@
     "author": "@_Shadow__byte_",
     "localPreview": "./assets/previews/nb-subject-young-woman-dark-bob-gold-necklace.webp",
     "prompt": "\"subject\": \"young woman, dark bob, gold necklace and bracelet, mirror selfie\",\n  \"outfit\": \"yellow ribbed cami, pink biker shorts\",\n  \"setting\": \"modern bedroom, blue abstract painting, red Persian rug\",\n  \"mood\": \"casual, bright, candid",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-subject-young-woman-dark-bob-gold-necklace.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/df759f0dd0155e7984b01486652fff7b86a329fe168ea34984ba28604a0eda36.webp",
+    "sourceUrl": "https://x.com/_Shadow__byte_/status/2061098693432877481",
+    "publishedAt": "2026-05-31",
+    "titleJa": "ゴールドの装身具と鏡越しの自撮り",
+    "width": 600,
+    "height": 817,
+    "sha256": "df759f0dd0155e7984b01486652fff7b86a329fe168ea34984ba28604a0eda36"
   },
   {
     "id": "nb-cinematic-moody-portrait-young-woman-long-dark",
     "slug": "nb-cinematic-moody-portrait-young-woman-long-dark",
     "title": "Cinematic Moody Portrait Young Woman Long Dark",
-    "titleZh": "Cinematic Moody Portrait Young Woman Long Dark",
+    "titleZh": "暗室里的电影感人像",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -490,16 +779,22 @@
     "author": "@Minahil42298354",
     "localPreview": "./assets/previews/nb-cinematic-moody-portrait-young-woman-long-dark.webp",
     "prompt": "A cinematic, moody portrait of a young woman with long, dark straight hair sitting in a dimly lit room, looking thoughtfully out of a window. Warm, golden sunlight streams through window blinds, casting dramatic, patterned linear shadows across her face, arms, and ochre-colored tank top. She is in a side profile view, leaning forward with her arms crossed gently in front of her, her expression pensive and introspective. The background is dark and shadowed, creating a strong chiaroscuro effect that emphasizes the rich, amber glow of the golden hour light hitting her skin. The overall atmosphere is quiet, melancholic, and deeply intimate, captured with soft focus and high-contrast professional photography.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-cinematic-moody-portrait-young-woman-long-dark.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/331902dd3fa584b35853e59e3e4d7b935e83d5b2c9d9d25483be1e300ee9b131.webp",
+    "sourceUrl": "https://x.com/Minahil42298354/status/2061065325106413642",
+    "publishedAt": "2026-05-31",
+    "titleJa": "薄暗い部屋の映画風ポートレート",
+    "width": 640,
+    "height": 953,
+    "sha256": "331902dd3fa584b35853e59e3e4d7b935e83d5b2c9d9d25483be1e300ee9b131"
   },
   {
     "id": "nb-use-exact-face-facial-identity-facial-geometry",
     "slug": "nb-use-exact-face-facial-identity-facial-geometry",
     "title": "Use Exact Face Facial Identity Facial Geometry",
-    "titleZh": "Use Exact Face Facial Identity Facial Geometry",
+    "titleZh": "参考妆容与脸部细节",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -507,16 +802,22 @@
     "author": "@asheem01",
     "localPreview": "./assets/previews/nb-use-exact-face-facial-identity-facial-geometry.webp",
     "prompt": "Use exact face, facial identity, facial geometry and make-up to create a young, tall and slim blonde woman with long hair and who dons an opulent Marie Antoinette dress. She strikes a nonchalant fashion pose while casually looking away from the midshot camera. The setting is the inside of a French palace around the era of the French revolution. Natural light from a large nearby window. Sharp focus on the woman and bokeh background. Cinematic colour grading for drama. Perfect female anatomy and no deformities.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-use-exact-face-facial-identity-facial-geometry.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/79d0fcdc7e3f9429012852f23bd4d0363a2fe312bf3072878413c6eee2706727.webp",
+    "sourceUrl": "https://x.com/asheem01/status/2061043784708661632",
+    "publishedAt": "2026-05-31",
+    "titleJa": "参考写真のメイクと顔立ち",
+    "width": 640,
+    "height": 1133,
+    "sha256": "79d0fcdc7e3f9429012852f23bd4d0363a2fe312bf3072878413c6eee2706727"
   },
   {
     "id": "nb-photo-type-retro-studio-editorial-vintage-doll",
     "slug": "nb-photo-type-retro-studio-editorial-vintage-doll",
     "title": "Photo Type Retro Studio Editorial Vintage Doll",
-    "titleZh": "Photo Type Retro Studio Editorial Vintage Doll",
+    "titleZh": "复古玩偶风棚拍",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -524,16 +825,22 @@
     "author": "@GlenaJenne",
     "localPreview": "./assets/previews/nb-photo-type-retro-studio-editorial-vintage-doll.webp",
     "prompt": "{ \"photo_type\":\"retro studio editorial, vintage doll aesthetic\",  \"subject\":{ \"type\":\"young woman\", \"use_reference_image\":true,\n\n\"face_reference\":true, \"preserve_identity\":true, \"instruction\":\"strictly use the provided reference face, do NOT change facial structure, skin tone, eye color, or hair color\", \"pose\":\"sitting on the floor with legs folded, holding a vintage phone to ear, slightly leaning forward\",\n\n\"expression\":\"curious, soft surprised expression, playful gaze looking slightly sideways\" },  \"appearance\":{ \"hair\":\"same as reference image, long hair styled with soft waves, hair clips included, unchanged color\", \"eyes\":\"same as reference image, unchanged\", \"skin\":\"smooth soft skin with warm vintage tone\",\n\n \"makeup\":\"soft glam with blush-heavy cheeks, glossy lips, slightly retro style\" },  \"outfit\":{ \"clothing\":\"pink satin nightdress with lace details, soft robe over it\", \"style\":\"cute, feminine, retro doll-like\" },  \"accessories\":{ \"items\":[ \"vintage telephone\", \"hair clips\", \"decorative mirror\", \"soft toys (teddy bear)\", \"record player\" ] },  \"environment\":{ \"location\":\"studio\", \"background\":\"full pastel pink setup\",\n\n \"elements\":[ \"vinyl player\", \"ballet shoes\", \"vintage decor\", \"pink props everywhere\" ] },  \"lighting\":{ \"type\":\"soft studio lighting\", \"setup\":[ \"warm diffused lighting\", \"low contrast shadows\", \"slight vintage tint\", \"soft glow\" ] },\n\n \"camera\":{ \"angle\":\"eye level slightly above\", \"framing\":\"mid to full body\", \"focus\":\"sharp subject, soft background feel\" },  \"color_grading\":{ \"style\":\"vintage cinematic\", \"tones\":\"soft pink, warm beige, pastel tones\", \"contrast\":\"low\", \"saturation\":\"slightly muted for retro feel\", \"grain\":\"very light film grain\" },\n\n \"details\":{ \"must_include\":[ \"reference face unchanged\", \"same hair and eye color\", \"pink aesthetic\", \"vintage phone\", \"retro props\", \"doll-like vibe\" ], \"avoid\":[ \"modern elements\", \"dark tones\", \"harsh lighting\", \"over sharpness\" ] } }",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-photo-type-retro-studio-editorial-vintage-doll.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/acb5bcf71c50abc81e081e0ebc6f03a815857800580f31760c5da75a1c8243dc.webp",
+    "sourceUrl": "https://x.com/GlenaJenne/status/2061033697805992051",
+    "publishedAt": "2026-05-31",
+    "titleJa": "ヴィンテージドール風のスタジオ写真",
+    "width": 640,
+    "height": 857,
+    "sha256": "acb5bcf71c50abc81e081e0ebc6f03a815857800580f31760c5da75a1c8243dc"
   },
   {
     "id": "nb-photo-type-studio-editorial-soft-pastel-minimal",
     "slug": "nb-photo-type-studio-editorial-soft-pastel-minimal",
     "title": "Photo Type Studio Editorial Soft Pastel Minimal",
-    "titleZh": "Photo Type Studio Editorial Soft Pastel Minimal",
+    "titleZh": "柔和粉彩棚拍",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -541,16 +848,22 @@
     "author": "@GlenaJenne",
     "localPreview": "./assets/previews/nb-photo-type-studio-editorial-soft-pastel-minimal.webp",
     "prompt": "{ \"photo_type\":\"studio editorial, soft pastel minimal aesthetic\",\n\n \"subject\":{ \"type\":\"young woman\", \"use_reference_image\":true, \"face_reference\":true, \"preserve_identity\":true,\n\n\"instruction\":\"strictly use the provided reference face, do NOT change facial structure, skin tone, eye color, or hair color\",\n\n\"pose\":\"kneeling on the floor, body leaning slightly forward, hands placed on ground, legs folded back, elegant posture\", \"expression\":\"soft dreamy expression, slightly distant gaze, relaxed lips\" },  \"appearance\":{\n\n\"hair\":\"same as reference image, long soft waves, unchanged color\", \"eyes\":\"same as reference image, unchanged\", \"skin\":\"smooth glowing skin with soft highlights\", \"makeup\":\"soft glam, pastel tones, subtle blush and glossy lips\" },\n\n \"outfit\":{ \"clothing\":\"light blue satin mini dress with delicate details\", \"accessories\":[ \"long white satin gloves\", \"pearl anklet\", \"heels with soft embellishments\" ],\n\n \"style\":\"feminine, doll-like, high fashion\" },  \"environment\":{ \"location\":\"studio\",\n\n\"background\":\"plain pastel blue seamless backdrop\", \"floor\":\"matching pastel tone, clean and minimal\" },  \"lighting\":{ \"type\":\"soft studio lighting\", \"setup\":[ \"diffused even lighting\",\n\n\"low shadow contrast\", \"soft glow on skin\", \"clean editorial look\" ] },  \"camera\":{ \"angle\":\"slightly low and front angle\", \"framing\":\"full body with negative space\", \"focus\":\"sharp subject, smooth background\" },  \"color_grading\":{\n\n\"style\":\"pastel cinematic\", \"tones\":\"baby blue, soft white, light skin tones\", \"contrast\":\"low\", \"saturation\":\"soft and airy\" },  \"details\":{ \"must_include\":[\n\n \"reference face unchanged\", \"same hair and eye color\", \"pastel blue background\", \"soft feminine pose\", \"clean studio aesthetic\" ], \"avoid\":[ \"dark tones\", \"harsh shadows\", \"overediting\", \"busy background\" ] } }",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-photo-type-studio-editorial-soft-pastel-minimal.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/624ca9aaaf58b893fc7c03023f1145bc5b02453551c4aed915c98de06742ad77.webp",
+    "sourceUrl": "https://x.com/GlenaJenne/status/2061023630998606148",
+    "publishedAt": "2026-05-31",
+    "titleJa": "パステルカラーのスタジオ写真",
+    "width": 640,
+    "height": 857,
+    "sha256": "624ca9aaaf58b893fc7c03023f1145bc5b02453551c4aed915c98de06742ad77"
   },
   {
     "id": "nb-ultra-realistic-cinematic-shot-stunning-east-asian",
     "slug": "nb-ultra-realistic-cinematic-shot-stunning-east-asian",
     "title": "Ultra Realistic Cinematic Shot Stunning East Asian",
-    "titleZh": "Ultra Realistic Cinematic Shot Stunning East Asian",
+    "titleZh": "古装皇后肖像",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -558,16 +871,22 @@
     "author": "@Minahil42298354",
     "localPreview": "./assets/previews/nb-ultra-realistic-cinematic-shot-stunning-east-asian.webp",
     "prompt": "An ultra-realistic, cinematic shot of a stunning East Asian woman styled as an ancient Chinese empress, lounging gracefully in a lavishly decorated palace courtyard at night. She is dressed in an exquisite, shimmering gold and champagne-colored silk hanfu robe with intricate floral embroidery, a strapless sweetheart bodice, and a metallic gold sash cinched at her waist. Her dark hair is styled in an elegant, voluminous updo, adorned with an elaborate golden phoenix crown, dangling tassels, and delicate hairpins. She wears a matching gold filigree necklace and long, ornate earrings, with a traditional red huadian forehead mark accentuating her features. The background is a breathtaking, softly blurred scene filled with warm, glowing paper lanterns, blooming cherry blossoms, and traditional wooden pavilions under a twilight sky, casting a warm, romantic, and ethereal golden light across the entire scene.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-cinematic-shot-stunning-east-asian.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/8ee7bb14a923cd6a47083d1bcaffd85a3287cb4c72cb7fb09e8b369c99777ff4.webp",
+    "sourceUrl": "https://x.com/Minahil42298354/status/2058775373492441521",
+    "publishedAt": "2026-05-25",
+    "titleJa": "古代中国の皇后を描いた肖像",
+    "width": 640,
+    "height": 959,
+    "sha256": "8ee7bb14a923cd6a47083d1bcaffd85a3287cb4c72cb7fb09e8b369c99777ff4"
   },
   {
     "id": "nb-young-woman-long-straight-dark-brown-hair",
     "slug": "nb-young-woman-long-straight-dark-brown-hair",
     "title": "Young Woman Long Straight Dark Brown Hair",
-    "titleZh": "Young Woman Long Straight Dark Brown Hair",
+    "titleZh": "自然光下的长发肖像",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -575,16 +894,22 @@
     "author": "@RuzainaMeer",
     "localPreview": "./assets/previews/nb-young-woman-long-straight-dark-brown-hair.webp",
     "prompt": "Young woman with long straight dark brown hair, brown eyes, light olive skin, soft natural makeup, slight smile, looking directly at camera. Wearing a beige/camel double-breasted wool coat over a cream ribbed turtleneck sweater and black tailored trousers with hands in pockets. Standing outdoors on a grassy Alpine meadow in autumn. Background features dramatic snow-capped rocky mountains, rolling green and golden-yellow hills, tall pine and larch trees with autumn foliage, a winding road, and a small alpine village in the valley below. Overcast soft cloudy sky. Full body portrait from waist up, shot at eye level with shallow depth of field, background slightly blurred. Cinematic outdoor photography, moody autumn color palette, natural lighting, photorealistic, 85mm lens style.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-young-woman-long-straight-dark-brown-hair.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/7bee0e88d76047abb21c5e5252491b6e6cca8d784ec154a8011c8c9c1ae92133.webp",
+    "sourceUrl": "https://x.com/RuzainaMeer/status/2058727643022012553",
+    "publishedAt": "2026-05-25",
+    "titleJa": "自然な表情のロングヘアの人物",
+    "width": 640,
+    "height": 854,
+    "sha256": "7bee0e88d76047abb21c5e5252491b6e6cca8d784ec154a8011c8c9c1ae92133"
   },
   {
     "id": "nb-vintage-style-illustration-depicts-surreal-scene-cat",
     "slug": "nb-vintage-style-illustration-depicts-surreal-scene-cat",
     "title": "Vintage Style Illustration Depicts Surreal Scene Cat",
-    "titleZh": "Vintage Style Illustration Depicts Surreal Scene Cat",
+    "titleZh": "飞碟与猫的复古插画",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -592,16 +917,22 @@
     "author": "@heathergreen",
     "localPreview": "./assets/previews/nb-vintage-style-illustration-depicts-surreal-scene-cat.webp",
     "prompt": "A vintage-style illustration depicts a surreal scene of a cat being abducted by a UFO. The UFO, a classic silver disc with a dome, hovers in the sky, emitting a bright pink and yellow beam of light. A tabby cat stands in the beam, its paws outstretched as if in surprise or surrender. The background is a vibrant, psychedelic landscape with lush green trees and purple foliage, set against a sky filled with swirling pink and blue clouds and radiating yellow sunbeams. The overall aesthetic is reminiscent of 1970s psychedelic art.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-vintage-style-illustration-depicts-surreal-scene-cat.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/a51aaddb30d173d406ad27943335cabea6d02c5d53b3d80cb53b63a8e2a6b771.webp",
+    "sourceUrl": "https://x.com/heathergreen/status/2058714673072292131",
+    "publishedAt": "2026-05-25",
+    "titleJa": "空飛ぶ円盤と猫のレトロイラスト",
+    "width": 640,
+    "height": 794,
+    "sha256": "a51aaddb30d173d406ad27943335cabea6d02c5d53b3d80cb53b63a8e2a6b771"
   },
   {
     "id": "nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses",
     "slug": "nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses",
     "title": "Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses",
-    "titleZh": "Nanobanana Org 1447 Woman Pink Dress Teddy Bear Roses",
+    "titleZh": "粉裙、泰迪熊与玫瑰",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -609,16 +940,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.webp",
     "prompt": "{\n  \"type\": \"image_prompt\",\n  \"description\": {\n    \"subject\": \"A young woman with fair skin and long auburn hair sits on a decorative bench, looking directly at the camera with a calm, neutral expression.\",\n    \"clothing\": \"She wears a pink satin slip-style dress with thin ribbon straps and a ruffled hem.\",\n    \"pose\": \"Seated with relaxed posture, one hand resting near her chest and the other holding a single red rose.\",\n    \"setting\": \"Indoor studio setting with a soft neutral background.\",\n    \"props\": [\n      \"An oversized beige teddy bear positioned closely behind her\",\n      \"A bouquet of red roses placed beside her\"\n    ],\n    \"lighting\": \"Soft, even studio lighting with gentle highlights on skin and fabric.\",\n    \"mood\": \"Romantic, intimate, slightly whimsical.\",\n    \"color_palette\": [\n      \"pink\",\n      \"red\",\n      \"beige\",\n      \"soft white\"\n    ],\n    \"style\": \"High-resolution fashion photography, editorial portrait style\",\n    \"camera\": {\n      \"framing\": \"medium shot\",\n      \"angle\": \"eye level\",\n      \"focus\": \"sharp subject focus with minimal background distraction\"\n    }\n  }\n}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1447-woman-pink-dress-teddy-bear-roses.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/32477b2d56eebb9877ebc0c958885c3fe7ad9c711650a1149066a7a11498d764.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1447",
+    "publishedAt": "2026-05-25",
+    "titleJa": "ピンクのドレスとテディベアとバラ",
+    "width": 640,
+    "height": 770,
+    "sha256": "32477b2d56eebb9877ebc0c958885c3fe7ad9c711650a1149066a7a11498d764"
   },
   {
     "id": "nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean",
     "slug": "nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean",
     "title": "Nanobanana Org 1433 Stylish Woman Vintage Car Ocean",
-    "titleZh": "Nanobanana Org 1433 Stylish Woman Vintage Car Ocean",
+    "titleZh": "海边的老爷车人像",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -626,16 +963,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.webp",
     "prompt": "A stylish young woman with short pastel blue hair and red sunglasses stands confidently on the hood of a classic luxury vintage sedan partially submerged in crystal clear shallow ocean water. She wears an oversized colorful striped polo shirt tucked into loose baggy denim jeans with a red scarf tied around the waist, layered silver chains, and casual sneakers. One hand rests in her pocket while the other makes a playful gesture toward the camera. A designer handbag sits beside her on the car hood. The scene is set in a bright sunny coastal landscape with rocky islands and turquoise water in the background, cinematic fashion editorial style, vibrant colors, ultra realistic, high detail, wide angle composition, summer luxury vibe.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1433-stylish-woman-vintage-car-ocean.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/d7466362bc843101a502a289661ca5cb8169ee016cf604aa26b07e3a38883445.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1433",
+    "publishedAt": "2026-05-25",
+    "titleJa": "海辺のクラシックカーと人物",
+    "width": 640,
+    "height": 640,
+    "sha256": "d7466362bc843101a502a289661ca5cb8169ee016cf604aa26b07e3a38883445"
   },
   {
     "id": "nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic",
     "slug": "nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic",
     "title": "Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic",
-    "titleZh": "Nanobanana Org 1430 Girl Playing Doll Cinematic Nostalgic",
+    "titleZh": "玩偶与怀旧胶片色调",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -643,16 +986,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.webp",
     "prompt": "A cinematic video of a girl playing with a doll, depicted in soft, film-like color tones. It combines close-ups of her hands and the doll using shallow depth of field with medium shots capturing precious everyday moments, creating a nostalgic atmosphere with warm light and graininess.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1430-girl-playing-doll-cinematic-nostalgic.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/5d06673e65486050c85ca1291382ea54a266e9420dfde376da1b23c35738f8c1.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1430",
+    "publishedAt": "2026-05-25",
+    "titleJa": "人形遊びと懐かしいフィルムの色調",
+    "width": 640,
+    "height": 357,
+    "sha256": "5d06673e65486050c85ca1291382ea54a266e9420dfde376da1b23c35738f8c1"
   },
   {
     "id": "nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig",
     "slug": "nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig",
     "title": "Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting",
-    "titleZh": "Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting",
+    "titleZh": "森林空地与水彩溪流",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -660,16 +1009,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.webp",
     "prompt": "Scene\nA forest clearing with a stream passing across\n\nStyle Delicate, translucent watercolor with ultra detailed shapes preserving natural irregularities and clear edges but no outlines and no lines at the edges. Soft, wet-into-wet technique.\n\nLighting\nDaylight Volumetric lighting\n\nNegative Prompt Lines Line Drawing Line Illustration Ink Sketch",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/9c1c2e7f3824cd9eec62acaeafb6cfaaf1552fce5b5971e34787c4d9a169ef45.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1419",
+    "publishedAt": "2026-05-25",
+    "titleJa": "森の空き地と小川の水彩画",
+    "width": 640,
+    "height": 357,
+    "sha256": "9c1c2e7f3824cd9eec62acaeafb6cfaaf1552fce5b5971e34787c4d9a169ef45"
   },
   {
     "id": "nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama",
     "slug": "nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama",
     "title": "Nanobanana Org 1412 Quantum Mechanics Concepts Diorama",
-    "titleZh": "Nanobanana Org 1412 Quantum Mechanics Concepts Diorama",
+    "titleZh": "量子力学微缩模型",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -677,16 +1032,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.webp",
     "prompt": "2x2 grid of famous quantum mechanics concepts:\n\nRender =\n( Micro_Diorama_Platform * 1.0 ) +\n( Sculpted_Miniature_Backdrop_[TOPIC] * 1.5 ) +\n( 3D_Miniature_Scene_Sculpt_[TOPIC] * 2.0 ) +\n( Resin_and_Clay_Materials * 2.0 ) +\n( Cinematic_Miniature_Lighting * 2.0 ) +\n( Tiny_Mascot_Character * 1.0 ) +\n( Clean_Studio_Void * 1.0 )\n-\n( Photorealism / 2.0 ) -\n( Human_Proportions )",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/e507d2bca50ea9c0381adfe18e851cc2cd33a4b2dfe5e48ed352bc75d46a4a5b.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1412",
+    "publishedAt": "2026-05-25",
+    "titleJa": "量子力学を描いたジオラマ",
+    "width": 640,
+    "height": 640,
+    "sha256": "e507d2bca50ea9c0381adfe18e851cc2cd33a4b2dfe5e48ed352bc75d46a4a5b"
   },
   {
     "id": "nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway",
     "slug": "nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway",
     "title": "Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway",
-    "titleZh": "Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway",
+    "titleZh": "阳光车道上的坐姿",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -694,16 +1055,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.webp",
     "prompt": "Image from subject, medium shot, eye-level. Subject seated on a brick surface, legs crossed, facing forward. Hands raised in a defiant double middle-finger gesture. Wearing a white tailored suit jacket over a dark, unbuttoned collared shirt. Gold watch and ring accessories. Positioned on a sun-drenched brick driveway. Immediately behind is the rear profile of a bright {argument name=\"car color\" default=\"yellow\"} 1980s-era exotic sports car. Soft-focus tropical greenery in the deep background. Harsh, direct overhead sunlight creating high-contrast shadows. Saturated 1980s film palette with warm yellow tones and brilliant whites. High-key lighting with deep blacks. Coarse 50mm analog film grain, vintage lens bloom, and slight color fringing. Artistic interpretation, prioritize the camera angle, lighting scheme, and color grading over realistic skin tones.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/82d6caaa4d5cc129cabf62c28bfc98f049e3186aaff7830315db0d3aaa24fdee.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1407",
+    "publishedAt": "2026-05-25",
+    "titleJa": "日差しの当たる車道に座る人物",
+    "width": 640,
+    "height": 800,
+    "sha256": "82d6caaa4d5cc129cabf62c28bfc98f049e3186aaff7830315db0d3aaa24fdee"
   },
   {
     "id": "nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style",
     "slug": "nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style",
     "title": "Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style",
-    "titleZh": "Nanobanana Org 1390 Ninjago Characters Ue5 Animation Style",
+    "titleZh": "幻影忍者角色重绘",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -711,16 +1078,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.webp",
     "prompt": "Ninjago characters and scenes remastered in UE5 animation style",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1390-ninjago-characters-ue5-animation-style.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/581bcb7aa779f2749676446d72977160813e00122ae26b4411a7d777e63eadec.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1390",
+    "publishedAt": "2026-05-25",
+    "titleJa": "ニンジャゴーのキャラクターを描き直す",
+    "width": 640,
+    "height": 357,
+    "sha256": "581bcb7aa779f2749676446d72977160813e00122ae26b4411a7d777e63eadec"
   },
   {
     "id": "nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders",
     "slug": "nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders",
     "title": "Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders",
-    "titleZh": "Nanobanana Org 1378 Modern Villa Sketchy Analysis Renders",
+    "titleZh": "现代别墅分析草图",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -728,16 +1101,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.webp",
     "prompt": "Create an image layout of a modern villa with sketchy analysis renders",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1378-modern-villa-sketchy-analysis-renders.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/11f896d809002a15017a5066f6d9d9806a08be5f76f9ad39738448d82d955b0a.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1378",
+    "publishedAt": "2026-05-25",
+    "titleJa": "現代的なヴィラの構造スケッチ",
+    "width": 640,
+    "height": 349,
+    "sha256": "11f896d809002a15017a5066f6d9d9806a08be5f76f9ad39738448d82d955b0a"
   },
   {
     "id": "nb-nanobanana-org-1377-academic-silence-manga-title",
     "slug": "nb-nanobanana-org-1377-academic-silence-manga-title",
     "title": "Nanobanana Org 1377 Academic Silence Manga Title",
-    "titleZh": "Nanobanana Org 1377 Academic Silence Manga Title",
+    "titleZh": "《学术静默》四格漫画",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -745,16 +1124,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1377-academic-silence-manga-title.webp",
     "prompt": "4-panel manga title:\nAcademic Silence (Shijima)\n\nUniversity of Tokyo, Kyoto University\n6 major universities\nMARCH NG\nNittokoma-sen\n\nI don't even know the names of the universities anymore... lol",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1377-academic-silence-manga-title.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/44333cf9ec35d9e595a80c11764ce74297909dfd89eb0fb8b4d301f1c0662339.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1377",
+    "publishedAt": "2026-05-25",
+    "titleJa": "「Academic Silence」の四コマ漫画",
+    "width": 640,
+    "height": 235,
+    "sha256": "44333cf9ec35d9e595a80c11764ce74297909dfd89eb0fb8b4d301f1c0662339"
   },
   {
     "id": "nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit",
     "slug": "nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit",
     "title": "Nanobanana Org 1356 Stylized Caricature Portrait Y2K Outfit",
-    "titleZh": "Nanobanana Org 1356 Stylized Caricature Portrait Y2K Outfit",
+    "titleZh": "千禧年风格漫画肖像",
     "categoryId": "editorial-photography",
     "category": "Editorial & Photography",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "editorial",
       "self-hosted"
@@ -762,16 +1147,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.webp",
     "prompt": "Stylized, close-up character portrait of a character ( image Uploaded), (caricature style). The character has large, expressive eyes, large ears with gauges/plugs. spikey dreadlocks or twists and shaved sides featuring a detailed geometric or tribal pattern design. Wearing funky Y2K outfit, dark-rimmed, square glasses",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1356-stylized-caricature-portrait-y2k-outfit.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/8c1eceb3087f7ffe1eda61d48192062fdd6a2902abd842a4b66b65a309e275d6.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1356",
+    "publishedAt": "2026-05-25",
+    "titleJa": "Y2Kファッションのカリカチュア",
+    "width": 640,
+    "height": 960,
+    "sha256": "8c1eceb3087f7ffe1eda61d48192062fdd6a2902abd842a4b66b65a309e275d6"
   },
   {
     "id": "nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent",
     "slug": "nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent",
     "title": "Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture",
-    "titleZh": "Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture",
+    "titleZh": "混凝土博物馆与天窗",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -779,16 +1170,22 @@
     "author": "@nanobanana.org",
     "localPreview": "./assets/previews/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.webp",
     "prompt": "Brutalist concrete museum interior, single sunbeam through skylight, sharp geometric shadows, monochromatic + one {argument name=\"accent color\" default=\"red\"} accent sculpture, {argument name=\"architectural style\" default=\"Tadao Ando\"} inspired",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/d9d058a9d3e788de978aea6a633d5a5d2a27e39208b85f945cbb20bdb49dcafa.webp",
+    "sourceUrl": "https://nanobanana.org/banana-prompts#inspiration-1112",
+    "publishedAt": "2026-05-25",
+    "titleJa": "コンクリートの美術館と天窓",
+    "width": 640,
+    "height": 357,
+    "sha256": "d9d058a9d3e788de978aea6a633d5a5d2a27e39208b85f945cbb20bdb49dcafa"
   },
   {
     "id": "nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing",
     "slug": "nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing",
     "title": "Cinematic Ultra Realistic Sunset Scene Overlooking Glowing",
-    "titleZh": "Cinematic Ultra Realistic Sunset Scene Overlooking Glowing",
+    "titleZh": "黄昏河畔的城市灯光",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -796,16 +1193,22 @@
     "author": "@iamahmedfaraz66",
     "localPreview": "./assets/previews/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.webp",
     "prompt": "A cinematic, ultra-realistic sunset scene overlooking a glowing city by a calm river. A young man with messy dark hair sits on the edge of a rooftop ledge, wearing a black hoodie, dark pants, and white sneakers. He rests his chin on his hand in a thoughtful pose, gazing at the horizon. Beside him sits a small cat, also looking out over the city. The sky is filled with dramatic orange, red, and purple clouds as the sun sets, casting warm reflections on the water below. Birds fly across the sky in silhouette. A single hanging Edison bulb glows softly above, adding a cozy aesthetic. Tree branches frame the scene from the side. The atmosphere is peaceful, introspective, and slightly melancholic. Highly detailed, soft lighting, depth of field, 4K, cinematic color grading, volumetric lighting.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/53086679e23a9e306f836ab7167369c26de2532423bd55da5e232b142c860c03.webp",
+    "sourceUrl": "https://x.com/iamahmedfaraz66/status/2058675997244031047",
+    "publishedAt": "2026-05-24",
+    "titleJa": "夕暮れの川と街明かり",
+    "width": 640,
+    "height": 850,
+    "sha256": "53086679e23a9e306f836ab7167369c26de2532423bd55da5e232b142c860c03"
   },
   {
     "id": "nb-amateur-close-up-subtle-blurry-selfie-delicious",
     "slug": "nb-amateur-close-up-subtle-blurry-selfie-delicious",
     "title": "Amateur Close Up Subtle Blurry Selfie Delicious",
-    "titleZh": "Amateur Close Up Subtle Blurry Selfie Delicious",
+    "titleZh": "海滩度假自拍",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -813,16 +1216,22 @@
     "author": "@KeorUnreal",
     "localPreview": "./assets/previews/nb-amateur-close-up-subtle-blurry-selfie-delicious.webp",
     "prompt": "Amateur close-up subtle blurry selfie of a delicious stunning Italian thin brunette girlfriend  emily ratajkowski licking a cornetto gelato with strawberry and cream, and laughing at a busy bar at sunset. Looking at viewer with natural blue eyes. White tight sleeveless long crop tank top, loose-fitting with thin straps and a deep side cutout prominently visible revealing skin. Bali beach in backdrop.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-amateur-close-up-subtle-blurry-selfie-delicious.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/82d1bb369df383182555420f4e25b2418180269c74c6da9efa62491d6167ce70.webp",
+    "sourceUrl": "https://x.com/KeorUnreal/status/2058567103276257422",
+    "publishedAt": "2026-05-24",
+    "titleJa": "ビーチでの休暇の自撮り",
+    "width": 640,
+    "height": 1146,
+    "sha256": "82d1bb369df383182555420f4e25b2418180269c74c6da9efa62491d6167ce70"
   },
   {
     "id": "nb-fast-paced-cinematic-commercial-opens-inside-glowing",
     "slug": "nb-fast-paced-cinematic-commercial-opens-inside-glowing",
     "title": "Fast Paced Cinematic Commercial Opens Inside Glowing",
-    "titleZh": "Fast Paced Cinematic Commercial Opens Inside Glowing",
+    "titleZh": "霓虹都市商业广告",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -830,16 +1239,22 @@
     "author": "@UrMeer289",
     "localPreview": "./assets/previews/nb-fast-paced-cinematic-commercial-opens-inside-glowing.webp",
     "prompt": "A fast-paced cinematic commercial opens inside a glowing, high-energy global city at night. Neon signs, busy streets, and smiling crowds create a universal feeling of hunger and excitement.\n\nCut to a golden, crispy burger being assembled in slow motion — fresh toasted bun, sizzling chicken patty, melting cheese, fresh lettuce, and signature sauce dripping perfectly.\n\nClose-up shots emphasize crunch, steam, and juiciness with exaggerated ASMR-style sound design.\n\nWe see people from different countries — students, workers, families — all taking a bite at the same moment. Their expressions instantly change to pure satisfaction.\n\nThe energy shifts into a celebratory montage: dancing lights, quick cuts of fries being shaken, drinks being poured with ice, and the burger glowing under warm golden lighting.\n\nFinal shot: the “CRUNCH KING BURGER” on a clean background with a bold tagline.\n\nTagline: “One Bite. Global Delight.” Sub-tagline: “Taste the world in every crunch.”\n\nStyle: High-energy fast-food commercial, ultra appetizing food cinematography, global brand feel, vibrant colors, extreme close-ups, cinematic lighting, 4K advertising realism.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-fast-paced-cinematic-commercial-opens-inside-glowing.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/feaf63077073633653f45278434ed3a0e6d4c92ea5670373122c8647dd003f1e.webp",
+    "sourceUrl": "https://x.com/UrMeer289/status/2058397766163054705",
+    "publishedAt": "2026-05-24",
+    "titleJa": "ネオン街のコマーシャル",
+    "width": 640,
+    "height": 1136,
+    "sha256": "feaf63077073633653f45278434ed3a0e6d4c92ea5670373122c8647dd003f1e"
   },
   {
     "id": "nb-four-image-series-featuring-sweaty-woman-exercising",
     "slug": "nb-four-image-series-featuring-sweaty-woman-exercising",
     "title": "Four Image Series Featuring Sweaty Woman Exercising",
-    "titleZh": "Four Image Series Featuring Sweaty Woman Exercising",
+    "titleZh": "健身房四连拍",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -847,16 +1262,22 @@
     "author": "@Minahil42298354",
     "localPreview": "./assets/previews/nb-four-image-series-featuring-sweaty-woman-exercising.webp",
     "prompt": "A four-image series featuring a sweaty woman exercising in a modern gym with large floor-to-ceiling windows, wearing a matching mauve athletic tank top and leggings with white sneakers. The images depict her executing a diverse full-body workout routine: performing a single-arm cable pulldown while standing, a bodyweight forward lunge, a single-arm dumbbell row with one knee resting on a fitness bench, and a dynamic high-knee running motion utilizing a low-anchored resistance band around her ankle on a green turf area.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-four-image-series-featuring-sweaty-woman-exercising.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/5c8b169f9635882ee661b286ae26be81b607b59a5eccab3aeae445c491041ac3.webp",
+    "sourceUrl": "https://x.com/Minahil42298354/status/2058111040970183029",
+    "publishedAt": "2026-05-23",
+    "titleJa": "ジムで運動する人物の四連写真",
+    "width": 640,
+    "height": 1146,
+    "sha256": "5c8b169f9635882ee661b286ae26be81b607b59a5eccab3aeae445c491041ac3"
   },
   {
     "id": "nb-confident-young-adult-male-sits-relaxed-right",
     "slug": "nb-confident-young-adult-male-sits-relaxed-right",
     "title": "Confident Young Adult Male Sits Relaxed Right",
-    "titleZh": "Confident Young Adult Male Sits Relaxed Right",
+    "titleZh": "坐姿男性正面肖像",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -864,16 +1285,22 @@
     "author": "@pictsbyai",
     "localPreview": "./assets/previews/nb-confident-young-adult-male-sits-relaxed-right.webp",
     "prompt": "A confident young adult male sits relaxed in the right side of the frame, angled straight toward the camera while leaning slightly to his right, featuring short, gently wavy brown hair smoothly styled back to frame a neutral, unsmiling mouth and a calm, deliberately posed expression beneath classic round tortoiseshell sunglasses. He is dressed in a crisp, off-white linen t-shirt and light beige trousers, with a dark navy-blue sweater casually draped and tied over his relaxed shoulders, while his left hand rests casually on his right thigh with the index finger gently extended along the leg, catching the light on a simple gold band worn on his ring finger. His right arm rests horizontally across the car's cognac center console armrest with the hand positioned naturally just out of the bottom frame, allowing the wrist to prominently display a silver chronograph watch. He is situated inside the pristine interior of a high-end luxury vehicle, enveloped by perfectly smooth, satin-finished Cognac brown leather seats featuring perforated center details and silver metallic accents on the headrest in the upper right midground. In the left foreground, the car door panel displays cognac leather merging seamlessly with a black upper trim, cleanly divided by a vivid blue LED ambient light strip and equipped with sleek silver metallic seat adjustment buttons. A deep spatial depth pulls the eye past the interior and out the window to the top left, revealing a weathered, classic European city street scene lined with green trees, parked cars, and light beige multi-story architecture along a paved road. The sophisticated, affluent atmosphere is entirely illuminated by soft, diffused natural daylight streaming through the window from a single 90-degree side direction, a neutral-temperature light that casts short, gray shadows with soft gradual edges across the right side of the subject's face, neck, and the right-side car interior, while preserving clean, luminous highlights on the left side of his face, the smooth leather headrest, the polished silver watch, and the metallic car controls. The split-complementary color profile perfectly balances warm cognac browns against the off-white clothing and navy accents with moderate saturation and high contrast, culminating in a highly realistic digital photograph that embodies a clean, old money editorial aesthetic, captured straight-on with a 35mm lens at an f/4.0 aperture and ISO 200 for a tack-sharp, grain-free finish that holds a deep depth of field across both the subject and the distant street view, utilizing subtle post-processing color grading to enhance the warm interior and cool exterior tones, all organically framed in a 3:4 aspect ratio.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-confident-young-adult-male-sits-relaxed-right.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/82cf6de93e15fe3f3da0880b9d849cd18fd59a667ddddeaea07a463cddfb7519.webp",
+    "sourceUrl": "https://x.com/pictsbyai/status/2058105672575635856",
+    "publishedAt": "2026-05-23",
+    "titleJa": "正面から撮る男性の座像",
+    "width": 640,
+    "height": 857,
+    "sha256": "82cf6de93e15fe3f3da0880b9d849cd18fd59a667ddddeaea07a463cddfb7519"
   },
   {
     "id": "nb-young-girl-blue-hair-distressed-expression-stands",
     "slug": "nb-young-girl-blue-hair-distressed-expression-stands",
     "title": "Young Girl Blue Hair Distressed Expression Stands",
-    "titleZh": "Young Girl Blue Hair Distressed Expression Stands",
+    "titleZh": "蓝发女孩与粉红怪物",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -881,16 +1308,22 @@
     "author": "@heathergreen",
     "localPreview": "./assets/previews/nb-young-girl-blue-hair-distressed-expression-stands.webp",
     "prompt": "A young girl with blue hair and a distressed expression stands in front of a giant, fluorescent pink stitched monster with fluorescent yellow eyes and a wide, toothy grin. The monster's mouth is fluorescent green, revealing large, blocky teeth. The girl wears a brightly colored, polka dot-patterned t-shirt in fluorescent pink, green, and yellow and has fluorescent pink and green pigtails. The overall style is reminiscent of a comic book or graphic novel, with bold outlines and vibrant, contrasting fluorescent pink, green, and yellow colors dominating the scene. The background is a solid fluorescent yellow-green color.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-young-girl-blue-hair-distressed-expression-stands.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/8f19bee8e8e45b4946b0c82969e8175874971853a8748e8964d93121d9f7a33f.webp",
+    "sourceUrl": "https://x.com/heathergreen/status/2057978818460340719",
+    "publishedAt": "2026-05-23",
+    "titleJa": "青い髪の少女とピンクの怪物",
+    "width": 640,
+    "height": 794,
+    "sha256": "8f19bee8e8e45b4946b0c82969e8175874971853a8748e8964d93121d9f7a33f"
   },
   {
     "id": "nb-youmind-22035-youmind-22035",
     "slug": "nb-youmind-22035-youmind-22035",
     "title": "Youmind 22035 Youmind 22035",
-    "titleZh": "Youmind 22035 Youmind 22035",
+    "titleZh": "《历史的妆容》四格漫画",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -898,16 +1331,22 @@
     "author": "@NOBU79834619",
     "localPreview": "./assets/previews/nb-youmind-22035-youmind-22035.webp",
     "prompt": "4コマ漫画\n\n{argument name=\"タイトル\" default=\"歴史のメイクアップ\"}\n\n{argument name=\"格言\" default=\"歴史とは勝者に寄って書かれるおとぎ話である\"}\n\nBy {argument name=\"作者\" default=\"ナポレオン\"}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-youmind-22035-youmind-22035.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/da3dc378406a95cfd5294246df93ed1ad3c7fe674ba7448a0bff07905354ec58.webp",
+    "sourceUrl": "https://x.com/NOBU79834619/status/2057788765922554026",
+    "publishedAt": "2026-05-22",
+    "titleJa": "「歴史のメイクアップ」の四コマ漫画",
+    "width": 640,
+    "height": 349,
+    "sha256": "da3dc378406a95cfd5294246df93ed1ad3c7fe674ba7448a0bff07905354ec58"
   },
   {
     "id": "nb-youmind-22034-youmind-22034",
     "slug": "nb-youmind-22034-youmind-22034",
     "title": "Youmind 22034 Youmind 22034",
-    "titleZh": "Youmind 22034 Youmind 22034",
+    "titleZh": "《成分的区别》四格漫画",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -915,16 +1354,22 @@
     "author": "@NOBU79834619",
     "localPreview": "./assets/previews/nb-youmind-22034-youmind-22034.webp",
     "prompt": "4コマ漫画\n\n{argument name=\"タイトル\" default=\"成分の違い\"}\n\nナフサ　インク　インキ　インキンタムシ",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-youmind-22034-youmind-22034.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/b8f5050aa8fd07c9337346880d44e515000fb24bff2464a9222f90a12a90a954.webp",
+    "sourceUrl": "https://x.com/NOBU79834619/status/2057632935193538600",
+    "publishedAt": "2026-05-22",
+    "titleJa": "「成分の違い」の四コマ漫画",
+    "width": 640,
+    "height": 640,
+    "sha256": "b8f5050aa8fd07c9337346880d44e515000fb24bff2464a9222f90a12a90a954"
   },
   {
     "id": "nb-youmind-22032-youmind-22032",
     "slug": "nb-youmind-22032-youmind-22032",
     "title": "Youmind 22032 Youmind 22032",
-    "titleZh": "Youmind 22032 Youmind 22032",
+    "titleZh": "双子座的异次元场景",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -932,16 +1377,22 @@
     "author": "@NOBU79834619",
     "localPreview": "./assets/previews/nb-youmind-22032-youmind-22032.webp",
     "prompt": "ジェミニ　双子座\n\n{argument name=\"場所\" default=\"アナザーディメンション（別次元）\"}\n\n{argument name=\"スタイル\" default=\"幻想風ステラ\"}",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-youmind-22032-youmind-22032.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/6f54ff29ef49dff3df079c30366f01dd35fb811407af2b061d369d6b8485e048.webp",
+    "sourceUrl": "https://x.com/NOBU79834619/status/2057635733008265407",
+    "publishedAt": "2026-05-22",
+    "titleJa": "双子座の異次元世界",
+    "width": 640,
+    "height": 349,
+    "sha256": "6f54ff29ef49dff3df079c30366f01dd35fb811407af2b061d369d6b8485e048"
   },
   {
     "id": "nb-amateur-subtle-blurry-selfie-delicious-stunning-italian",
     "slug": "nb-amateur-subtle-blurry-selfie-delicious-stunning-italian",
     "title": "Amateur Subtle Blurry Selfie Delicious Stunning Italian",
-    "titleZh": "Amateur Subtle Blurry Selfie Delicious Stunning Italian",
+    "titleZh": "奶油甜点与咖啡自拍",
     "categoryId": "creative-editing",
     "category": "Creative & Illustration",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "creative",
       "self-hosted"
@@ -949,16 +1400,22 @@
     "author": "@KeorUnreal",
     "localPreview": "./assets/previews/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.webp",
     "prompt": "Amateur subtle blurry selfie of a delicious stunning Italian girlfriend eating a cream krapfen and drinking cappuccino at a busy bar at the train station in early morning, wearing a yellow tight sleeveless long crop tank top, loose-fitting with thin straps and a deep side cutout prominently visible revealing skin.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/3b6189555aa67479e9e071541dd8ab6378aa20af0a7690579df81ad8a22f4b78.webp",
+    "sourceUrl": "https://x.com/KeorUnreal/status/2057753754703671789",
+    "publishedAt": "2026-05-22",
+    "titleJa": "クリーム菓子とカプチーノの自撮り",
+    "width": 640,
+    "height": 1146,
+    "sha256": "3b6189555aa67479e9e071541dd8ab6378aa20af0a7690579df81ad8a22f4b78"
   },
   {
     "id": "nb-white-t-shirt-mockup-is-displayed-hanger",
     "slug": "nb-white-t-shirt-mockup-is-displayed-hanger",
     "title": "White T Shirt Mockup Is Displayed Hanger",
-    "titleZh": "White T Shirt Mockup Is Displayed Hanger",
+    "titleZh": "紫门前的白色 T 恤样机",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -966,16 +1423,22 @@
     "author": "@heathergreen",
     "localPreview": "./assets/previews/nb-white-t-shirt-mockup-is-displayed-hanger.webp",
     "prompt": "A white t-shirt mockup is displayed on a hanger against a purple door. To the left, a lime-green wall features a hot-pink plastic-rimmed scalloped circular mirror and a blue wire chair with a hot-pink cushion.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-white-t-shirt-mockup-is-displayed-hanger.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/cf39c21c1ecd3cb22f63e5dd33a3ade2e5b6099b80db3929deabe5f79a65e04d.webp",
+    "sourceUrl": "https://x.com/heathergreen/status/2057629264938160498",
+    "publishedAt": "2026-05-22",
+    "titleJa": "紫のドアに掛けた白いTシャツのモックアップ",
+    "width": 640,
+    "height": 437,
+    "sha256": "cf39c21c1ecd3cb22f63e5dd33a3ade2e5b6099b80db3929deabe5f79a65e04d"
   },
   {
     "id": "nb-stunning-american-air-hostess-sharp-beautiful-facial",
     "slug": "nb-stunning-american-air-hostess-sharp-beautiful-facial",
     "title": "Stunning American Air Hostess Sharp Beautiful Facial",
-    "titleZh": "Stunning American Air Hostess Sharp Beautiful Facial",
+    "titleZh": "空乘人员时装肖像",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -983,16 +1446,22 @@
     "author": "@KeorUnreal",
     "localPreview": "./assets/previews/nb-stunning-american-air-hostess-sharp-beautiful-facial.webp",
     "prompt": "A stunning American air hostess with sharp beautiful facial features, long voluminous wavy dark brown hair, standing elegantly in the aisle of a luxurious private jet cabin. She is wearing an attractive uniform: form-fitting shiny red patent leather bodysuit with thin straps and deep V-neckline, a little sign 'Keor' embroidered on border, long glossy red patent leather opera gloves, a small red pillbox hat tilted stylishly, a silk airline scarf, a golden wings pin on her chest, multi-strand pearl choker necklace, gold watch on her left wrist, black tights, and shiny black patent leather thigh-high stiletto boots.She is holding a silver serving tray with both hands, presenting gourmet appetizers and two glasses of champagne. She is standing with her body slightly angled, one leg forward, looking directly at the viewer with a confident smile. Soft warm cabin lighting, blue sky visible through the airplane windows, luxurious beige leather seats and wood accents in the background. Cinematic composition, photorealistic, highly detailed, 8k, sharp focus, elegant and luxurious atmosphere, vogue fashion photography style.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-stunning-american-air-hostess-sharp-beautiful-facial.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/f1bf03db16f2beb26649c5a2a0109b82b1650513b6dd2f0926aaf73c66cf9e95.webp",
+    "sourceUrl": "https://x.com/KeorUnreal/status/2057463250048987153",
+    "publishedAt": "2026-05-21",
+    "titleJa": "客室乗務員のファッションポートレート",
+    "width": 640,
+    "height": 1146,
+    "sha256": "f1bf03db16f2beb26649c5a2a0109b82b1650513b6dd2f0926aaf73c66cf9e95"
   },
   {
     "id": "nb-medium-shot-stylish-young-woman-blonde-hair",
     "slug": "nb-medium-shot-stylish-young-woman-blonde-hair",
     "title": "Medium Shot Stylish Young Woman Blonde Hair",
-    "titleZh": "Medium Shot Stylish Young Woman Blonde Hair",
+    "titleZh": "松散盘发的中景人像",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -1000,16 +1469,22 @@
     "author": "@Liperoo",
     "localPreview": "./assets/previews/nb-medium-shot-stylish-young-woman-blonde-hair.webp",
     "prompt": "​A medium shot of a stylish young woman with blonde hair styled in a loose, casual bun with soft face-framing curtain bangs. She is captured in a side profile view, leaning elegantly against a stone ledge at night. She has a sharp jawline, defined makeup with winged eyeliner, rosy blush, and soft matte lips.\n​She is wearing a fitted, long-sleeved button-up shirt with vertical stripes in muted earth tones of brown, beige, and blue. The bottom buttons are left undone to reveal a hint of midriff. She is paired with dark brown leather trousers secured by a thin black leather belt with a silver buckle. Her left arm rests on the ledge, showcasing a classic, small gold wristwatch with a brown leather strap.\n​The background features warm, low-key evening lighting illuminating a stone or stucco building wall and a dark, ornate wrought-iron security window grate, creating a sophisticated urban atmosphere.\n​This detailed prompt captures the subject's style, pose, clothing, and the atmospheric lighting of the original photo.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-medium-shot-stylish-young-woman-blonde-hair.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/45c7e65c6b23f8b592545ba4842c3e777dc703927f9405f70b417c9a55dd1258.webp",
+    "sourceUrl": "https://x.com/Liperoo/status/2057400178785780039",
+    "publishedAt": "2026-05-21",
+    "titleJa": "ラフなお団子ヘアのミディアムショット",
+    "width": 640,
+    "height": 1146,
+    "sha256": "45c7e65c6b23f8b592545ba4842c3e777dc703927f9405f70b417c9a55dd1258"
   },
   {
     "id": "nb-create-ultra-realistic-luxury-pink-balletcore-editorial",
     "slug": "nb-create-ultra-realistic-luxury-pink-balletcore-editorial",
     "title": "Create Ultra Realistic Luxury Pink Balletcore Editorial",
-    "titleZh": "Create Ultra Realistic Luxury Pink Balletcore Editorial",
+    "titleZh": "芭蕾风粉色时尚四格",
     "categoryId": "product-commercial",
     "category": "Product & Commercial",
-    "modelTag": "Nano Banana Pro / 2 Baseline",
+    "modelTag": "Nano Banana",
     "tags": [
       "product",
       "self-hosted"
@@ -1017,6 +1492,12 @@
     "author": "@astronomerozge1",
     "localPreview": "./assets/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp",
     "prompt": "Create an ultra realistic luxury pink balletcore editorial campaign in a clean 2x2 photo grid. Same woman in all panels, same face, body, hair and skin tone. Warm Mediterranean features, late 20s, almond dark eyes, olive skin, natural brows, soft lips, realistic pores, subtle freckles and natural flash sheen. Elegant ballet trained body, long lean lines, correct anatomy and real dancer posture.\n\nStyle: evening direct flash editorial, refined but raw, soft ballet pink palette, dusty rose, ivory satin, cream tulle, deep night shadows, champagne gold details. No daytime window light, no soft studio look. Lighting should feel like tasteful fashion flash with crisp highlights, deep shadows and expensive afterhours ballet mood.\n\nMakeup: dewy skin, berry rose satin lips, peach pink blush, lifted lashes, soft pink graphic eyeliner with tiny ribbon, heart or star detail near the outer corner. Hair in polished ballet bun or sleek low chignon with tiny baby hairs catching flash.\n\nWardrobe: ballet pink tones only. Use varied ballet inspired outfits across panels: bodysuit with tutu, leotard with leg warmers, silk slip dress or satin wrap. Add ballet shoes, pointe shoes or ballet flats with satin ribbon ties. Add pearl earrings, pearl bracelet, thin gold ring, pale pink nails and one tiny pale pink balloon as a subtle editorial prop.\n\nPanel 1: dark theater or backstage stage. Full body arabesque or elegant barre pose, pointe shoes visible, pink tutu or sculpted bodysuit, direct flash, black shadow background.\n\nPanel 2: backstage dressing room. Seated fixing pointe shoe ribbon, vintage mirror and soft bulb bokeh behind, intimate candid mood, pink slip dress or leotard with cardigan.\n\nPanel 3: empty theater stage at night. En pointe pose in fifth position, arms overhead, long sleeve pink leotard, pointe shoes, strong flash shadow on dark floor.\n\nPanel 4: theater steps or city night exterior. Candid after performance walking pose, satin pink coat or wrap over leotard, ballet shoes or pointe shoes, tiny pink balloon softly visible, paparazzi style flash.\n\nKeep everything premium, realistic, sharp and editorial. Same identity across all panels, correct ballet technique, realistic hands, feet, ribbons, fabric, mirror reflections and flash shadows.",
-    "mediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp"
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/297b4c1bc316e4ef35d01cec59724d09727703163523e5949bb3aabebe209105.webp",
+    "sourceUrl": "https://x.com/astronomerozge1/status/2057120431337841002",
+    "publishedAt": "2026-05-20",
+    "titleJa": "ピンクのバレエコアの四連写真",
+    "width": 640,
+    "height": 1146,
+    "sha256": "297b4c1bc316e4ef35d01cec59724d09727703163523e5949bb3aabebe209105"
   }
 ]

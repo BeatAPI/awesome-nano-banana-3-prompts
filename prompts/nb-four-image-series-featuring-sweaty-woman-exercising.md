@@ -1,14 +1,16 @@
 # Four Image Series Featuring Sweaty Woman Exercising
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-four-image-series-featuring-sweaty-woman-exercising.webp" alt="Four Image Series Featuring Sweaty Woman Exercising" width="720" />
+> 健身房四连拍
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/5c8b169f9635882ee661b286ae26be81b607b59a5eccab3aeae445c491041ac3.webp" alt="Four Image Series Featuring Sweaty Woman Exercising" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@Minahil42298354](https://x.com/Minahil42298354/status/2058111040970183029)
+- **Published:** 2026-05-23
 - **Tags:** product, self-hosted
-- **Creator Credit:** @Minahil42298354
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A four-image series featuring a sweaty woman exercising in a modern gym with lar
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

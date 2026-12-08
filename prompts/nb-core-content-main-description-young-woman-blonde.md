@@ -1,14 +1,16 @@
 # Core Content Main Description Young Woman Blonde
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-core-content-main-description-young-woman-blonde.webp" alt="Core Content Main Description Young Woman Blonde" width="720" />
+> 躺椅上的金发人物
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/cfef6c0c0fadd1110e8823482808f807977bc19f08fd60299e4d42d23515183d.webp" alt="Core Content Main Description Young Woman Blonde" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@NameIsSudee](https://x.com/NameIsSudee/status/2061373514276651047)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @NameIsSudee
 
 ## Prompt
 
@@ -94,4 +96,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

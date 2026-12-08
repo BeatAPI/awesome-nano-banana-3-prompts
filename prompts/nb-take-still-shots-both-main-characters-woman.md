@@ -1,14 +1,16 @@
 # Take Still Shots Both Main Characters Woman
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-take-still-shots-both-main-characters-woman.webp" alt="Take Still Shots Both Main Characters Woman" width="720" />
+> 飞行员与搭档的双人剧照
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/67ef0aef1970f980a2b73c477be35e7f69e3daa7b9a4e6260fa5932dc4a2e419.webp" alt="Take Still Shots Both Main Characters Woman" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@Framer_X](https://x.com/Framer_X/status/2061440508497637649)
+- **Published:** 2026-06-01
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @Framer_X
 
 ## Prompt
 
@@ -24,4 +26,4 @@ The older girl should have Aries-like hair horns like the woman and white skin l
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

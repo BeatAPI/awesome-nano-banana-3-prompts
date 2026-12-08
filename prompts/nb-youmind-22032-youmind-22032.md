@@ -1,14 +1,16 @@
 # Youmind 22032 Youmind 22032
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-youmind-22032-youmind-22032.webp" alt="Youmind 22032 Youmind 22032" width="720" />
+> 双子座的异次元场景
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/6f54ff29ef49dff3df079c30366f01dd35fb811407af2b061d369d6b8485e048.webp" alt="Youmind 22032 Youmind 22032" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Creative & Illustration
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@NOBU79834619](https://x.com/NOBU79834619/status/2057635733008265407)
+- **Published:** 2026-05-22
 - **Tags:** creative, self-hosted
-- **Creator Credit:** @NOBU79834619
 
 ## Prompt
 
@@ -22,4 +24,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

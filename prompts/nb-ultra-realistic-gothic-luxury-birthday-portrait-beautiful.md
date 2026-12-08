@@ -1,14 +1,16 @@
 # Ultra Realistic Gothic Luxury Birthday Portrait Beautiful
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-gothic-luxury-birthday-portrait-beautiful.webp" alt="Ultra Realistic Gothic Luxury Birthday Portrait Beautiful" width="720" />
+> 哥特风生日肖像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/16ddfbbc991eb2467c452e7f6cf8d2ce09e34e39d04564b95f2bf93cf877e144.webp" alt="Ultra Realistic Gothic Luxury Birthday Portrait Beautiful" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@mizq06](https://x.com/mizq06/status/2061417398234976719)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @mizq06
 
 ## Prompt
 
@@ -18,4 +20,4 @@ Ultra-realistic gothic luxury birthday portrait of a beautiful young woman with 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

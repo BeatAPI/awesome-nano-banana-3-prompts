@@ -1,14 +1,16 @@
 # Handsome Young Adult Male Exudes Carefree Summer
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-handsome-young-adult-male-exudes-carefree-summer.webp" alt="Handsome Young Adult Male Exudes Carefree Summer" width="720" />
+> 夏日男性坐姿人像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/a7d034b704f69844bdea07cb943a49be70aa05612c4dfb7f0bce298a3e6c67c0.webp" alt="Handsome Young Adult Male Exudes Carefree Summer" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@pictsbyai](https://x.com/pictsbyai/status/2061356209584603343)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @pictsbyai
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A handsome young adult male exudes carefree summer energy sitting slightly right
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

@@ -1,14 +1,16 @@
 # Vertical Portrait Cute Young Female Sleek Bob
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-vertical-portrait-cute-young-female-sleek-bob.webp" alt="Vertical Portrait Cute Young Female Sleek Bob" width="720" />
+> 蓝色扶手椅上的短发人物
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/3076cb3477ed4565a711dfff1aeb7e1f7a9b98384b55bd65a9af2a59cd35adab.webp" alt="Vertical Portrait Cute Young Female Sleek Bob" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@Minahil42298354](https://x.com/Minahil42298354/status/2061155797875241042)
+- **Published:** 2026-05-31
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @Minahil42298354
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A vertical portrait of a cute young female with a sleek bob haircut, sitting com
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

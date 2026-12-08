@@ -1,14 +1,16 @@
 # Make Photo Without Editing Portrait Face Realistic
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-make-photo-without-editing-portrait-face-realistic.webp" alt="Make Photo Without Editing Portrait Face Realistic" width="720" />
+> 黑发男性写实肖像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/73806a83ff25cf932cfe96307d1aed447771a35332d1b2915676b42daffb6d0b.webp" alt="Make Photo Without Editing Portrait Face Realistic" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@AiwithLariab](https://x.com/AiwithLariab/status/2061117387488088391)
+- **Published:** 2026-05-31
 - **Tags:** product, self-hosted
-- **Creator Credit:** @AiwithLariab
 
 ## Prompt
 
@@ -18,4 +20,4 @@ Make a photo without editing portrait face, realistic male face, white-pink skin
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

@@ -1,8 +1,13 @@
 {
   "repoName": "awesome-nano-banana-3-prompts",
-  "name": "Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts",
-  "primaryCtaUrl": "https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts",
+  "name": "Nano Banana 3 Prompt Gallery",
+  "primaryCtaUrl": "https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts",
   "categories": [
+    {
+      "id": "field-tests",
+      "en": "December 8 field tests",
+      "zh": "12 月 8 日灰测作品"
+    },
     {
       "id": "editorial-photography",
       "en": "Editorial, Portraits & Photography",
@@ -25,114 +30,128 @@
     }
   ],
   "en": {
-    "title": "Awesome Nano Banana 3 Prompts (Nano Banana Pro 2 / Paper-Volcano)",
-    "tagline": "Curated **Nano Banana 3 / Nano Banana Pro 2** (`Gempix 3 Pro` / `paper-volcano`) image generation & editing prompt tracker — starting with verified **Nano Banana 2.1 & Pro** baselines by [BeatAPI](https://beatapi.io).",
-    "statusBadge": "Pre-Release Tracker · Google Cloud / Flow Sightings (`paper-volcano` & `Gempix 3 Pro`) · 2.1 / Pro Baseline Ready",
-    "statusNote": "Trackers spotted Google's next-gen Pro image model under **`Gempix 3 Pro`** (Oct 2026) and **`paper-volcano`** on Google Cloud / Google Flow (Nov 17–20, 2026). All 60 visual examples below are **BeatAPI self-hosted Nano Banana 2.1 / Pro baselines** ready for Day-1 side-by-side testing — zero external hotlinks.",
+    "title": "Nano Banana 3 Prompt Gallery",
+    "tagline": "Open an image to inspect the lettering, composition or product detail. The newest creator-reported tests appear first, followed by earlier examples from the Nano Banana family.",
+    "statusBadge": "December 8, 2026 · Gemini App and Web rollout",
+    "statusNote": "Some accounts report access in the [Gemini app](https://x.com/testingcatalog/status/2130320297647603967) and on [Gemini Web](https://x.com/lingo24/status/2130208158769660191). A retail Nano Banana 3 API, model ID and price are still pending.",
     "ctaLinks": [
       {
-        "label": "Nano Banana 2.1 API (from $0.02)",
-        "url": "https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "label": "Live Prompt Gallery",
+        "url": "https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
-        "label": "Nano Banana Pro API",
-        "url": "https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "label": "Nano Banana 3.0 API · Coming soon",
+        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
-        "label": "Full JSON Catalog",
-        "url": "./data/cases.json"
+        "label": "SDK 3.8.0 Release Guide",
+        "url": "https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
-        "label": "Submit a Prompt",
-        "url": "https://github.com/BeatAPI/awesome-nano-banana-3-prompts/issues/new?template=prompt.yml"
+        "label": "Hosted MCP",
+        "url": "https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "nano-banana-3-api",
+        "url": "https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "nano-banana-3-mcp",
+        "url": "https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "n8n-nodes-nano-banana-3",
+        "url": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "nano-banana-3-comfyui",
+        "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       }
     ],
     "trackerTable": {
-      "heading": "Nano Banana 3 / Pro 2 Leak & Release Watchlist",
+      "heading": "What changed in the SDK?",
       "headers": [
-        "Signal",
-        "Observed Date",
-        "Details"
+        "Source",
+        "What to look for"
       ],
       "rows": [
         [
-          "`Gempix 3 Pro` internal tag",
-          "October 2026",
-          "Spotted in Google citation/filtering infrastructure (prior `Gempix 2` mapped to Nano Banana 2 / Pro)"
+          "[@google/genai 3.8.0](https://www.npmjs.com/package/@google/genai/v/3.8.0) · [google-genai 3.8.0](https://pypi.org/project/google-genai/3.8.0/)",
+          "Five image controls in the SDK schema: 512–8K and custom dimensions, native `TRANSPARENT` PNG, editable `SVG_LAYERING`, `UPSCALE`, and `BASE_IMAGE` + `MASK` for local edits."
         ],
         [
-          "`paper-volcano` Cloud & Flow sighting",
-          "Nov 17 & Nov 20, 2026",
-          "Tracked inside Google Cloud & Google Flow builds; widely expected to run on Gemini 4 backbone"
-        ],
-        [
-          "Current live BeatAPI models",
-          "Live today",
-          "`nano-banana`, `nano-banana-2`, `nano-banana-2.1` (1K/2K/4K), `nano-banana-pro`, `nano-banana-2-lite`"
+          "Pre-release names",
+          "Neon Banana and Gempix 3 Pro appear in release tracking."
         ]
       ]
     },
     "howToUse": [
-      "Browse the 3-column visual wall and click **Full prompt** to copy the exact generation or editing prompt.",
-      "Run any baseline prompt today via [BeatAPI Nano Banana 2.1 API](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) (1K / 2K / 4K).",
-      "On launch day of `paper-volcano` (Nano Banana 3 / Pro 2), we will benchmark the same prompts side-by-side (`2.1 vs 3`) and publish verified outputs here."
+      "Open the creator link to inspect the source. Copy a prompt where the creator shared it.",
+      "Generate images today with [Nano Banana 2.1 (1K · $0.016)](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Nano Banana Pro (1K · $0.039)](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)."
     ],
-    "credits": "All 60 preview images are self-hosted inside this repository with creator handle attribution. Repository tooling is MIT-licensed; original works belong to their respective creators. See [LICENSE.md](./LICENSE.md)."
+    "credits": "Creator prompts and images retain their original rights. BeatAPI hosts the WebP previews and maintains the catalog. [License and attribution](./LICENSE.md)."
   },
   "zh": {
-    "title": "Awesome Nano Banana 3 Prompts（Nano Banana Pro 2 / paper-volcano 追踪库）",
-    "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 Google 下一代生图模型 **Nano Banana 3 / Nano Banana Pro 2**（内部代号 `Gempix 3 Pro` / `paper-volcano`）提示词追踪与 **Nano Banana 2.1 / Pro** 核验基线画廊。",
-    "statusBadge": "预发布追踪中 · 已捕获 Google Cloud / Flow 代号 `paper-volcano` 与 `Gempix 3 Pro`",
-    "statusNote": "追踪源在 2026 年 10 月捕获 Google 底层字符串 **`Gempix 3 Pro`**，11 月 17–20 日又在 Google Cloud 与 Google Flow 捕获代号 **`paper-volcano`**。下方 60 条图例与提示词全部自托管于本仓库，并如实标注为 **Nano Banana 2.1 / Pro 基线**，无任何第三方外链。",
+    "title": "Nano Banana 3 提示词画廊",
+    "tagline": "点开大图，查看字形、构图与商品细节。最前面是创作者报告的首批灰测作品，后面收录 Nano Banana 家族的往期案例。",
+    "statusBadge": "2026-12-08 · Gemini App 与 Web 分批推送",
+    "statusNote": "部分账号已在 [Gemini App](https://x.com/testingcatalog/status/2130320297647603967) 和 [Gemini Web](https://x.com/lingo24/status/2130208158769660191) 看到灰度推送。Nano Banana 3 零售 API、正式调用型号与定价仍待公布。",
     "ctaLinks": [
       {
-        "label": "BeatAPI Nano Banana 2.1 API",
-        "url": "https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "label": "官网提示词画廊",
+        "url": "https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
-        "label": "BeatAPI Nano Banana Pro API",
-        "url": "https://beatapi.io/zh/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "label": "Nano Banana 3.0 API · 即将上线",
+        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
-        "label": "JSON 数据源",
-        "url": "./data/cases.json"
+        "label": "SDK 3.8.0 发布指南",
+        "url": "https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
-        "label": "投稿提示词",
-        "url": "https://github.com/BeatAPI/awesome-nano-banana-3-prompts/issues/new?template=prompt.yml"
+        "label": "Hosted MCP",
+        "url": "https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "nano-banana-3-api",
+        "url": "https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "nano-banana-3-mcp",
+        "url": "https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "n8n-nodes-nano-banana-3",
+        "url": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "nano-banana-3-comfyui",
+        "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       }
     ],
     "trackerTable": {
-      "heading": "Nano Banana 3 / Pro 2 泄露与发布追踪",
+      "heading": "SDK 更新了什么？",
       "headers": [
-        "线索",
-        "发现时间",
-        "详情"
+        "来源",
+        "可核对的内容"
       ],
       "rows": [
         [
-          "`Gempix 3 Pro` 底层标识",
-          "2026 年 10 月",
-          "出现在 Google 系统标识中（前代 `Gempix 2` 对应 Nano Banana 2 / Pro）"
+          "[@google/genai 3.8.0](https://www.npmjs.com/package/@google/genai/v/3.8.0) · [google-genai 3.8.0](https://pypi.org/project/google-genai/3.8.0/)",
+          "SDK 定义了五组图像参数：512–8K 与自定义尺寸、原生透明 PNG（`TRANSPARENT`）、可编辑的分层 SVG（`SVG_LAYERING`）、`UPSCALE` 放大，以及 `BASE_IMAGE` + `MASK` 局部编辑。"
         ],
         [
-          "`paper-volcano` 云端与 Flow 踪迹",
-          "2026-11-17 / 11-20",
-          "在 Google Cloud 与 Google Flow 构建中被发现，普遍推测基于 Gemini 4 底座"
-        ],
-        [
-          "BeatAPI 现役可调型号",
-          "今日可用",
-          "`nano-banana`、`nano-banana-2`、`nano-banana-2.1`（1K/2K/4K）、`nano-banana-pro`"
+          "预发布别名",
+          "发布追踪记录中出现过 Neon Banana、Gempix 3 Pro。"
         ]
       ]
     },
     "howToUse": [
-      "在 3 列视觉墙中挑选风格，点击 **完整提示词** 复制原版生图或编辑 Prompt。",
-      "现在即可通过 [BeatAPI Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) 按 1K/2K/4K 规格直接调用。",
-      "`paper-volcano` 正式发布当天，我们将用同批 Prompt 跑出新旧对比并置顶更新。"
+      "从作者链接回到原始来源，作者公开了提示词的案例可直接复制。",
+      "当前可直接调用 [Nano Banana 2.1 (1K · $0.016)](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Nano Banana Pro (1K · $0.039)](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。"
     ],
-    "credits": "全部 60 张预览图均自托管在本仓库内并标注原作者署名，无第三方图床依赖。仓库脚本采用 MIT 协议，详见 [LICENSE.md](./LICENSE.md)。"
+    "credits": "图片与提示词的权利归原权利人；BeatAPI 托管 WebP 预览并维护目录。详见[许可与署名](./LICENSE.md)。"
   },
-  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/readme-hero.webp"
+  "heroMediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/cover-08a5ac2e89ca.webp"
 }

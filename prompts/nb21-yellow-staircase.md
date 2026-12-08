@@ -1,16 +1,15 @@
 # Yellow staircase and emerald dress
 
-> 芥末黄楼梯与祖母绿连衣裙电影剧照
+> 黄色楼梯与绿裙
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb21-yellow-staircase.webp" alt="Yellow staircase and emerald dress" width="720" />
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/92e8f59a7b9800a91c73ed390f51c2bb6cbea7fff98cc3fc688d89e436226886.webp" alt="Yellow staircase and emerald dress" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana 2.1 Baseline
+- **Source:** [Google DeepMind](https://deepmind.google/models/gemini-image/flash/#caption-10f88f33-6bf4-4a23-bc28-4c45e05ee853)
 - **Tags:** cinematic, color-clash
-- **Creator Credit:** Google DeepMind
 
 ## Prompt
 
@@ -20,4 +19,4 @@ A 16:9 horizontal cinematic still, shot from street level looking up at the shar
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

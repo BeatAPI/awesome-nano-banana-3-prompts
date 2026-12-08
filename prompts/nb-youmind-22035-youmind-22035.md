@@ -1,14 +1,16 @@
 # Youmind 22035 Youmind 22035
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-youmind-22035-youmind-22035.webp" alt="Youmind 22035 Youmind 22035" width="720" />
+> 《历史的妆容》四格漫画
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/da3dc378406a95cfd5294246df93ed1ad3c7fe674ba7448a0bff07905354ec58.webp" alt="Youmind 22035 Youmind 22035" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Creative & Illustration
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@NOBU79834619](https://x.com/NOBU79834619/status/2057788765922554026)
+- **Published:** 2026-05-22
 - **Tags:** creative, self-hosted
-- **Creator Credit:** @NOBU79834619
 
 ## Prompt
 
@@ -24,4 +26,4 @@ By {argument name="作者" default="ナポレオン"}
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

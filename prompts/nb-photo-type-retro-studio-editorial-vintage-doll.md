@@ -1,14 +1,16 @@
 # Photo Type Retro Studio Editorial Vintage Doll
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-photo-type-retro-studio-editorial-vintage-doll.webp" alt="Photo Type Retro Studio Editorial Vintage Doll" width="720" />
+> 复古玩偶风棚拍
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/acb5bcf71c50abc81e081e0ebc6f03a815857800580f31760c5da75a1c8243dc.webp" alt="Photo Type Retro Studio Editorial Vintage Doll" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@GlenaJenne](https://x.com/GlenaJenne/status/2061033697805992051)
+- **Published:** 2026-05-31
 - **Tags:** product, self-hosted
-- **Creator Credit:** @GlenaJenne
 
 ## Prompt
 
@@ -30,4 +32,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

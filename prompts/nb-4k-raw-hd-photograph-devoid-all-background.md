@@ -1,14 +1,16 @@
 # 4K Raw Hd Photograph Devoid All Background
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-4k-raw-hd-photograph-devoid-all-background.webp" alt="4K Raw Hd Photograph Devoid All Background" width="720" />
+> 天鹅绒圆凳旁的人像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/e73c779be6733ecb0e167096b9ee61a28799768fbd3ce8916cfce9e1bce071e2.webp" alt="4K Raw Hd Photograph Devoid All Background" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@KeorUnreal](https://x.com/KeorUnreal/status/2061425365197746295)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @KeorUnreal
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A 4K raw HD photograph, devoid of all background blur and exhibiting deep depth 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

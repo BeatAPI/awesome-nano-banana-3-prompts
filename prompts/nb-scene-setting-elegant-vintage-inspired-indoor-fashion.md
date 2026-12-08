@@ -1,14 +1,16 @@
 # Scene Setting Elegant Vintage Inspired Indoor Fashion
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-scene-setting-elegant-vintage-inspired-indoor-fashion.webp" alt="Scene Setting Elegant Vintage Inspired Indoor Fashion" width="720" />
+> 复古粉色时装摄影棚
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/320272106de9ab164b6c6b825d133d4741d7919976a9b6ab8ec4ddcde92bf8c5.webp" alt="Scene Setting Elegant Vintage Inspired Indoor Fashion" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@GlenaJenne](https://x.com/GlenaJenne/status/2061441413385277928)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @GlenaJenne
 
 ## Prompt
 
@@ -63,4 +65,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

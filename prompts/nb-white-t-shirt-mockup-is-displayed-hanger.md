@@ -1,14 +1,16 @@
 # White T Shirt Mockup Is Displayed Hanger
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-white-t-shirt-mockup-is-displayed-hanger.webp" alt="White T Shirt Mockup Is Displayed Hanger" width="720" />
+> 紫门前的白色 T 恤样机
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/cf39c21c1ecd3cb22f63e5dd33a3ade2e5b6099b80db3929deabe5f79a65e04d.webp" alt="White T Shirt Mockup Is Displayed Hanger" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@heathergreen](https://x.com/heathergreen/status/2057629264938160498)
+- **Published:** 2026-05-22
 - **Tags:** product, self-hosted
-- **Creator Credit:** @heathergreen
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A white t-shirt mockup is displayed on a hanger against a purple door. To the le
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

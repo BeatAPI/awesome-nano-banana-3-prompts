@@ -1,14 +1,16 @@
 # Dont Sleep This Make Yours Now Prompt
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-dont-sleep-this-make-yours-now-prompt.webp" alt="Dont Sleep This Make Yours Now Prompt" width="720" />
+> 夜生活时尚人像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/85b0b33b00b548819c067dd0830ce2e4d2e0897144c16188dfa237d8a790a25c.webp" alt="Dont Sleep This Make Yours Now Prompt" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Typography, Posters & Infographics
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@NattyWindstorm](https://x.com/NattyWindstorm/status/2061419762228568538)
+- **Published:** 2026-06-01
 - **Tags:** typography, self-hosted
-- **Creator Credit:** @NattyWindstorm
 
 ## Prompt
 
@@ -72,4 +74,4 @@ Make yours now📷 🤩
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

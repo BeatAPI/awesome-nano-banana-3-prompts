@@ -4,12 +4,9 @@ Thank you for helping build the most reliable, source-backed prompt and demo lib
 
 ## What we accept
 
-1. **Pre-release & baseline entries** — Verified examples from the immediate prior generation (clearly labeled as baseline) that serve as repeatable Day-1 test prompts.
-2. **Day-1 Nano Banana 3 / Pro 2 cases & side-by-side comparisons** — Once Nano Banana 3 / Pro 2 opens publicly, we prioritize verified outputs and same-prompt before/after comparisons.
-3. **Honest provenance** — Every submission must include:
-   - Primary creator link (X post, GitHub repo, official doc, or demo URL)
-   - Accurate model label (never label a baseline output as Nano Banana 3 / Pro 2)
-   - Exact prompt text (or an honest note when the creator did not publish the full prompt)
+1. Submit a clear image and the source post or official example. Credit the creator and record the publication date when available.
+2. Preserve the reported model attribution in the catalog. Place new creator-reported field tests ahead of the earlier Nano Banana examples.
+3. Copy only the disclosed generation prompt. Leave its field empty when the creator only describes the result.
 
 ## How to submit
 

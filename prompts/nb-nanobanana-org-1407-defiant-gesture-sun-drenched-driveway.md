@@ -1,14 +1,16 @@
 # Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-nanobanana-org-1407-defiant-gesture-sun-drenched-driveway.webp" alt="Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway" width="720" />
+> 阳光车道上的坐姿
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/82d6caaa4d5cc129cabf62c28bfc98f049e3186aaff7830315db0d3aaa24fdee.webp" alt="Nanobanana Org 1407 Defiant Gesture Sun Drenched Driveway" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@nanobanana.org](https://nanobanana.org/banana-prompts#inspiration-1407)
+- **Published:** 2026-05-25
 - **Tags:** product, self-hosted
-- **Creator Credit:** @nanobanana.org
 
 ## Prompt
 
@@ -18,4 +20,4 @@ Image from subject, medium shot, eye-level. Subject seated on a brick surface, l
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

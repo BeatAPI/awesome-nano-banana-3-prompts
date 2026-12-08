@@ -1,14 +1,16 @@
 # Ultra Realistic Cinematic Shot Stunning East Asian
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-ultra-realistic-cinematic-shot-stunning-east-asian.webp" alt="Ultra Realistic Cinematic Shot Stunning East Asian" width="720" />
+> 古装皇后肖像
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/8ee7bb14a923cd6a47083d1bcaffd85a3287cb4c72cb7fb09e8b369c99777ff4.webp" alt="Ultra Realistic Cinematic Shot Stunning East Asian" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@Minahil42298354](https://x.com/Minahil42298354/status/2058775373492441521)
+- **Published:** 2026-05-25
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @Minahil42298354
 
 ## Prompt
 
@@ -18,4 +20,4 @@ An ultra-realistic, cinematic shot of a stunning East Asian woman styled as an a
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

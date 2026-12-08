@@ -1,4 +1,4 @@
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const root = new URL('..', import.meta.url);
 const config = JSON.parse(await readFile(new URL('data/config.json', root), 'utf8'));
@@ -14,7 +14,7 @@ function escHtml(s = '') {
 }
 
 function anchorId(s) {
-  return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return String(s).toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').replace(/ +/g, '-');
 }
 
 function isOwnedBeatApiMedia(url = '') {
@@ -29,18 +29,19 @@ function renderVisualGrid(items, lang) {
       const title = lang === 'zh' ? (item.titleZh || item.title) : item.title;
       const preview = item.mediaUrl || item.localPreview;
       const ownedVideo = isOwnedBeatApiMedia(item.videoUrl || '') ? item.videoUrl : '';
-      const clickTarget = ownedVideo || `./prompts/${item.slug}.md`;
+      const clickTarget = new URL(`/${lang === "zh" ? "zh/" : ""}prompts/nano-banana-3/${item.slug}`, config.primaryCtaUrl);
+      clickTarget.search = new URL(config.primaryCtaUrl).search;
       const imgTag = preview
         ? `<a href="${escHtml(clickTarget)}"><img src="${escHtml(preview)}" alt="${escHtml(title)}" width="100%"></a><br>`
         : '';
-      const creditText = escHtml(item.author || 'Community Creator');
-      const promptLink = `<a href="./prompts/${item.slug}.md">${lang === 'zh' ? '完整提示词' : 'Full prompt'}</a>`;
+      const creditText = `<a href="${escHtml(item.sourceUrl)}">${escHtml(item.author)}</a>`;
+      const promptLink = `<a href="./prompts/${item.slug}.md">${item.prompt ? (lang === 'zh' ? '完整提示词' : 'Full prompt') : (lang === 'zh' ? '案例记录' : 'Case notes')}</a>`;
       const videoLink = ownedVideo
         ? ` · <a href="${escHtml(ownedVideo)}">${lang === 'zh' ? '播放视频' : 'Video'}</a>`
         : '';
-      const metaParts = [item.modelTag, item.duration, item.aspectRatio, ...(item.tags || []).slice(0, 2)].filter(Boolean);
+      const metaParts = [item.duration, item.aspectRatio, ...(item.tags || []).slice(0, 2)].filter(Boolean);
       const metaLine = metaParts.length ? `<br><sub>${escHtml(metaParts.join(' · '))}</sub>` : '';
-      return `<td width="33%" valign="top">\n${imgTag}<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creditText} · ${promptLink}${videoLink}${metaLine}\n</td>`;
+      return `<td width="33%" valign="top">\n${imgTag}<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creditText} · <a href="${escHtml(clickTarget)}">${lang === "zh" ? "官网预览" : "Gallery preview"}</a> · ${promptLink}${videoLink}${metaLine}\n</td>`;
     });
     while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
     rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
@@ -65,14 +66,17 @@ function buildPromptFile(item) {
   lines.push('## Metadata', '');
   lines.push(`- **Collection:** ${config.name}`);
   lines.push(`- **Category:** ${item.category}`);
-  lines.push(`- **Model / Baseline:** ${item.modelTag}`);
+  lines.push(`- **Source:** [${item.author}](${item.sourceUrl})`);
+  if (item.publishedAt) lines.push(`- **Published:** ${item.publishedAt}`);
   if (item.duration) lines.push(`- **Duration:** ${item.duration}`);
   if (item.aspectRatio) lines.push(`- **Aspect Ratio:** ${item.aspectRatio}`);
   if (item.tags?.length) lines.push(`- **Tags:** ${item.tags.join(', ')}`);
-  if (item.author) lines.push(`- **Creator Credit:** ${item.author}`);
+
   if (ownedVideo) lines.push(`- **BeatAPI Video:** [Watch WebM](${ownedVideo})`);
   if (item.summary) lines.push('', '## Notes', '', item.summary);
-  lines.push('', '## Prompt', '', '~~~~text', item.prompt || 'Prompt excerpt archived from creator post.', '~~~~', '');
+  lines.push('', '## Prompt', '');
+  if (item.prompt) lines.push('~~~~text', item.prompt, '~~~~', '');
+  else lines.push('The source does not disclose a generation prompt.', '');
   lines.push('---', '', `Curated & self-hosted by [BeatAPI](${config.primaryCtaUrl}) · [Back to gallery](../README.md)`, '');
   return lines.join('\n');
 }
@@ -130,7 +134,7 @@ function buildReadme(lang) {
     ...tocLines,
     `- [${isZh ? '查看全部提示词索引表' : 'Browse full prompt table'}](./prompts/README.md) (${cases.length})`,
     `- [${isZh ? '如何使用提示词' : 'How to use these prompts'}](#${anchorId(isZh ? '如何使用提示词' : 'How to use these prompts')})`,
-    `- [${isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries'}](#${anchorId(isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries')})`,
+    `- [${isZh ? '更多 BeatAPI 提示词与编程画廊' : 'More BeatAPI Prompt & Coding Galleries'}](#${anchorId(isZh ? '更多 BeatAPI 提示词与编程画廊' : 'More BeatAPI Prompt & Coding Galleries')})`,
     `- [${isZh ? '版权与署名说明' : 'Credits & License'}](#${anchorId(isZh ? '版权与署名说明' : 'Credits & License')})`,
     '',
   );
@@ -151,11 +155,10 @@ function buildReadme(lang) {
     '',
     ...c.howToUse.map((step, i) => `${i + 1}. ${step}`),
     '',
-    `## ${isZh ? 'BeatAPI 预占位与常青开源矩阵' : 'More BeatAPI Prompt & Coding Galleries'}`,
+    `## ${isZh ? '更多 BeatAPI 提示词与编程画廊' : 'More BeatAPI Prompt & Coding Galleries'}`,
     '',
     '- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts',
     '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6',
-    '- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)',
     '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker',
     '- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton',
     '- [Awesome AI Games (277+ Playable Multi-Model Games)](https://github.com/BeatAPI/awesome-ai-games) — 135 directly playable browser games + 100% free prompts across Fable 5.2, Astra 6.2, Gemini 4 & Opus 5.5',
@@ -173,28 +176,40 @@ function buildReadme(lang) {
 
 function buildPromptsIndex() {
   const lines = [
-    `# All ${cases.length} Prompts — ${config.en.title}`,
+    `# All ${cases.length} Cases — ${config.en.title}`,
     '',
     `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Back to README](../README.md)`,
     '',
-    '| # | Title | Category | Model / Baseline | Creator Credit | File |',
-    '| --- | --- | --- | --- | --- | --- |',
+    '| # | Title | Category | Creator Credit | File |',
+    '| --- | --- | --- | --- | --- |',
   ];
   cases.forEach((item, i) => {
-    lines.push(`| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${item.author || 'Creator'} | [Prompt](./${item.slug}.md) |`);
+    lines.push(`| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.author || 'Creator'} | [${item.prompt ? 'Prompt' : 'Case notes'}](./${item.slug}.md) |`);
   });
   lines.push('');
   return lines.join('\n');
 }
 
-await rm(promptsDir, { recursive: true, force: true });
-await mkdir(promptsDir, { recursive: true });
-
+const outputs = new Map(cases.map(item => [`prompts/${item.slug}.md`, buildPromptFile(item)]));
+outputs.set('prompts/README.md', buildPromptsIndex());
+outputs.set('README.md', buildReadme('en'));
+outputs.set('README.zh-CN.md', buildReadme('zh'));
+if (new Set(cases.map(item => item.slug)).size !== cases.length) throw new Error('Duplicate case slug');
+const categories = new Set(config.categories.map(category => category.id));
 for (const item of cases) {
-  await writeFile(new URL(`${item.slug}.md`, promptsDir), buildPromptFile(item), 'utf8');
+  if (!categories.has(item.categoryId) || !item.author || !item.sourceUrl.startsWith('https://') ||
+      !item.mediaUrl.startsWith('https://cdn.beatapi.io/') || !item.mediaUrl.endsWith('.webp')) {
+    throw new Error(`Incomplete provenance or preview: ${item.slug}`);
+  }
 }
-await writeFile(new URL('README.md', promptsDir), buildPromptsIndex(), 'utf8');
-await writeFile(new URL('README.md', root), buildReadme('en'), 'utf8');
-await writeFile(new URL('README.zh-CN.md', root), buildReadme('zh'), 'utf8');
-
-console.log(`Built ${config.repoName}: ${cases.length} self-hosted visual cases`);
+const check = process.argv.includes('--check');
+if (!check) await mkdir(promptsDir, {recursive: true});
+for (const [path, content] of outputs) {
+  const url = new URL(path, root);
+  if (check) {
+    if (await readFile(url, 'utf8') !== content) throw new Error(`Stale output: ${path}`);
+  } else {
+    await writeFile(url, content, 'utf8');
+  }
+}
+console.log(`${check ? 'Verified' : 'Built'} ${cases.length} cases and ${outputs.size} Markdown files`);

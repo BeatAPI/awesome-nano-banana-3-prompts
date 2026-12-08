@@ -1,14 +1,16 @@
 # Girl Sitting Behind Transparent Crystal Chessboard Knocking
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-girl-sitting-behind-transparent-crystal-chessboard-knocking.webp" alt="Girl Sitting Behind Transparent Crystal Chessboard Knocking" width="720" />
+> 水晶棋盘上的将杀
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/afc62766a58cb9e3c3bc696619c026ea1c4534d33e8227a55bdaca9aaef589bf.webp" alt="Girl Sitting Behind Transparent Crystal Chessboard Knocking" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Editorial & Photography
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@SakiH_AI](https://x.com/SakiH_AI/status/2061104008853651537)
+- **Published:** 2026-05-31
 - **Tags:** editorial, self-hosted
-- **Creator Credit:** @SakiH_AI
 
 ## Prompt
 
@@ -18,4 +20,4 @@ Girl sitting behind a transparent crystal chessboard, knocking the King of her o
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

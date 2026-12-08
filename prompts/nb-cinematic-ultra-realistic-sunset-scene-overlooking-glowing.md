@@ -1,14 +1,16 @@
 # Cinematic Ultra Realistic Sunset Scene Overlooking Glowing
 
-<img src="https://media.beatapi.io/showcase/awesome-nano-banana-3-prompts/previews/nb-cinematic-ultra-realistic-sunset-scene-overlooking-glowing.webp" alt="Cinematic Ultra Realistic Sunset Scene Overlooking Glowing" width="720" />
+> 黄昏河畔的城市灯光
+
+<img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/53086679e23a9e306f836ab7167369c26de2532423bd55da5e232b142c860c03.webp" alt="Cinematic Ultra Realistic Sunset Scene Overlooking Glowing" width="720" />
 
 ## Metadata
 
-- **Collection:** Awesome Nano Banana 3 / Nano Banana Pro 2 Prompts
+- **Collection:** Nano Banana 3 Prompt Gallery
 - **Category:** Product & Commercial
-- **Model / Baseline:** Nano Banana Pro / 2 Baseline
+- **Source:** [@iamahmedfaraz66](https://x.com/iamahmedfaraz66/status/2058675997244031047)
+- **Published:** 2026-05-24
 - **Tags:** product, self-hosted
-- **Creator Credit:** @iamahmedfaraz66
 
 ## Prompt
 
@@ -18,4 +20,4 @@ A cinematic, ultra-realistic sunset scene overlooking a glowing city by a calm r
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
