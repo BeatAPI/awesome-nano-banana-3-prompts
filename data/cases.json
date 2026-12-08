@@ -22,6 +22,52 @@
     "sha256": "859ddff315e629d1879356a29baa38c06f5dbd1638f8843fdc495abb3f7e0542"
   },
   {
+    "id": "liberty-city-subway-map",
+    "slug": "liberty-city-subway-map",
+    "title": "Liberty City subway map (GTA)",
+    "titleZh": "GTA 自由城超写实地铁线路图",
+    "titleJa": "GTA リバティーシティの超高精細地下鉄路線図",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "subway map",
+      "typography",
+      "infographic"
+    ],
+    "author": "@thelensofpeet",
+    "sourceUrl": "https://x.com/thelensofpeet/status/2130389700317721013",
+    "publishedAt": "Tue Dec 08 19:50:59 +0000 2026",
+    "prompt": "Create a hyper realistic subway map of Liberty City from GTA. Use online for references",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/liberty-city-subway-map-d5f11ad6031d.webp",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "d5f11ad6031d22b12ae290176019126b24ddffdb552eff083fbf3b54a365b4ed"
+  },
+  {
+    "id": "character-final-form-mech-evolution",
+    "slug": "character-final-form-mech-evolution",
+    "title": "Character final-form mech evolution poster",
+    "titleZh": "角色终极机甲进化双人海报",
+    "titleJa": "キャラクター最終形態メカ進化ポスター",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "character consistency",
+      "poster",
+      "mech"
+    ],
+    "author": "@edizkan_",
+    "sourceUrl": "https://x.com/edizkan_/status/2130387154526445984",
+    "publishedAt": "Tue Dec 08 19:40:52 +0000 2026",
+    "prompt": "Epic transition to an evolved version of itself, keeping the visible facial features unchanged in the evolved version, but you can upgrade the head overall; the original character in front in a full-body view, the evolved version behind, poster quality, both in full frontal view, AR 3:4.",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/character-final-form-mech-evolution-168268a3bb73.webp",
+    "width": 1752,
+    "height": 2336,
+    "sha256": "168268a3bb73b8fe0251c604e6f50a9fae63c30aab6bfd59867fe4c8943a31c1"
+  },
+  {
     "id": "flying-ramen",
     "slug": "flying-ramen",
     "title": "Ramen noodles suspended above a bowl",
@@ -1452,51 +1498,5 @@
     "width": 640,
     "height": 1146,
     "sha256": "f1bf03db16f2beb26649c5a2a0109b82b1650513b6dd2f0926aaf73c66cf9e95"
-  },
-  {
-    "id": "nb-medium-shot-stylish-young-woman-blonde-hair",
-    "slug": "nb-medium-shot-stylish-young-woman-blonde-hair",
-    "title": "Medium Shot Stylish Young Woman Blonde Hair",
-    "titleZh": "松散盘发的中景人像",
-    "categoryId": "product-commercial",
-    "category": "Product & Commercial",
-    "modelTag": "Nano Banana",
-    "tags": [
-      "product",
-      "self-hosted"
-    ],
-    "author": "@Liperoo",
-    "localPreview": "./assets/previews/nb-medium-shot-stylish-young-woman-blonde-hair.webp",
-    "prompt": "​A medium shot of a stylish young woman with blonde hair styled in a loose, casual bun with soft face-framing curtain bangs. She is captured in a side profile view, leaning elegantly against a stone ledge at night. She has a sharp jawline, defined makeup with winged eyeliner, rosy blush, and soft matte lips.\n​She is wearing a fitted, long-sleeved button-up shirt with vertical stripes in muted earth tones of brown, beige, and blue. The bottom buttons are left undone to reveal a hint of midriff. She is paired with dark brown leather trousers secured by a thin black leather belt with a silver buckle. Her left arm rests on the ledge, showcasing a classic, small gold wristwatch with a brown leather strap.\n​The background features warm, low-key evening lighting illuminating a stone or stucco building wall and a dark, ornate wrought-iron security window grate, creating a sophisticated urban atmosphere.\n​This detailed prompt captures the subject's style, pose, clothing, and the atmospheric lighting of the original photo.",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/45c7e65c6b23f8b592545ba4842c3e777dc703927f9405f70b417c9a55dd1258.webp",
-    "sourceUrl": "https://x.com/Liperoo/status/2057400178785780039",
-    "publishedAt": "2026-05-21",
-    "titleJa": "ラフなお団子ヘアのミディアムショット",
-    "width": 640,
-    "height": 1146,
-    "sha256": "45c7e65c6b23f8b592545ba4842c3e777dc703927f9405f70b417c9a55dd1258"
-  },
-  {
-    "id": "nb-create-ultra-realistic-luxury-pink-balletcore-editorial",
-    "slug": "nb-create-ultra-realistic-luxury-pink-balletcore-editorial",
-    "title": "Create Ultra Realistic Luxury Pink Balletcore Editorial",
-    "titleZh": "芭蕾风粉色时尚四格",
-    "categoryId": "product-commercial",
-    "category": "Product & Commercial",
-    "modelTag": "Nano Banana",
-    "tags": [
-      "product",
-      "self-hosted"
-    ],
-    "author": "@astronomerozge1",
-    "localPreview": "./assets/previews/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.webp",
-    "prompt": "Create an ultra realistic luxury pink balletcore editorial campaign in a clean 2x2 photo grid. Same woman in all panels, same face, body, hair and skin tone. Warm Mediterranean features, late 20s, almond dark eyes, olive skin, natural brows, soft lips, realistic pores, subtle freckles and natural flash sheen. Elegant ballet trained body, long lean lines, correct anatomy and real dancer posture.\n\nStyle: evening direct flash editorial, refined but raw, soft ballet pink palette, dusty rose, ivory satin, cream tulle, deep night shadows, champagne gold details. No daytime window light, no soft studio look. Lighting should feel like tasteful fashion flash with crisp highlights, deep shadows and expensive afterhours ballet mood.\n\nMakeup: dewy skin, berry rose satin lips, peach pink blush, lifted lashes, soft pink graphic eyeliner with tiny ribbon, heart or star detail near the outer corner. Hair in polished ballet bun or sleek low chignon with tiny baby hairs catching flash.\n\nWardrobe: ballet pink tones only. Use varied ballet inspired outfits across panels: bodysuit with tutu, leotard with leg warmers, silk slip dress or satin wrap. Add ballet shoes, pointe shoes or ballet flats with satin ribbon ties. Add pearl earrings, pearl bracelet, thin gold ring, pale pink nails and one tiny pale pink balloon as a subtle editorial prop.\n\nPanel 1: dark theater or backstage stage. Full body arabesque or elegant barre pose, pointe shoes visible, pink tutu or sculpted bodysuit, direct flash, black shadow background.\n\nPanel 2: backstage dressing room. Seated fixing pointe shoe ribbon, vintage mirror and soft bulb bokeh behind, intimate candid mood, pink slip dress or leotard with cardigan.\n\nPanel 3: empty theater stage at night. En pointe pose in fifth position, arms overhead, long sleeve pink leotard, pointe shoes, strong flash shadow on dark floor.\n\nPanel 4: theater steps or city night exterior. Candid after performance walking pose, satin pink coat or wrap over leotard, ballet shoes or pointe shoes, tiny pink balloon softly visible, paparazzi style flash.\n\nKeep everything premium, realistic, sharp and editorial. Same identity across all panels, correct ballet technique, realistic hands, feet, ribbons, fabric, mirror reflections and flash shadows.",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/297b4c1bc316e4ef35d01cec59724d09727703163523e5949bb3aabebe209105.webp",
-    "sourceUrl": "https://x.com/astronomerozge1/status/2057120431337841002",
-    "publishedAt": "2026-05-20",
-    "titleJa": "ピンクのバレエコアの四連写真",
-    "width": 640,
-    "height": 1146,
-    "sha256": "297b4c1bc316e4ef35d01cec59724d09727703163523e5949bb3aabebe209105"
   }
 ]

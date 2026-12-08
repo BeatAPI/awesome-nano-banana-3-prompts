@@ -22,10 +22,10 @@
 
 ## 目录
 
-- [12 月 8 日灰测作品](#12-月-8-日灰测作品) (7)
+- [12 月 8 日灰测作品](#12-月-8-日灰测作品) (9)
 - [时尚人像与摄影](#时尚人像与摄影) (18)
 - [排版、海报与信息图](#排版海报与信息图) (15)
-- [产品、电商与高精度细节](#产品电商与高精度细节) (15)
+- [产品、电商与高精度细节](#产品电商与高精度细节) (13)
 - [插画、对比测试与创意工作流](#插画对比测试与创意工作流) (11)
 - [查看全部提示词索引表](./prompts/README.md) (66)
 - [如何使用提示词](#如何使用提示词)
@@ -41,6 +41,16 @@
 <a href="https://x.com/hakmgpt/status/2130184563087347898">@hakmgpt</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/screen-print-lighthouse?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/screen-print-lighthouse.md">完整提示词</a><br><sub>screen print · lighthouse</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://beatapi.io/zh/prompts/nano-banana-3/liberty-city-subway-map?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/liberty-city-subway-map-d5f11ad6031d.webp" alt="GTA 自由城超写实地铁线路图" width="100%"></a><br><a href="./prompts/liberty-city-subway-map.md"><strong>GTA 自由城超写实地铁线路图</strong></a><br>
+<a href="https://x.com/thelensofpeet/status/2130389700317721013">@thelensofpeet</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/liberty-city-subway-map?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/liberty-city-subway-map.md">完整提示词</a><br><sub>subway map · typography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/prompts/nano-banana-3/character-final-form-mech-evolution?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/character-final-form-mech-evolution-168268a3bb73.webp" alt="角色终极机甲进化双人海报" width="100%"></a><br><a href="./prompts/character-final-form-mech-evolution.md"><strong>角色终极机甲进化双人海报</strong></a><br>
+<a href="https://x.com/edizkan_/status/2130387154526445984">@edizkan_</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/character-final-form-mech-evolution?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/character-final-form-mech-evolution.md">完整提示词</a><br><sub>character consistency · poster</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/flying-ramen?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/flying-ramen-a96421493967.webp" alt="腾空的拉面与溏心蛋" width="100%"></a><br><a href="./prompts/flying-ramen.md"><strong>腾空的拉面与溏心蛋</strong></a><br>
 <a href="https://x.com/pankajkumar_dev/status/2130220589290029274">@pankajkumar_dev</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/flying-ramen?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/flying-ramen.md">案例记录</a><br><sub>food photography</sub>
 </td>
@@ -48,12 +58,12 @@
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/li-bai-bring-in-the-wine?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/li-bai-bring-in-the-wine-b72c5ef84705.webp" alt="李白《将进酒》教材页" width="100%"></a><br><a href="./prompts/li-bai-bring-in-the-wine.md"><strong>李白《将进酒》教材页</strong></a><br>
 <a href="https://x.com/leo114119/status/2130164486854340878">@leo114119</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/li-bai-bring-in-the-wine?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/li-bai-bring-in-the-wine.md">案例记录</a><br><sub>Chinese typography</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/nintendo-figurines?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/nintendo-figurines-cef2559e9d93.webp" alt="展示台上的任天堂角色全家福" width="100%"></a><br><a href="./prompts/nintendo-figurines.md"><strong>展示台上的任天堂角色全家福</strong></a><br>
 <a href="https://x.com/yygqdkqk/status/2130315215724224703">@yygqdkqk</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/nintendo-figurines?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/nintendo-figurines.md">案例记录</a><br><sub>figurines</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/maple-bridge?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/maple-bridge-b5dfbc90eb55.webp" alt="《枫桥夜泊》与水墨河景" width="100%"></a><br><a href="./prompts/maple-bridge.md"><strong>《枫桥夜泊》与水墨河景</strong></a><br>
 <a href="https://x.com/lingo24/status/2130208158769660191">@lingo24</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/maple-bridge?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/maple-bridge.md">案例记录</a><br><sub>illustrated poetry</sub>
@@ -62,14 +72,10 @@
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/the-road-to-shu?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/the-road-to-shu-f1a6407afa8f.webp" alt="《蜀道难》长诗排版" width="100%"></a><br><a href="./prompts/the-road-to-shu.md"><strong>《蜀道难》长诗排版</strong></a><br>
 <a href="https://x.com/meishengsimon/status/2130271172717593072">@meishengsimon</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/the-road-to-shu?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/the-road-to-shu.md">案例记录</a><br><sub>long-form text</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/ballad-of-long-song?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/ballad-of-long-song-181806a80a3f.webp" alt="《长歌行》与小字号阅读题" width="100%"></a><br><a href="./prompts/ballad-of-long-song.md"><strong>《长歌行》与小字号阅读题</strong></a><br>
 <a href="https://x.com/ysoke145/status/2130225506180325425">@ysoke145</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/ballad-of-long-song?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/ballad-of-long-song.md">案例记录</a><br><sub>small print</sub>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -301,14 +307,8 @@
 <a href="https://beatapi.io/zh/prompts/nano-banana-3/nb-stunning-american-air-hostess-sharp-beautiful-facial?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/f1bf03db16f2beb26649c5a2a0109b82b1650513b6dd2f0926aaf73c66cf9e95.webp" alt="空乘人员时装肖像" width="100%"></a><br><a href="./prompts/nb-stunning-american-air-hostess-sharp-beautiful-facial.md"><strong>空乘人员时装肖像</strong></a><br>
 <a href="https://x.com/KeorUnreal/status/2057463250048987153">@KeorUnreal</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/nb-stunning-american-air-hostess-sharp-beautiful-facial?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/nb-stunning-american-air-hostess-sharp-beautiful-facial.md">完整提示词</a><br><sub>product · self-hosted</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/prompts/nano-banana-3/nb-medium-shot-stylish-young-woman-blonde-hair?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/45c7e65c6b23f8b592545ba4842c3e777dc703927f9405f70b417c9a55dd1258.webp" alt="松散盘发的中景人像" width="100%"></a><br><a href="./prompts/nb-medium-shot-stylish-young-woman-blonde-hair.md"><strong>松散盘发的中景人像</strong></a><br>
-<a href="https://x.com/Liperoo/status/2057400178785780039">@Liperoo</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/nb-medium-shot-stylish-young-woman-blonde-hair?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/nb-medium-shot-stylish-young-woman-blonde-hair.md">完整提示词</a><br><sub>product · self-hosted</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/prompts/nano-banana-3/nb-create-ultra-realistic-luxury-pink-balletcore-editorial?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/297b4c1bc316e4ef35d01cec59724d09727703163523e5949bb3aabebe209105.webp" alt="芭蕾风粉色时尚四格" width="100%"></a><br><a href="./prompts/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.md"><strong>芭蕾风粉色时尚四格</strong></a><br>
-<a href="https://x.com/astronomerozge1/status/2057120431337841002">@astronomerozge1</a> · <a href="https://beatapi.io/zh/prompts/nano-banana-3/nb-create-ultra-realistic-luxury-pink-balletcore-editorial?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">官网预览</a> · <a href="./prompts/nb-create-ultra-realistic-luxury-pink-balletcore-editorial.md">完整提示词</a><br><sub>product · self-hosted</sub>
-</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
