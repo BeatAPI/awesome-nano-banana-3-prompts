@@ -191,6 +191,25 @@ function buildPromptsIndex() {
 }
 
 const outputs = new Map(cases.map(item => [`prompts/${item.slug}.md`, buildPromptFile(item)]));
+
+const records = cases.map(item => ({
+  id: item.id,
+  title: item.title,
+  category: item.category,
+  author: item.author,
+  source_url: item.sourceUrl,
+  prompt: item.prompt,
+  image_url: item.mediaUrl,
+  tags: item.tags,
+  gallery_url: new URL(`/prompts/nano-banana-3/${item.slug}`, config.primaryCtaUrl).href,
+}));
+const csvCell = (value) => {
+  const text = Array.isArray(value) ? JSON.stringify(value) : value;
+  return /[",\r\n]/.test(text) ? '"' + text.replaceAll('"', '""') + '"' : text;
+};
+outputs.set('prompts.csv', [Object.keys(records[0]).join(','), ...records.map(row => Object.values(row).map(csvCell).join(','))].join('\r\n') + '\r\n');
+outputs.set('prompts.jsonl', records.map(record => JSON.stringify(record)).join('\n') + '\n');
+
 outputs.set('prompts/README.md', buildPromptsIndex());
 outputs.set('README.md', buildReadme('en'));
 outputs.set('README.zh-CN.md', buildReadme('zh'));
@@ -212,4 +231,4 @@ for (const [path, content] of outputs) {
     await writeFile(url, content, 'utf8');
   }
 }
-console.log(`${check ? 'Verified' : 'Built'} ${cases.length} cases and ${outputs.size} Markdown files`);
+console.log(`${check ? 'Verified' : 'Built'} ${cases.length} cases and ${outputs.size} catalog files`);

@@ -33,7 +33,7 @@
     "title": "Nano Banana 3 Prompt Gallery",
     "tagline": "Open an image to inspect the lettering, composition or product detail. The newest creator-reported tests appear first, followed by earlier examples from the Nano Banana family.",
     "statusBadge": "December 8, 2026 · Gemini App and Web rollout",
-    "statusNote": "Some accounts report access in the [Gemini app](https://x.com/testingcatalog/status/2130320297647603967) and on [Gemini Web](https://x.com/lingo24/status/2130208158769660191). A retail Nano Banana 3 API, model ID and price are still pending.",
+    "statusNote": "Some accounts report access in the [Gemini app](https://x.com/testingcatalog/status/2130320297647603967) and on [Gemini Web](https://x.com/lingo24/status/2130208158769660191). BeatAPI retail access and pricing for Nano Banana 3 are still pending.",
     "ctaLinks": [
       {
         "label": "Live Prompt Gallery",
@@ -95,7 +95,7 @@
     "title": "Nano Banana 3 提示词画廊",
     "tagline": "点开大图，查看字形、构图与商品细节。最前面是创作者报告的首批灰测作品，后面收录 Nano Banana 家族的往期案例。",
     "statusBadge": "2026-12-08 · Gemini App 与 Web 分批推送",
-    "statusNote": "部分账号已在 [Gemini App](https://x.com/testingcatalog/status/2130320297647603967) 和 [Gemini Web](https://x.com/lingo24/status/2130208158769660191) 看到灰度推送。Nano Banana 3 零售 API、正式调用型号与定价仍待公布。",
+    "statusNote": "部分账号已在 [Gemini App](https://x.com/testingcatalog/status/2130320297647603967) 和 [Gemini Web](https://x.com/lingo24/status/2130208158769660191) 看到灰度推送。BeatAPI 的 Nano Banana 3 零售 API 与定价仍待开放。",
     "ctaLinks": [
       {
         "label": "官网提示词画廊",

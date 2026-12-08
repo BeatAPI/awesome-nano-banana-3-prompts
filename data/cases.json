@@ -1,5 +1,27 @@
 [
   {
+    "id": "screen-print-lighthouse",
+    "slug": "screen-print-lighthouse",
+    "title": "A lighthouse in vintage screen print",
+    "titleZh": "复古丝网印刷风的海岛灯塔",
+    "titleJa": "レトロなシルクスクリーン風の灯台",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "screen print",
+      "lighthouse"
+    ],
+    "author": "@hakmgpt",
+    "sourceUrl": "https://x.com/hakmgpt/status/2130184563087347898",
+    "publishedAt": "Tue Dec 08 06:15:51 +0000 2026",
+    "prompt": "A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/screen-print-lighthouse-859ddff315e6.webp",
+    "width": 2048,
+    "height": 1152,
+    "sha256": "859ddff315e629d1879356a29baa38c06f5dbd1638f8843fdc495abb3f7e0542"
+  },
+  {
     "id": "flying-ramen",
     "slug": "flying-ramen",
     "title": "Ramen noodles suspended above a bowl",
@@ -625,29 +647,6 @@
     "width": 640,
     "height": 960,
     "sha256": "fbb7419990f8c40a59b1dcf9583743ab55d776146220230fc7741de0b2736d51"
-  },
-  {
-    "id": "nb-higgsfield-let-claude-create-you-prompt-post",
-    "slug": "nb-higgsfield-let-claude-create-you-prompt-post",
-    "title": "Higgsfield Let Claude Create You Prompt Post",
-    "titleZh": "社交媒体轮播配图",
-    "categoryId": "creative-editing",
-    "category": "Creative & Illustration",
-    "modelTag": "Nano Banana",
-    "tags": [
-      "creative",
-      "self-hosted"
-    ],
-    "author": "@romanthered_",
-    "localPreview": "./assets/previews/nb-higgsfield-let-claude-create-you-prompt-post.webp",
-    "prompt": "",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/383799c3b71e1921b8db93da90beee31f21e23901cd946c635eaedee57964490.webp",
-    "sourceUrl": "https://x.com/romanthered_/status/2061322298909732998",
-    "publishedAt": "2026-06-01",
-    "titleJa": "ソーシャルメディアのスライド画像",
-    "width": 640,
-    "height": 1148,
-    "sha256": "383799c3b71e1921b8db93da90beee31f21e23901cd946c635eaedee57964490"
   },
   {
     "id": "nb-this-is-glamorous-vintage-pin-up-style",
