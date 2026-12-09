@@ -58,7 +58,7 @@
     "title": "Nano Banana 3 Prompt Gallery",
     "tagline": "Nano Banana 3 examples with creator credits, original prompts when available, and WebP previews. Inspect four layers of a cold brew poster, compare a transparent sticker’s edges, or open a festival poster’s editable SVG.",
     "statusBadge": "Nano Banana 3 · December 9, 2026 (Beijing)",
-    "statusNote": "[Google DeepMind announced the rollout](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) on December 8 in the US. The official Google model ID is `gemini-nano-banana-3`. Google lists the same 1K price as Nano Banana 2.1. [Google Cloud pricing announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3). BeatAPI is integrating the model. [View Nano Banana 3 API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts).",
+    "statusNote": "[Google DeepMind announced the rollout](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) on December 8 in the US. The official Google model ID is `gemini-nano-banana-3`. Google lists the same 1K price as Nano Banana 2.1. [Google Cloud pricing announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3). [View Nano Banana 3 API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts).",
     "ctaLinks": [
       {
         "label": "Explore Nano Banana 3 API",
@@ -141,7 +141,7 @@
     "title": "Nano Banana 3 提示词画廊",
     "tagline": "Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。可以逐层查看冷萃海报，检查透明贴纸边缘，也可以回到作者页面下载音乐节海报的可编辑 SVG。",
     "statusBadge": "Nano Banana 3 · 2026 年 12 月 9 日（北京时间）",
-    "statusNote": "[Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。BeatAPI 技术团队正在接入模型。[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。",
+    "statusNote": "[Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。",
     "ctaLinks": [
       {
         "label": "查看 Nano Banana 3 API",

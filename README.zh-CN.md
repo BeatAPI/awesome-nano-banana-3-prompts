@@ -8,10 +8,10 @@
 
 Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。可以逐层查看冷萃海报，检查透明贴纸边缘，也可以回到作者页面下载音乐节海报的可编辑 SVG。
 
-**110 条自托管精选案例** · **[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api)** · **[官网提示词画廊](https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[SDK 3.8.0 发布指南](https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-api](https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-mcp](https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[n8n-nodes-nano-banana-3](https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-comfyui](https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face MCP Space](https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)**
+**116 条自托管精选案例** · **[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api)** · **[官网提示词画廊](https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[SDK 3.8.0 发布指南](https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-api](https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-mcp](https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[n8n-nodes-nano-banana-3](https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-comfyui](https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face MCP Space](https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)**
 
 > **Nano Banana 3 · 2026 年 12 月 9 日（北京时间）**
-> [Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。BeatAPI 技术团队正在接入模型。[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。
+> [Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。
 
 ## 官方能力与操作示例
 
@@ -23,18 +23,18 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 
 ## 目录
 
-- [字体、海报与编辑设计](#字体海报与编辑设计) (10)
-- [人像与摄影](#人像与摄影) (19)
+- [字体、海报与编辑设计](#字体海报与编辑设计) (11)
+- [人像与摄影](#人像与摄影) (20)
 - [插画、漫画与三维场景](#插画漫画与三维场景) (23)
 - [产品与商业摄影](#产品与商业摄影) (9)
-- [分层、蒙版与编辑](#分层蒙版与编辑) (14)
-- [透明 PNG 与抠图](#透明-png-与抠图) (4)
+- [分层、蒙版与编辑](#分层蒙版与编辑) (16)
+- [透明 PNG 与抠图](#透明-png-与抠图) (5)
 - [科学与自然](#科学与自然) (10)
 - [三维感知与分割](#三维感知与分割) (2)
-- [可编辑 SVG 与字体](#可编辑-svg-与字体) (2)
+- [可编辑 SVG 与字体](#可编辑-svg-与字体) (3)
 - [8K 超分辨率实测](#8k-超分辨率实测) (1)
 - [只公开图片的案例](#只公开图片的案例) (16)
-- [查看全部提示词索引表](./prompts/README.md) (110)
+- [查看全部提示词索引表](./prompts/README.md) (116)
 - [如何使用提示词](#如何使用提示词)
 - [更多 BeatAPI 提示词与编程画廊](#更多-beatapi-提示词与编程画廊)
 - [版权与署名说明](#版权与署名说明)
@@ -89,7 +89,10 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-20-risograph-record-shop.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-20-risograph-record-shop-1d0e941eeeea.webp" alt="三色孔版印刷的唱片店小志" width="100%"></a><br><a href="./prompts/halshin-20-risograph-record-shop.md"><strong>三色孔版印刷的唱片店小志</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/20-risograph-record-shop-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-20-risograph-record-shop.md">完整提示词</a><br><sub>Typography &amp; Graphic Design</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/zip-energy-drink-brand-identity-hex-board.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/zip-energy-drink-brand-identity-hex-board-1992e9254f26.webp" alt="ZIP 能量饮料全套品牌 VI 与精确 HEX 色板展示板" width="100%"></a><br><a href="./prompts/zip-energy-drink-brand-identity-hex-board.md"><strong>ZIP 能量饮料全套品牌 VI 与精确 HEX 色板展示板</strong></a><br>
+<a href="https://x.com/Bohsco/status/2130507611695092069">@Bohsco</a> · <a href="./prompts/zip-energy-drink-brand-identity-hex-board.md">完整提示词</a><br><sub>brand-identity · hex-color</sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -186,7 +189,10 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-23-surfer-barrel-wave.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-23-surfer-barrel-wave-f9b614466f07.webp" alt="高速快门下的金色管浪冲浪" width="100%"></a><br><a href="./prompts/halshin-23-surfer-barrel-wave.md"><strong>高速快门下的金色管浪冲浪</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/23-surfer-barrel-wave-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-23-surfer-barrel-wave.md">完整提示词</a><br><sub>Photography</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/south-asian-blue-embroidered-studio-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/south-asian-blue-embroidered-studio-portrait-c86551d78d87.webp" alt="浅蓝银丝花卉刺绣影棚时尚人像" width="100%"></a><br><a href="./prompts/south-asian-blue-embroidered-studio-portrait.md"><strong>浅蓝银丝花卉刺绣影棚时尚人像</strong></a><br>
+<a href="https://x.com/KhanWasdn/status/2130537541254390147">@KhanWasdn</a> · <a href="./prompts/south-asian-blue-embroidered-studio-portrait.md">完整提示词</a><br><sub>portrait · editorial</sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -420,6 +426,17 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-42-style-transfer-ukiyoe.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-42-style-transfer-ukiyoe-9e15c36ed280.webp" alt="保留原照片构图，把拉面变成浮世绘木版画" width="100%"></a><br><a href="./prompts/halshin-42-style-transfer-ukiyoe.md"><strong>保留原照片构图，把拉面变成浮世绘木版画</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/42-style-transfer-ukiyoe-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-42-style-transfer-ukiyoe.md">完整提示词</a><br><sub>Style Transfer</sub>
 </td>
+<td width="33%" valign="top">
+<a href="./prompts/shanghai-bund-4-layer-parallax-decomposition.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/shanghai-bund-4-layer-parallax-decomposition-a85b70833fc6.webp" alt="上海外滩街景原生 4 层像素对齐拆图层（Layer 0 背景修复）" width="100%"></a><br><a href="./prompts/shanghai-bund-4-layer-parallax-decomposition.md"><strong>上海外滩街景原生 4 层像素对齐拆图层（Layer 0 背景修复）</strong></a><br>
+<a href="https://x.com/aloneyue1988/status/2130509825062871158">@aloneyue1988</a> · <a href="./prompts/shanghai-bund-4-layer-parallax-decomposition.md">完整提示词</a><br><sub>layer-decomposition · inpainting</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/south-asian-yellow-cafe-identity-consistent-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/south-asian-yellow-cafe-identity-consistent-portrait-ebd15006c40f.webp" alt="同人物跨场景换装：金黄刺绣咖啡馆拿铁一致性编辑" width="100%"></a><br><a href="./prompts/south-asian-yellow-cafe-identity-consistent-portrait.md"><strong>同人物跨场景换装：金黄刺绣咖啡馆拿铁一致性编辑</strong></a><br>
+<a href="https://x.com/KhanWasdn/status/2130537541254390147#look-2">@KhanWasdn</a> · <a href="./prompts/south-asian-yellow-cafe-identity-consistent-portrait.md">完整提示词</a><br><sub>character-consistency · reference-edit</sub>
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -446,7 +463,10 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/devs-guide-rocket-sticker-rgba.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/devs-guide-rocket-sticker-rgba-0d26d0cb31f3.webp" alt="原生透明底 RGBA 火箭发射模切贴纸" width="100%"></a><br><a href="./prompts/devs-guide-rocket-sticker-rgba.md"><strong>原生透明底 RGBA 火箭发射模切贴纸</strong></a><br>
 <a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#transparent-backgrounds">Google Cloud</a> · <a href="./prompts/devs-guide-rocket-sticker-rgba.md">完整提示词</a><br><sub>Transparent PNG &amp; Cutouts</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/brass-steampunk-compass-native-rgba-icon.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/brass-steampunk-compass-native-rgba-icon-968b46481fed.webp" alt="蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标" width="100%"></a><br><a href="./prompts/brass-steampunk-compass-native-rgba-icon.md"><strong>蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标</strong></a><br>
+<a href="https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l#11-the-1-most-requested-feature-native-transparency-rgba-png">Google AI (Guillaume Vernade)</a> · <a href="./prompts/brass-steampunk-compass-native-rgba-icon.md">完整提示词</a><br><sub>transparent-png · rgba</sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -534,7 +554,10 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/devs-guide-vibe-layered-svg.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/devs-guide-vibe-layered-svg-7b54647dbbe4.webp" alt="VIBE 杂志冬季封面分层可编辑活文字 SVG" width="100%"></a><br><a href="./prompts/devs-guide-vibe-layered-svg.md"><strong>VIBE 杂志冬季封面分层可编辑活文字 SVG</strong></a><br>
 <a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg">Google Cloud</a> · <a href="./prompts/devs-guide-vibe-layered-svg.md">完整提示词</a><br><sub>Editable SVG &amp; Typography</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/paris-jazz-2026-editable-layered-svg-poster.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/paris-jazz-2026-editable-layered-svg-poster-89289c667438.webp" alt="PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报" width="100%"></a><br><a href="./prompts/paris-jazz-2026-editable-layered-svg-poster.md"><strong>PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报</strong></a><br>
+<a href="https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l">Google AI (Guillaume Vernade)</a> · <a href="./prompts/paris-jazz-2026-editable-layered-svg-poster.md">完整提示词</a><br><sub>editable-svg · svg-layering</sub>
+</td>
 </tr>
 </table>
 

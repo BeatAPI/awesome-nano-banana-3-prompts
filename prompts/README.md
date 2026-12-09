@@ -1,4 +1,4 @@
-# All 110 Cases — Nano Banana 3 Prompt Gallery
+# All 116 Cases — Nano Banana 3 Prompt Gallery
 
 Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Back to README](../README.md)
 
@@ -98,19 +98,25 @@ Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [B
 | 92 | 3D-Printed Hardware Exploded Assembly Sheet | Products & Commercial Photography | @halshin (hal-shin) | [Prompt](./halshin-40-3dprint-exploded.md) |
 | 93 | 1920s Damaged Photo Restoration & Colorization | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-41-photo-restoration.md) |
 | 94 | Composition-Locked Photo → Ukiyo-e Woodblock Print | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-42-style-transfer-ukiyoe.md) |
-| 95 | Ramen noodles suspended above a bowl | Products & Commercial Photography | @pankajkumar_dev | [Case notes](./flying-ramen.md) |
-| 96 | Li Bai’s Bring in the Wine as a textbook page | Type, Posters & Editorial Design | @leo114119 | [Case notes](./li-bai-bring-in-the-wine.md) |
-| 97 | Nintendo characters on a figurine stand | Illustration, Comics & 3D | @yygqdkqk | [Case notes](./nintendo-figurines.md) |
-| 98 | Night Mooring by Maple Bridge with an ink landscape | Type, Posters & Editorial Design | @lingo24 | [Case notes](./maple-bridge.md) |
-| 99 | The Road to Shu in an illustrated poetry textbook | Type, Posters & Editorial Design | @meishengsimon | [Case notes](./the-road-to-shu.md) |
-| 100 | Ballad of the Long Song with small-print reading questions | Type, Posters & Editorial Design | @ysoke145 | [Case notes](./ballad-of-long-song.md) |
-| 101 | An illustrated field guide to the electric guitar | Type, Posters & Editorial Design | @GlennHasABeard | [Case notes](./electric-guitar-field-guide.md) |
-| 102 | A lion in evening light | 8K Upscale Studies | @WolfRiccardo | [Case notes](./lion-in-evening-light.md) |
-| 103 | A handheld RPG pixel-art tile sheet | Illustration, Comics & 3D | u/Reasonable_Tea_1229 | [Case notes](./handheld-rpg-tiles.md) |
-| 104 | A daylight city street portrait | Portraits & Photography | u/NTC21HD_ | [Case notes](./daylight-city-walk.md) |
-| 105 | An isolated figure from a layered landscape | Layers, Masks & Editing | Google DeepMind | [Case notes](./extracted-figure-layer.md) |
-| 106 | A lavender record sleeve with Instrument Serif lettering | Layers, Masks & Editing | Google DeepMind | [Case notes](./lavender-record-sleeve.md) |
-| 107 | Fire and smoke on the Flow canvas | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./transparent-flame-study.md) |
-| 108 | A jeweled mechanical butterfly | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./mechanical-butterfly.md) |
-| 109 | A sectional sofa recolored Klein blue | Layers, Masks & Editing | 数字生命卡兹克 | [Case notes](./klein-blue-sofa.md) |
-| 110 | Individual corn kernels in a segmentation map | 3D Perception & Segmentation | 数字生命卡兹克 | [Case notes](./corn-instance-masks.md) |
+| 95 | PARIS JAZZ 2026 editable layered SVG poster | Editable SVG & Typography | Google AI (Guillaume Vernade) | [Prompt](./paris-jazz-2026-editable-layered-svg-poster.md) |
+| 96 | Brass steampunk compass native RGBA transparent icon | Transparent PNG & Cutouts | Google AI (Guillaume Vernade) | [Prompt](./brass-steampunk-compass-native-rgba-icon.md) |
+| 97 | Shanghai Bund street photo 4-layer parallax decomposition (Layer 0 backdrop) | Layers, Masks & Editing | @aloneyue1988 | [Prompt](./shanghai-bund-4-layer-parallax-decomposition.md) |
+| 98 | ZIP energy drink brand identity & exact HEX palette board | Type, Posters & Editorial Design | @Bohsco | [Prompt](./zip-energy-drink-brand-identity-hex-board.md) |
+| 99 | South Asian editorial portrait in light-blue silver embroidery | Portraits & Photography | @KhanWasdn | [Prompt](./south-asian-blue-embroidered-studio-portrait.md) |
+| 100 | Identity-consistent wardrobe & golden café scene edit | Layers, Masks & Editing | @KhanWasdn | [Prompt](./south-asian-yellow-cafe-identity-consistent-portrait.md) |
+| 101 | Ramen noodles suspended above a bowl | Products & Commercial Photography | @pankajkumar_dev | [Case notes](./flying-ramen.md) |
+| 102 | Li Bai’s Bring in the Wine as a textbook page | Type, Posters & Editorial Design | @leo114119 | [Case notes](./li-bai-bring-in-the-wine.md) |
+| 103 | Nintendo characters on a figurine stand | Illustration, Comics & 3D | @yygqdkqk | [Case notes](./nintendo-figurines.md) |
+| 104 | Night Mooring by Maple Bridge with an ink landscape | Type, Posters & Editorial Design | @lingo24 | [Case notes](./maple-bridge.md) |
+| 105 | The Road to Shu in an illustrated poetry textbook | Type, Posters & Editorial Design | @meishengsimon | [Case notes](./the-road-to-shu.md) |
+| 106 | Ballad of the Long Song with small-print reading questions | Type, Posters & Editorial Design | @ysoke145 | [Case notes](./ballad-of-long-song.md) |
+| 107 | An illustrated field guide to the electric guitar | Type, Posters & Editorial Design | @GlennHasABeard | [Case notes](./electric-guitar-field-guide.md) |
+| 108 | A lion in evening light | 8K Upscale Studies | @WolfRiccardo | [Case notes](./lion-in-evening-light.md) |
+| 109 | A handheld RPG pixel-art tile sheet | Illustration, Comics & 3D | u/Reasonable_Tea_1229 | [Case notes](./handheld-rpg-tiles.md) |
+| 110 | A daylight city street portrait | Portraits & Photography | u/NTC21HD_ | [Case notes](./daylight-city-walk.md) |
+| 111 | An isolated figure from a layered landscape | Layers, Masks & Editing | Google DeepMind | [Case notes](./extracted-figure-layer.md) |
+| 112 | A lavender record sleeve with Instrument Serif lettering | Layers, Masks & Editing | Google DeepMind | [Case notes](./lavender-record-sleeve.md) |
+| 113 | Fire and smoke on the Flow canvas | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./transparent-flame-study.md) |
+| 114 | A jeweled mechanical butterfly | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./mechanical-butterfly.md) |
+| 115 | A sectional sofa recolored Klein blue | Layers, Masks & Editing | 数字生命卡兹克 | [Case notes](./klein-blue-sofa.md) |
+| 116 | Individual corn kernels in a segmentation map | 3D Perception & Segmentation | 数字生命卡兹克 | [Case notes](./corn-instance-masks.md) |
