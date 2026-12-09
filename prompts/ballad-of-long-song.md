@@ -7,7 +7,7 @@
 ## Metadata
 
 - **Collection:** Nano Banana 3 Prompt Gallery
-- **Category:** December field tests
+- **Category:** Type, Posters & Editorial Design
 - **Source:** [@ysoke145](https://x.com/ysoke145/status/2130225506180325425)
 - **Published:** Tue Dec 08 08:58:33 +0000 2026
 - **Tags:** small print
@@ -18,4 +18,4 @@ The source does not disclose a generation prompt.
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

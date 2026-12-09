@@ -7,9 +7,10 @@
 ## Metadata
 
 - **Collection:** Nano Banana 3 Prompt Gallery
-- **Category:** December field tests
+- **Category:** Portraits & Photography
 - **Source:** [@zvx_exe](https://x.com/zvx_exe/status/2130447580077469972)
 - **Published:** Tue Dec 08 23:40:59 +0000 2026
+- **Prompt source:** [Original publication](https://x.com/zvx_exe/status/2130447683894775985)
 - **Tags:** photorealism, portrait, candid iPhone
 
 ## Notes
@@ -24,4 +25,4 @@ candid iPhone photo of a gorgeous woman in her 20s in a black satin slip dress a
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

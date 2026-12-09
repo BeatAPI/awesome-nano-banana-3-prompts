@@ -7,7 +7,7 @@
 ## Metadata
 
 - **Collection:** Nano Banana 3 Prompt Gallery
-- **Category:** December field tests
+- **Category:** Illustration, Comics & 3D
 - **Source:** [@edizkan_](https://x.com/edizkan_/status/2130387154526445984)
 - **Published:** Tue Dec 08 19:40:52 +0000 2026
 - **Tags:** character consistency, poster, mech
@@ -20,4 +20,4 @@ Epic transition to an evolved version of itself, keeping the visible facial feat
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)

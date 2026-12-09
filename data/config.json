@@ -1,47 +1,72 @@
 {
   "repoName": "awesome-nano-banana-3-prompts",
   "name": "Nano Banana 3 Prompt Gallery",
-  "primaryCtaUrl": "https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts",
+  "primaryCtaUrl": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts",
   "categories": [
     {
-      "id": "field-tests",
-      "en": "December 8 field tests",
-      "zh": "12 月 8 日灰测作品"
+      "id": "type-design",
+      "en": "Type, Posters & Editorial Design",
+      "zh": "字体、海报与编辑设计"
     },
     {
-      "id": "editorial-photography",
-      "en": "Editorial, Portraits & Photography",
-      "zh": "时尚人像与摄影"
+      "id": "photography",
+      "en": "Portraits & Photography",
+      "zh": "人像与摄影"
     },
     {
-      "id": "typography-posters",
-      "en": "Typography, Posters & Infographics",
-      "zh": "排版、海报与信息图"
+      "id": "illustration",
+      "en": "Illustration, Comics & 3D",
+      "zh": "插画、漫画与三维场景"
     },
     {
-      "id": "product-commercial",
-      "en": "Product, E-Commerce & Precision Detail",
-      "zh": "产品、电商与高精度细节"
+      "id": "product",
+      "en": "Products & Commercial Photography",
+      "zh": "产品与商业摄影"
     },
     {
-      "id": "creative-editing",
-      "en": "Illustration, Comparisons & Creative Workflows",
-      "zh": "插画、对比测试与创意工作流"
+      "id": "editing",
+      "en": "Layers, Masks & Editing",
+      "zh": "分层、蒙版与编辑"
+    },
+    {
+      "id": "cutouts",
+      "en": "Transparent PNG & Cutouts",
+      "zh": "透明 PNG 与抠图"
+    },
+    {
+      "id": "science",
+      "en": "Science & Natural History",
+      "zh": "科学与自然"
+    },
+    {
+      "id": "dense-perception",
+      "en": "3D Perception & Segmentation",
+      "zh": "三维感知与分割"
+    },
+    {
+      "id": "svg",
+      "en": "Editable SVG & Typography",
+      "zh": "可编辑 SVG 与字体"
+    },
+    {
+      "id": "upscale",
+      "en": "8K Upscale Studies",
+      "zh": "8K 超分辨率实测"
     }
   ],
   "en": {
     "title": "Nano Banana 3 Prompt Gallery",
-    "tagline": "Open an image to inspect the lettering, composition or product detail. The newest creator-reported tests appear first, followed by earlier examples from the Nano Banana family.",
-    "statusBadge": "December 8, 2026 · Gemini App and Web rollout",
-    "statusNote": "Some accounts report access in the [Gemini app](https://x.com/testingcatalog/status/2130320297647603967) and on [Gemini Web](https://x.com/lingo24/status/2130208158769660191). BeatAPI retail access and pricing for Nano Banana 3 are still pending.",
+    "tagline": "Nano Banana 3 examples with creator credits, original prompts when available, and WebP previews. Inspect four layers of a cold brew poster, compare a transparent sticker’s edges, or open a festival poster’s editable SVG.",
+    "statusBadge": "Nano Banana 3 · December 9, 2026 (Beijing)",
+    "statusNote": "[Google DeepMind announced the rollout](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) on December 8 in the US. The official Google model ID is `gemini-nano-banana-3`. Google lists the same 1K price as Nano Banana 2.1. [Google Cloud pricing announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3). BeatAPI is integrating the model. [View Nano Banana 3 API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts).",
     "ctaLinks": [
+      {
+        "label": "Explore Nano Banana 3 API",
+        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
       {
         "label": "Live Prompt Gallery",
         "url": "https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
-      },
-      {
-        "label": "Nano Banana 3.0 API · Coming soon",
-        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "SDK 3.8.0 Release Guide",
@@ -66,44 +91,60 @@
       {
         "label": "nano-banana-3-comfyui",
         "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "Hugging Face Dataset",
+        "url": "https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "Hugging Face MCP Space",
+        "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       }
     ],
     "trackerTable": {
-      "heading": "What changed in the SDK?",
+      "heading": "Model capabilities",
       "headers": [
-        "Source",
-        "What to look for"
+        "Workflow",
+        "Official reference"
       ],
       "rows": [
         [
-          "[@google/genai 3.8.0](https://www.npmjs.com/package/@google/genai/v/3.8.0) · [google-genai 3.8.0](https://pypi.org/project/google-genai/3.8.0/)",
-          "Five image controls in the SDK schema: 512–8K and custom dimensions, native `TRANSPARENT` PNG, editable `SVG_LAYERING`, `UPSCALE`, and `BASE_IMAGE` + `MASK` for local edits."
+          "Raster layers and native PNG",
+          "One background plate and typically 3–6 transparent foreground layers. [Google Cloud guide](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images)"
         ],
         [
-          "Pre-release names",
-          "Neon Banana and Gempix 3 Pro appear in release tracking."
+          "Precision editing and SVG",
+          "Binary masks constrain local edits. Specify HEX colors, and request layered SVG with editable text. [Developer guide](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3)"
+        ],
+        [
+          "8K and 3D perception",
+          "Upscale to 8K. Explore depth, surface normals and segmentation in the [official notebook](https://github.com/google-gemini/cookbook/blob/c065aec9cf13abd603b2208d3f3f2ed590446c3e/quickstarts/Promptable_visual_perception.ipynb)."
         ]
       ]
     },
     "howToUse": [
       "Open the creator link to inspect the source. Copy a prompt where the creator shared it.",
-      "Generate images today with [Nano Banana 2.1 (1K · $0.016)](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Nano Banana Pro (1K · $0.039)](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)."
+      "[View Nano Banana 3 API integration details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)."
     ],
-    "credits": "Creator prompts and images retain their original rights. BeatAPI hosts the WebP previews and maintains the catalog. [License and attribution](./LICENSE.md)."
+    "credits": "Creator prompts and images retain their original rights. BeatAPI hosts the WebP previews and maintains the catalog. [License and attribution](./LICENSE.md).",
+    "extraSection": {
+      "heading": "BeatAPI model pricing",
+      "body": "| Model | 1K image |\n| --- | --- |\n| Nano Banana 3 | [API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
+    }
   },
   "zh": {
     "title": "Nano Banana 3 提示词画廊",
-    "tagline": "点开大图，查看字形、构图与商品细节。最前面是创作者报告的首批灰测作品，后面收录 Nano Banana 家族的往期案例。",
-    "statusBadge": "2026-12-08 · Gemini App 与 Web 分批推送",
-    "statusNote": "部分账号已在 [Gemini App](https://x.com/testingcatalog/status/2130320297647603967) 和 [Gemini Web](https://x.com/lingo24/status/2130208158769660191) 看到灰度推送。BeatAPI 的 Nano Banana 3 零售 API 与定价仍待开放。",
+    "tagline": "Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。可以逐层查看冷萃海报，检查透明贴纸边缘，也可以回到作者页面下载音乐节海报的可编辑 SVG。",
+    "statusBadge": "Nano Banana 3 · 2026 年 12 月 9 日（北京时间）",
+    "statusNote": "[Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。BeatAPI 技术团队正在接入模型。[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。",
     "ctaLinks": [
+      {
+        "label": "查看 Nano Banana 3 API",
+        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
       {
         "label": "官网提示词画廊",
         "url": "https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
-      },
-      {
-        "label": "Nano Banana 3.0 API · 即将上线",
-        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "SDK 3.8.0 发布指南",
@@ -128,30 +169,46 @@
       {
         "label": "nano-banana-3-comfyui",
         "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "Hugging Face Dataset",
+        "url": "https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "Hugging Face MCP Space",
+        "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
       }
     ],
     "trackerTable": {
-      "heading": "SDK 更新了什么？",
+      "heading": "官方能力与操作示例",
       "headers": [
-        "来源",
-        "可核对的内容"
+        "工作流",
+        "官方依据"
       ],
       "rows": [
         [
-          "[@google/genai 3.8.0](https://www.npmjs.com/package/@google/genai/v/3.8.0) · [google-genai 3.8.0](https://pypi.org/project/google-genai/3.8.0/)",
-          "SDK 定义了五组图像参数：512–8K 与自定义尺寸、原生透明 PNG（`TRANSPARENT`）、可编辑的分层 SVG（`SVG_LAYERING`）、`UPSCALE` 放大，以及 `BASE_IMAGE` + `MASK` 局部编辑。"
+          "栅格拆层与原生透明 PNG",
+          "通常拆出一张背景底图和 3–6 张透明前景。[Google Cloud 指南](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images)"
         ],
         [
-          "预发布别名",
-          "发布追踪记录中出现过 Neon Banana、Gempix 3 Pro。"
+          "精准编辑与分层 SVG",
+          "二值蒙版限定局部编辑范围，HEX 指定颜色，分层 SVG 支持可编辑文字。[开发指南](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3)"
+        ],
+        [
+          "8K 超分与三维感知",
+          "支持放大到 8K。深度、表面法线及分割示例见 [Google 官方 Notebook](https://github.com/google-gemini/cookbook/blob/c065aec9cf13abd603b2208d3f3f2ed590446c3e/quickstarts/Promptable_visual_perception.ipynb)。"
         ]
       ]
     },
     "howToUse": [
       "从作者链接回到原始来源，作者公开了提示词的案例可直接复制。",
-      "当前可直接调用 [Nano Banana 2.1 (1K · $0.016)](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Nano Banana Pro (1K · $0.039)](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。"
+      "[查看 Nano Banana 3 API 接入信息](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。"
     ],
-    "credits": "图片与提示词的权利归原权利人；BeatAPI 托管 WebP 预览并维护目录。详见[许可与署名](./LICENSE.md)。"
+    "credits": "图片与提示词的权利归原权利人；BeatAPI 托管 WebP 预览并维护目录。详见[许可与署名](./LICENSE.md)。",
+    "extraSection": {
+      "heading": "BeatAPI 模型价格",
+      "body": "| 模型 | 1K 图像 |\n| --- | --- |\n| Nano Banana 3 | [查看 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
+    }
   },
-  "heroMediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/cover-08a5ac2e89ca.webp"
+  "heroMediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/rainy-tokyo-panorama-aed1ad9b2aa7.webp"
 }

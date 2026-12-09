@@ -7,7 +7,7 @@
 ## Metadata
 
 - **Collection:** Nano Banana 3 Prompt Gallery
-- **Category:** December field tests
+- **Category:** Type, Posters & Editorial Design
 - **Source:** [@thelensofpeet](https://x.com/thelensofpeet/status/2130389700317721013)
 - **Published:** Tue Dec 08 19:50:59 +0000 2026
 - **Tags:** subway map, typography, infographic
@@ -20,4 +20,4 @@ Create a hyper realistic subway map of Liberty City from GTA. Use online for ref
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
