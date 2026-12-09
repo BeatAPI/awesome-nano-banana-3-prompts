@@ -130,6 +130,11 @@
     "extraSection": {
       "heading": "BeatAPI model pricing",
       "body": "| Model | 1K image |\n| --- | --- |\n| Nano Banana 3 | [API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
+    },
+    "heroVideo": {
+      "url": "https://youtu.be/Vj1tzSlZfdU",
+      "cover": "./assets/nano-banana-3-demo.webp",
+      "label": "Watch the 52-second Nano Banana 3 gallery demo on YouTube"
     }
   },
   "zh": {
