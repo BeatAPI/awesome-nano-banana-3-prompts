@@ -10,6 +10,7 @@
 - **Category:** Type, Posters & Editorial Design
 - **Source:** [@Bohsco](https://x.com/Bohsco/status/2130507611695092069)
 - **Published:** 2026-12-09T03:39:32Z
+- **Prompt source:** [Original publication](https://x.com/Bohsco/status/2130507867853590793)
 - **Tags:** brand-identity, hex-color, packaging, typography, grid-layout
 
 ## Prompt
