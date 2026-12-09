@@ -8,7 +8,7 @@
 
 Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。可以逐层查看冷萃海报，检查透明贴纸边缘，也可以回到作者页面下载音乐节海报的可编辑 SVG。
 
-**116 条自托管精选案例** · **[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api)** · **[官网提示词画廊](https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[SDK 3.8.0 发布指南](https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-api](https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-mcp](https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[n8n-nodes-nano-banana-3](https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-comfyui](https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face MCP Space](https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)**
+**157 条自托管精选案例** · **[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api)** · **[官网提示词画廊](https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[SDK 3.8.0 发布指南](https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hosted MCP](https://beatapi.io/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-api](https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-mcp](https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[n8n-nodes-nano-banana-3](https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[nano-banana-3-comfyui](https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)** · **[Hugging Face MCP Space](https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)**
 
 > **Nano Banana 3 · 2026 年 12 月 9 日（北京时间）**
 > [Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。[查看 Nano Banana 3 API](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。
@@ -23,18 +23,18 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 
 ## 目录
 
-- [字体、海报与编辑设计](#字体海报与编辑设计) (11)
-- [人像与摄影](#人像与摄影) (20)
-- [插画、漫画与三维场景](#插画漫画与三维场景) (23)
-- [产品与商业摄影](#产品与商业摄影) (9)
-- [分层、蒙版与编辑](#分层蒙版与编辑) (16)
+- [字体、海报与编辑设计](#字体海报与编辑设计) (14)
+- [人像与摄影](#人像与摄影) (27)
+- [插画、漫画与三维场景](#插画漫画与三维场景) (32)
+- [产品与商业摄影](#产品与商业摄影) (11)
+- [分层、蒙版与编辑](#分层蒙版与编辑) (19)
 - [透明 PNG 与抠图](#透明-png-与抠图) (5)
-- [科学与自然](#科学与自然) (10)
-- [三维感知与分割](#三维感知与分割) (2)
+- [科学与自然](#科学与自然) (11)
+- [三维感知与分割](#三维感知与分割) (3)
 - [可编辑 SVG 与字体](#可编辑-svg-与字体) (3)
 - [8K 超分辨率实测](#8k-超分辨率实测) (1)
-- [只公开图片的案例](#只公开图片的案例) (16)
-- [查看全部提示词索引表](./prompts/README.md) (116)
+- [只公开图片的案例](#只公开图片的案例) (31)
+- [查看全部提示词索引表](./prompts/README.md) (157)
 - [如何使用提示词](#如何使用提示词)
 - [更多 BeatAPI 提示词与编程画廊](#更多-beatapi-提示词与编程画廊)
 - [版权与署名说明](#版权与署名说明)
@@ -92,6 +92,20 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <td width="33%" valign="top">
 <a href="./prompts/zip-energy-drink-brand-identity-hex-board.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/zip-energy-drink-brand-identity-hex-board-1992e9254f26.webp" alt="ZIP 能量饮料全套品牌 VI 与精确 HEX 色板展示板" width="100%"></a><br><a href="./prompts/zip-energy-drink-brand-identity-hex-board.md"><strong>ZIP 能量饮料全套品牌 VI 与精确 HEX 色板展示板</strong></a><br>
 <a href="https://x.com/Bohsco/status/2130507611695092069">@Bohsco</a> · <a href="./prompts/zip-energy-drink-brand-identity-hex-board.md">完整提示词</a><br><sub>brand-identity · hex-color</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/risograph-city-scene-on-an-open-book-spread.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/risograph-city-scene-on-an-open-book-spread-6b9ddd31e364.webp" alt="摊开的城市孔版印刷画册" width="100%"></a><br><a href="./prompts/risograph-city-scene-on-an-open-book-spread.md"><strong>摊开的城市孔版印刷画册</strong></a><br>
+<a href="https://x.com/offxaii/status/2130545211311030473">@offxaii</a> · <a href="./prompts/risograph-city-scene-on-an-open-book-spread.md">完整提示词</a><br><sub>Type, Posters &amp; Editorial Design</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/li-bais-the-hard-road-to-shu-as-a-textbook-page.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/li-bais-the-hard-road-to-shu-as-a-textbook-page-0ccf8a513891.webp" alt="李白《蜀道难》古诗课本页" width="100%"></a><br><a href="./prompts/li-bais-the-hard-road-to-shu-as-a-textbook-page.md"><strong>李白《蜀道难》古诗课本页</strong></a><br>
+<a href="https://x.com/Miku_010603/status/2130301582290161976">@Miku_010603</a> · <a href="./prompts/li-bais-the-hard-road-to-shu-as-a-textbook-page.md">完整提示词</a><br><sub>Type, Posters &amp; Editorial Design</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/shanghai-skyline-in-a-photo-and-a-miniature-painting-00d13571a949.webp" alt="摄影与微型水彩中的上海天际线" width="100%"></a><br><a href="./prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md"><strong>摄影与微型水彩中的上海天际线</strong></a><br>
+<a href="https://x.com/jixinzi/status/2130537025724142051">@jixinzi</a> · <a href="./prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md">完整提示词</a><br><sub>Type, Posters &amp; Editorial Design</sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -193,7 +207,38 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/south-asian-blue-embroidered-studio-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/south-asian-blue-embroidered-studio-portrait-c86551d78d87.webp" alt="浅蓝银丝花卉刺绣影棚时尚人像" width="100%"></a><br><a href="./prompts/south-asian-blue-embroidered-studio-portrait.md"><strong>浅蓝银丝花卉刺绣影棚时尚人像</strong></a><br>
 <a href="https://x.com/KhanWasdn/status/2130537541254390147">@KhanWasdn</a> · <a href="./prompts/south-asian-blue-embroidered-studio-portrait.md">完整提示词</a><br><sub>portrait · editorial</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/daylight-street-portrait-in-a-white-dress.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/daylight-street-portrait-in-a-white-dress-fd145ca13486.webp" alt="白裙日光街拍" width="100%"></a><br><a href="./prompts/daylight-street-portrait-in-a-white-dress.md"><strong>白裙日光街拍</strong></a><br>
+<a href="https://x.com/Aimi_kute/status/2130533048978726927">@Aimi_kute</a> · <a href="./prompts/daylight-street-portrait-in-a-white-dress.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/five-frames-of-a-rural-sunset-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/five-frames-of-a-rural-sunset-portrait-920db9e8cae0.webp" alt="乡间日落人像五连拍" width="100%"></a><br><a href="./prompts/five-frames-of-a-rural-sunset-portrait.md"><strong>乡间日落人像五连拍</strong></a><br>
+<a href="https://x.com/harboriis/status/2130532836033851774">@harboriis</a> · <a href="./prompts/five-frames-of-a-rural-sunset-portrait.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/three-panel-y2k-fashion-editorial.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/three-panel-y2k-fashion-editorial-cd55afe6a7fb.webp" alt="Y2K 风格时装三联照" width="100%"></a><br><a href="./prompts/three-panel-y2k-fashion-editorial.md"><strong>Y2K 风格时装三联照</strong></a><br>
+<a href="https://x.com/john_my07/status/2130530293945929729">@john_my07</a> · <a href="./prompts/three-panel-y2k-fashion-editorial.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-dressmaker-fits-her-miniature-double.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-dressmaker-fits-her-miniature-double-8550c5cf8ef4.webp" alt="裁缝为迷你分身试衣" width="100%"></a><br><a href="./prompts/a-dressmaker-fits-her-miniature-double.md"><strong>裁缝为迷你分身试衣</strong></a><br>
+<a href="https://x.com/aniyaintel/status/2130526893984403503">@aniyaintel</a> · <a href="./prompts/a-dressmaker-fits-her-miniature-double.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/beige-suit-in-a-concrete-interior.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/beige-suit-in-a-concrete-interior-98b2d2012753.webp" alt="混凝土建筑中的米色西装" width="100%"></a><br><a href="./prompts/beige-suit-in-a-concrete-interior.md"><strong>混凝土建筑中的米色西装</strong></a><br>
+<a href="https://x.com/Dav338876/status/2130535701351686175">@Dav338876</a> · <a href="./prompts/beige-suit-in-a-concrete-interior.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-quiet-drink-beside-a-busy-dance-floor.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-quiet-drink-beside-a-busy-dance-floor-48c609dc0e4e.webp" alt="舞池旁独饮的女人" width="100%"></a><br><a href="./prompts/a-quiet-drink-beside-a-busy-dance-floor.md"><strong>舞池旁独饮的女人</strong></a><br>
+<a href="https://x.com/Kinzhixun/status/2130531539117298159">@Kinzhixun</a> · <a href="./prompts/a-quiet-drink-beside-a-busy-dance-floor.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/four-expressions-in-a-korean-beauty-editorial.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/four-expressions-in-a-korean-beauty-editorial-d976b5906dbe.webp" alt="韩式美妆四格表情照" width="100%"></a><br><a href="./prompts/four-expressions-in-a-korean-beauty-editorial.md"><strong>韩式美妆四格表情照</strong></a><br>
+<a href="https://x.com/Goodmanprotocol/status/2130516889487200373">@Goodmanprotocol</a> · <a href="./prompts/four-expressions-in-a-korean-beauty-editorial.md">完整提示词</a><br><sub>Portraits &amp; Photography</sub>
+</td>
 </tr>
 </table>
 
@@ -307,6 +352,48 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-38-character-turnaround.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-38-character-turnaround-fe025501135e.webp" alt="动画角色三视图与细节设定稿" width="100%"></a><br><a href="./prompts/halshin-38-character-turnaround.md"><strong>动画角色三视图与细节设定稿</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/38-character-turnaround-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-38-character-turnaround.md">完整提示词</a><br><sub>Design &amp; Prototyping</sub>
 </td>
+<td width="33%" valign="top">
+<a href="./prompts/four-negative-space-editorial-silhouettes.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/four-negative-space-editorial-silhouettes-e0111884246d.webp" alt="四幅负空间剪影插画" width="100%"></a><br><a href="./prompts/four-negative-space-editorial-silhouettes.md"><strong>四幅负空间剪影插画</strong></a><br>
+<a href="https://x.com/Gdgtify/status/2130524590753648762">@Gdgtify</a> · <a href="./prompts/four-negative-space-editorial-silhouettes.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/a-song-style-painting-of-cheng-chou-yus-poem.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-song-style-painting-of-cheng-chou-yus-poem-3ddbaf42da6e.webp" alt="宋代工笔画里的郑愁予《错误》" width="100%"></a><br><a href="./prompts/a-song-style-painting-of-cheng-chou-yus-poem.md"><strong>宋代工笔画里的郑愁予《错误》</strong></a><br>
+<a href="https://x.com/jiangding01/status/2130520650330878218">@jiangding01</a> · <a href="./prompts/a-song-style-painting-of-cheng-chou-yus-poem.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-purple-lit-action-manhwa-page.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-purple-lit-action-manhwa-page-261e0040242e.webp" alt="紫色光影的动作漫画页" width="100%"></a><br><a href="./prompts/a-purple-lit-action-manhwa-page.md"><strong>紫色光影的动作漫画页</strong></a><br>
+<a href="https://x.com/viyaan_mishra/status/2130378417615077425">@viyaan_mishra</a> · <a href="./prompts/a-purple-lit-action-manhwa-page.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/michigan-stadium-seen-from-the-air.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/michigan-stadium-seen-from-the-air-abf4f5c052f1.webp" alt="空中俯瞰密歇根体育场" width="100%"></a><br><a href="./prompts/michigan-stadium-seen-from-the-air.md"><strong>空中俯瞰密歇根体育场</strong></a><br>
+<a href="https://x.com/potsie/status/2130398493890248735">@potsie</a> · <a href="./prompts/michigan-stadium-seen-from-the-air.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/walk-and-jump-cycles-for-a-side-scrolling-game.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/walk-and-jump-cycles-for-a-side-scrolling-game-638aa7882cd4.webp" alt="横版游戏角色的走跳动作表" width="100%"></a><br><a href="./prompts/walk-and-jump-cycles-for-a-side-scrolling-game.md"><strong>横版游戏角色的走跳动作表</strong></a><br>
+<a href="https://x.com/fmontes/status/2130476669245022403">@fmontes</a> · <a href="./prompts/walk-and-jump-cycles-for-a-side-scrolling-game.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/underwater-reef-panorama-for-a-360-degree-viewer.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/underwater-reef-panorama-for-a-360-degree-viewer-7eabcb1c8685.webp" alt="供全景浏览的海底珊瑚礁" width="100%"></a><br><a href="./prompts/underwater-reef-panorama-for-a-360-degree-viewer.md"><strong>供全景浏览的海底珊瑚礁</strong></a><br>
+<a href="https://x.com/MAsizhi/status/2130511990326190182">@MAsizhi</a> · <a href="./prompts/underwater-reef-panorama-for-a-360-degree-viewer.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/the-tower-of-babel-as-an-ancient-computer.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/the-tower-of-babel-as-an-ancient-computer-fd7f69ca76e2.webp" alt="化作远古计算机的巴别塔" width="100%"></a><br><a href="./prompts/the-tower-of-babel-as-an-ancient-computer.md"><strong>化作远古计算机的巴别塔</strong></a><br>
+<a href="https://x.com/hanaponodata/status/2130522760942391452">@hanaponodata</a> · <a href="./prompts/the-tower-of-babel-as-an-ancient-computer.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/a-glass-garden-overlooking-earth.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-glass-garden-overlooking-earth-c682529a27fa.webp" alt="俯瞰地球的玻璃花园" width="100%"></a><br><a href="./prompts/a-glass-garden-overlooking-earth.md"><strong>俯瞰地球的玻璃花园</strong></a><br>
+<a href="https://x.com/V_vekdubey/status/2130372963467931693">@V_vekdubey</a> · <a href="./prompts/a-glass-garden-overlooking-earth.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/birds-and-luggage-on-a-series-of-small-cars.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/birds-and-luggage-on-a-series-of-small-cars-53b8e0e00cd8.webp" alt="不同小车上的鸟与行李" width="100%"></a><br><a href="./prompts/birds-and-luggage-on-a-series-of-small-cars.md"><strong>不同小车上的鸟与行李</strong></a><br>
+<a href="https://www.reddit.com/r/nanobanana/comments/1yg89nd/nanobanana_3_reference_image_and_result/">u/Key-Account5259</a> · <a href="./prompts/birds-and-luggage-on-a-series-of-small-cars.md">完整提示词</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -355,6 +442,17 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-40-3dprint-exploded.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-40-3dprint-exploded-62425ffeebd0.webp" alt="3D 打印六键宏键盘的装配爆炸图" width="100%"></a><br><a href="./prompts/halshin-40-3dprint-exploded.md"><strong>3D 打印六键宏键盘的装配爆炸图</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/40-3dprint-exploded-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-40-3dprint-exploded.md">完整提示词</a><br><sub>Design &amp; Prototyping</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/ink-filled-teacup-and-its-mirror-reflection.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/ink-filled-teacup-and-its-mirror-reflection-988ae2747154.webp" alt="墨水茶杯与镜中倒影" width="100%"></a><br><a href="./prompts/ink-filled-teacup-and-its-mirror-reflection.md"><strong>墨水茶杯与镜中倒影</strong></a><br>
+<a href="https://x.com/vectro/status/2130523745999565283">@vectro</a> · <a href="./prompts/ink-filled-teacup-and-its-mirror-reflection.md">完整提示词</a><br><sub>Products &amp; Commercial Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-seaside-destination-framed-inside-a-camera-lens.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-seaside-destination-framed-inside-a-camera-lens-3d977c71dc17.webp" alt="老相机镜头里的海滨风景" width="100%"></a><br><a href="./prompts/a-seaside-destination-framed-inside-a-camera-lens.md"><strong>老相机镜头里的海滨风景</strong></a><br>
+<a href="https://x.com/Naiknelofar788/status/2130528977622311152">@Naiknelofar788</a> · <a href="./prompts/a-seaside-destination-framed-inside-a-camera-lens.md">完整提示词</a><br><sub>Products &amp; Commercial Photography</sub>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -435,6 +533,20 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <td width="33%" valign="top">
 <a href="./prompts/south-asian-yellow-cafe-identity-consistent-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/south-asian-yellow-cafe-identity-consistent-portrait-ebd15006c40f.webp" alt="同人物跨场景换装：金黄刺绣咖啡馆拿铁一致性编辑" width="100%"></a><br><a href="./prompts/south-asian-yellow-cafe-identity-consistent-portrait.md"><strong>同人物跨场景换装：金黄刺绣咖啡馆拿铁一致性编辑</strong></a><br>
 <a href="https://x.com/KhanWasdn/status/2130537541254390147#look-2">@KhanWasdn</a> · <a href="./prompts/south-asian-yellow-cafe-identity-consistent-portrait.md">完整提示词</a><br><sub>character-consistency · reference-edit</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/photo-face-gingerbread-ornaments-on-a-tree.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/photo-face-gingerbread-ornaments-on-a-tree-dfea87498012.webp" alt="挂在圣诞树上的照片脸姜饼人" width="100%"></a><br><a href="./prompts/photo-face-gingerbread-ornaments-on-a-tree.md"><strong>挂在圣诞树上的照片脸姜饼人</strong></a><br>
+<a href="https://x.com/nonieengel/status/2130489684308680806">@nonieengel</a> · <a href="./prompts/photo-face-gingerbread-ornaments-on-a-tree.md">完整提示词</a><br><sub>Layers, Masks &amp; Editing</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/colorizing-a-school-uniform-manga-spread.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/colorizing-a-school-uniform-manga-spread-0dcbe6468d7b.webp" alt="给校服少女漫画跨页上色" width="100%"></a><br><a href="./prompts/colorizing-a-school-uniform-manga-spread.md"><strong>给校服少女漫画跨页上色</strong></a><br>
+<a href="https://x.com/amjustadam/status/2130504063359803575">@amjustadam</a> · <a href="./prompts/colorizing-a-school-uniform-manga-spread.md">完整提示词</a><br><sub>Layers, Masks &amp; Editing</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/moving-the-manga-camera-behind-the-characters.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/moving-the-manga-camera-behind-the-characters-2fbca2ca7a70.webp" alt="把漫画镜头移到角色身后" width="100%"></a><br><a href="./prompts/moving-the-manga-camera-behind-the-characters.md"><strong>把漫画镜头移到角色身后</strong></a><br>
+<a href="https://x.com/amjustadam/status/2130504083727397297">@amjustadam</a> · <a href="./prompts/moving-the-manga-camera-behind-the-characters.md">完整提示词</a><br><sub>Layers, Masks &amp; Editing</sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -521,7 +633,10 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-34-infographic-kyoto-map.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-34-infographic-kyoto-map-6217ce9f64e4.webp" alt="京都 48 小时手绘旅行地图" width="100%"></a><br><a href="./prompts/halshin-34-infographic-kyoto-map.md"><strong>京都 48 小时手绘旅行地图</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/34-infographic-kyoto-map-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-34-infographic-kyoto-map.md">完整提示词</a><br><sub>Infographics</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/a-desert-snake-on-rippled-sand.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-desert-snake-on-rippled-sand-29845e40ecd8.webp" alt="波纹沙地上的蛇" width="100%"></a><br><a href="./prompts/a-desert-snake-on-rippled-sand.md"><strong>波纹沙地上的蛇</strong></a><br>
+<a href="https://x.com/aditya4f/status/2130361532446081089">@aditya4f</a> · <a href="./prompts/a-desert-snake-on-rippled-sand.md">完整提示词</a><br><sub>Science &amp; Natural History</sub>
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -538,7 +653,10 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <a href="./prompts/halshin-39-camera-orbit-180.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/halshin-39-camera-orbit-180-fc10db37fe02.webp" alt="将镜头绕微缩模型旋转 180° 看背面" width="100%"></a><br><a href="./prompts/halshin-39-camera-orbit-180.md"><strong>将镜头绕微缩模型旋转 180° 看背面</strong></a><br>
 <a href="https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg">@halshin (hal-shin)</a> · <a href="./prompts/halshin-39-camera-orbit-180.md">完整提示词</a><br><sub>Spatial &amp; 3D Consistency</sub>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a href="./prompts/individual-seeds-isolated-in-flat-colors.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/individual-seeds-isolated-in-flat-colors-97611367b782.webp" alt="用不同纯色分离每一粒种子" width="100%"></a><br><a href="./prompts/individual-seeds-isolated-in-flat-colors.md"><strong>用不同纯色分离每一粒种子</strong></a><br>
+<a href="https://x.com/pratishhhhh/status/2130380879981924682">@pratishhhhh</a> · <a href="./prompts/individual-seeds-isolated-in-flat-colors.md">完整提示词</a><br><sub>3D Perception &amp; Segmentation</sub>
+</td>
 </tr>
 </table>
 
@@ -651,6 +769,76 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 <td width="33%" valign="top">
 <a href="./prompts/corn-instance-masks.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/corn-instance-masks-8ccf14633b6d.webp" alt="逐颗玉米粒的实例分割" width="100%"></a><br><a href="./prompts/corn-instance-masks.md"><strong>逐颗玉米粒的实例分割</strong></a><br>
 <a href="https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87">数字生命卡兹克</a> · <a href="./prompts/corn-instance-masks.md">案例记录</a><br><sub>3D Perception &amp; Segmentation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/gulab-jamun-served-in-a-metal-bowl.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/gulab-jamun-served-in-a-metal-bowl-e1f2190bf40f.webp" alt="金属碗里的印度糖浆奶球" width="100%"></a><br><a href="./prompts/gulab-jamun-served-in-a-metal-bowl.md"><strong>金属碗里的印度糖浆奶球</strong></a><br>
+<a href="https://x.com/chaturvedikun/status/2130504662990401626">@chaturvedikun</a> · <a href="./prompts/gulab-jamun-served-in-a-metal-bowl.md">案例记录</a><br><sub>Products &amp; Commercial Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-black-and-white-shojo-manga-page.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-black-and-white-shojo-manga-page-51a41191b627.webp" alt="黑白少女漫画页" width="100%"></a><br><a href="./prompts/a-black-and-white-shojo-manga-page.md"><strong>黑白少女漫画页</strong></a><br>
+<a href="https://x.com/mitsumane_mb/status/2130464192285065277">@mitsumane_mb</a> · <a href="./prompts/a-black-and-white-shojo-manga-page.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/waving-anime-character-sticker.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/waving-anime-character-sticker-065d028ab8de.webp" alt="挥手的动漫人物贴纸" width="100%"></a><br><a href="./prompts/waving-anime-character-sticker.md"><strong>挥手的动漫人物贴纸</strong></a><br>
+<a href="https://x.com/sweetmo24993389/status/2130526574248423906">@sweetmo24993389</a> · <a href="./prompts/waving-anime-character-sticker.md">案例记录</a><br><sub>Transparent PNG &amp; Cutouts</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-painted-portrait-for-a-book-cover.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-painted-portrait-for-a-book-cover-cda03a47258a.webp" alt="书封上的绘画人像" width="100%"></a><br><a href="./prompts/a-painted-portrait-for-a-book-cover.md"><strong>书封上的绘画人像</strong></a><br>
+<a href="https://x.com/augumenter/status/2130511127763112023">@augumenter</a> · <a href="./prompts/a-painted-portrait-for-a-book-cover.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/four-dressed-dogs-against-colored-backdrops.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/four-dressed-dogs-against-colored-backdrops-1bf199c143de.webp" alt="四色背景下的四只盛装小狗" width="100%"></a><br><a href="./prompts/four-dressed-dogs-against-colored-backdrops.md"><strong>四色背景下的四只盛装小狗</strong></a><br>
+<a href="https://x.com/petrovicsrb/status/2130539142014472204">@petrovicsrb</a> · <a href="./prompts/four-dressed-dogs-against-colored-backdrops.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/a-sedan-parked-outside-a-modern-house.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-sedan-parked-outside-a-modern-house-63eb9660e089.webp" alt="现代住宅前的轿车" width="100%"></a><br><a href="./prompts/a-sedan-parked-outside-a-modern-house.md"><strong>现代住宅前的轿车</strong></a><br>
+<a href="https://x.com/Ufdcqg/status/2130524904340570213">@Ufdcqg</a> · <a href="./prompts/a-sedan-parked-outside-a-modern-house.md">案例记录</a><br><sub>Products &amp; Commercial Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-patterned-tree-in-terracotta-and-blue.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-patterned-tree-in-terracotta-and-blue-ebd3b0ef8228.webp" alt="赤陶色与蓝色的树纹插画" width="100%"></a><br><a href="./prompts/a-patterned-tree-in-terracotta-and-blue.md"><strong>赤陶色与蓝色的树纹插画</strong></a><br>
+<a href="https://x.com/Goycifer/status/2130461941995119098">@Goycifer</a> · <a href="./prompts/a-patterned-tree-in-terracotta-and-blue.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/aurora-over-an-icy-svalbard-fjord.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/aurora-over-an-icy-svalbard-fjord-24f4cff79d9b.webp" alt="斯瓦尔巴冰封峡湾上的极光" width="100%"></a><br><a href="./prompts/aurora-over-an-icy-svalbard-fjord.md"><strong>斯瓦尔巴冰封峡湾上的极光</strong></a><br>
+<a href="https://x.com/RockGrokAI/status/2130457656880157169">@RockGrokAI</a> · <a href="./prompts/aurora-over-an-icy-svalbard-fjord.md">案例记录</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/red-light-on-a-foggy-stairway.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/red-light-on-a-foggy-stairway-1defd017f9d6.webp" alt="雾中阶梯上的红光" width="100%"></a><br><a href="./prompts/red-light-on-a-foggy-stairway.md"><strong>雾中阶梯上的红光</strong></a><br>
+<a href="https://x.com/jerrod_lew/status/2130416239139078480">@jerrod_lew</a> · <a href="./prompts/red-light-on-a-foggy-stairway.md">案例记录</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/golden-gate-bridge-at-dusk.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/golden-gate-bridge-at-dusk-ce519506a514.webp" alt="暮色中的金门大桥" width="100%"></a><br><a href="./prompts/golden-gate-bridge-at-dusk.md"><strong>暮色中的金门大桥</strong></a><br>
+<a href="https://x.com/yash_patidar_ai/status/2130438220253176140">@yash_patidar_ai</a> · <a href="./prompts/golden-gate-bridge-at-dusk.md">案例记录</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/a-single-banana-in-soft-window-light.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/a-single-banana-in-soft-window-light-359375897e93.webp" alt="柔和窗光下的一根香蕉" width="100%"></a><br><a href="./prompts/a-single-banana-in-soft-window-light.md"><strong>柔和窗光下的一根香蕉</strong></a><br>
+<a href="https://x.com/review_71/status/2130362834643222754">@review_71</a> · <a href="./prompts/a-single-banana-in-soft-window-light.md">案例记录</a><br><sub>Products &amp; Commercial Photography</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/an-augmented-reality-game-inside-a-living-room.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/an-augmented-reality-game-inside-a-living-room-6e1204161088.webp" alt="客厅中的增强现实游戏" width="100%"></a><br><a href="./prompts/an-augmented-reality-game-inside-a-living-room.md"><strong>客厅中的增强现实游戏</strong></a><br>
+<a href="https://x.com/RyanSael/status/2130528680447218051">@RyanSael</a> · <a href="./prompts/an-augmented-reality-game-inside-a-living-room.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/hot-air-balloons-above-a-rocky-valley.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/hot-air-balloons-above-a-rocky-valley-d79f31cc8e72.webp" alt="岩谷上空的热气球" width="100%"></a><br><a href="./prompts/hot-air-balloons-above-a-rocky-valley.md"><strong>岩谷上空的热气球</strong></a><br>
+<a href="https://x.com/pankajkumar_dev/status/2130353393621487638">@pankajkumar_dev</a> · <a href="./prompts/hot-air-balloons-above-a-rocky-valley.md">案例记录</a><br><sub>Portraits &amp; Photography</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/schoolgirl-character-turnaround-sheet.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/schoolgirl-character-turnaround-sheet-6b7224990434.webp" alt="校服角色三视图与表情表" width="100%"></a><br><a href="./prompts/schoolgirl-character-turnaround-sheet.md"><strong>校服角色三视图与表情表</strong></a><br>
+<a href="https://x.com/1stLight_Ai/status/2130515072749273231">@1stLight_Ai</a> · <a href="./prompts/schoolgirl-character-turnaround-sheet.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/gizmo-at-a-cluttered-workbench.md"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/gizmo-at-a-cluttered-workbench-2668ee5f81d2.webp" alt="工作台前的小魔怪吉兹莫" width="100%"></a><br><a href="./prompts/gizmo-at-a-cluttered-workbench.md"><strong>工作台前的小魔怪吉兹莫</strong></a><br>
+<a href="https://www.reddit.com/r/aiArt/comments/1yggm1o/gremlin_gizmo/">u/Comfortable-Bar5024</a> · <a href="./prompts/gizmo-at-a-cluttered-workbench.md">案例记录</a><br><sub>Illustration, Comics &amp; 3D</sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

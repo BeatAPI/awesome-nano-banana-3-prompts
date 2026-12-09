@@ -1,4 +1,4 @@
-# All 116 Cases — Nano Banana 3 Prompt Gallery
+# All 157 Cases — Nano Banana 3 Prompt Gallery
 
 Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Back to README](../README.md)
 
@@ -104,19 +104,60 @@ Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [B
 | 98 | ZIP energy drink brand identity & exact HEX palette board | Type, Posters & Editorial Design | @Bohsco | [Prompt](./zip-energy-drink-brand-identity-hex-board.md) |
 | 99 | South Asian editorial portrait in light-blue silver embroidery | Portraits & Photography | @KhanWasdn | [Prompt](./south-asian-blue-embroidered-studio-portrait.md) |
 | 100 | Identity-consistent wardrobe & golden café scene edit | Layers, Masks & Editing | @KhanWasdn | [Prompt](./south-asian-yellow-cafe-identity-consistent-portrait.md) |
-| 101 | Ramen noodles suspended above a bowl | Products & Commercial Photography | @pankajkumar_dev | [Case notes](./flying-ramen.md) |
-| 102 | Li Bai’s Bring in the Wine as a textbook page | Type, Posters & Editorial Design | @leo114119 | [Case notes](./li-bai-bring-in-the-wine.md) |
-| 103 | Nintendo characters on a figurine stand | Illustration, Comics & 3D | @yygqdkqk | [Case notes](./nintendo-figurines.md) |
-| 104 | Night Mooring by Maple Bridge with an ink landscape | Type, Posters & Editorial Design | @lingo24 | [Case notes](./maple-bridge.md) |
-| 105 | The Road to Shu in an illustrated poetry textbook | Type, Posters & Editorial Design | @meishengsimon | [Case notes](./the-road-to-shu.md) |
-| 106 | Ballad of the Long Song with small-print reading questions | Type, Posters & Editorial Design | @ysoke145 | [Case notes](./ballad-of-long-song.md) |
-| 107 | An illustrated field guide to the electric guitar | Type, Posters & Editorial Design | @GlennHasABeard | [Case notes](./electric-guitar-field-guide.md) |
-| 108 | A lion in evening light | 8K Upscale Studies | @WolfRiccardo | [Case notes](./lion-in-evening-light.md) |
-| 109 | A handheld RPG pixel-art tile sheet | Illustration, Comics & 3D | u/Reasonable_Tea_1229 | [Case notes](./handheld-rpg-tiles.md) |
-| 110 | A daylight city street portrait | Portraits & Photography | u/NTC21HD_ | [Case notes](./daylight-city-walk.md) |
-| 111 | An isolated figure from a layered landscape | Layers, Masks & Editing | Google DeepMind | [Case notes](./extracted-figure-layer.md) |
-| 112 | A lavender record sleeve with Instrument Serif lettering | Layers, Masks & Editing | Google DeepMind | [Case notes](./lavender-record-sleeve.md) |
-| 113 | Fire and smoke on the Flow canvas | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./transparent-flame-study.md) |
-| 114 | A jeweled mechanical butterfly | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./mechanical-butterfly.md) |
-| 115 | A sectional sofa recolored Klein blue | Layers, Masks & Editing | 数字生命卡兹克 | [Case notes](./klein-blue-sofa.md) |
-| 116 | Individual corn kernels in a segmentation map | 3D Perception & Segmentation | 数字生命卡兹克 | [Case notes](./corn-instance-masks.md) |
+| 101 | Risograph city scene on an open book spread | Type, Posters & Editorial Design | @offxaii | [Prompt](./risograph-city-scene-on-an-open-book-spread.md) |
+| 102 | Daylight street portrait in a white dress | Portraits & Photography | @Aimi_kute | [Prompt](./daylight-street-portrait-in-a-white-dress.md) |
+| 103 | Five frames of a rural sunset portrait | Portraits & Photography | @harboriis | [Prompt](./five-frames-of-a-rural-sunset-portrait.md) |
+| 104 | Three-panel Y2K fashion editorial | Portraits & Photography | @john_my07 | [Prompt](./three-panel-y2k-fashion-editorial.md) |
+| 105 | A dressmaker fits her miniature double | Portraits & Photography | @aniyaintel | [Prompt](./a-dressmaker-fits-her-miniature-double.md) |
+| 106 | Four negative-space editorial silhouettes | Illustration, Comics & 3D | @Gdgtify | [Prompt](./four-negative-space-editorial-silhouettes.md) |
+| 107 | Ink-filled teacup and its mirror reflection | Products & Commercial Photography | @vectro | [Prompt](./ink-filled-teacup-and-its-mirror-reflection.md) |
+| 108 | Beige suit in a concrete interior | Portraits & Photography | @Dav338876 | [Prompt](./beige-suit-in-a-concrete-interior.md) |
+| 109 | A quiet drink beside a busy dance floor | Portraits & Photography | @Kinzhixun | [Prompt](./a-quiet-drink-beside-a-busy-dance-floor.md) |
+| 110 | A Song-style painting of Cheng Chou-yu’s poem | Illustration, Comics & 3D | @jiangding01 | [Prompt](./a-song-style-painting-of-cheng-chou-yus-poem.md) |
+| 111 | Li Bai’s The Hard Road to Shu as a textbook page | Type, Posters & Editorial Design | @Miku_010603 | [Prompt](./li-bais-the-hard-road-to-shu-as-a-textbook-page.md) |
+| 112 | Four expressions in a Korean beauty editorial | Portraits & Photography | @Goodmanprotocol | [Prompt](./four-expressions-in-a-korean-beauty-editorial.md) |
+| 113 | A seaside destination framed inside a camera lens | Products & Commercial Photography | @Naiknelofar788 | [Prompt](./a-seaside-destination-framed-inside-a-camera-lens.md) |
+| 114 | A purple-lit action manhwa page | Illustration, Comics & 3D | @viyaan_mishra | [Prompt](./a-purple-lit-action-manhwa-page.md) |
+| 115 | Michigan Stadium seen from the air | Illustration, Comics & 3D | @potsie | [Prompt](./michigan-stadium-seen-from-the-air.md) |
+| 116 | Walk and jump cycles for a side-scrolling game | Illustration, Comics & 3D | @fmontes | [Prompt](./walk-and-jump-cycles-for-a-side-scrolling-game.md) |
+| 117 | Shanghai skyline in a photo and a miniature painting | Type, Posters & Editorial Design | @jixinzi | [Prompt](./shanghai-skyline-in-a-photo-and-a-miniature-painting.md) |
+| 118 | Photo-face gingerbread ornaments on a tree | Layers, Masks & Editing | @nonieengel | [Prompt](./photo-face-gingerbread-ornaments-on-a-tree.md) |
+| 119 | Underwater reef panorama for a 360-degree viewer | Illustration, Comics & 3D | @MAsizhi | [Prompt](./underwater-reef-panorama-for-a-360-degree-viewer.md) |
+| 120 | A desert snake on rippled sand | Science & Natural History | @aditya4f | [Prompt](./a-desert-snake-on-rippled-sand.md) |
+| 121 | The Tower of Babel as an ancient computer | Illustration, Comics & 3D | @hanaponodata | [Prompt](./the-tower-of-babel-as-an-ancient-computer.md) |
+| 122 | Colorizing a school-uniform manga spread | Layers, Masks & Editing | @amjustadam | [Prompt](./colorizing-a-school-uniform-manga-spread.md) |
+| 123 | Moving the manga camera behind the characters | Layers, Masks & Editing | @amjustadam | [Prompt](./moving-the-manga-camera-behind-the-characters.md) |
+| 124 | Individual seeds isolated in flat colors | 3D Perception & Segmentation | @pratishhhhh | [Prompt](./individual-seeds-isolated-in-flat-colors.md) |
+| 125 | A glass garden overlooking Earth | Illustration, Comics & 3D | @V_vekdubey | [Prompt](./a-glass-garden-overlooking-earth.md) |
+| 126 | Birds and luggage on a series of small cars | Illustration, Comics & 3D | u/Key-Account5259 | [Prompt](./birds-and-luggage-on-a-series-of-small-cars.md) |
+| 127 | Ramen noodles suspended above a bowl | Products & Commercial Photography | @pankajkumar_dev | [Case notes](./flying-ramen.md) |
+| 128 | Li Bai’s Bring in the Wine as a textbook page | Type, Posters & Editorial Design | @leo114119 | [Case notes](./li-bai-bring-in-the-wine.md) |
+| 129 | Nintendo characters on a figurine stand | Illustration, Comics & 3D | @yygqdkqk | [Case notes](./nintendo-figurines.md) |
+| 130 | Night Mooring by Maple Bridge with an ink landscape | Type, Posters & Editorial Design | @lingo24 | [Case notes](./maple-bridge.md) |
+| 131 | The Road to Shu in an illustrated poetry textbook | Type, Posters & Editorial Design | @meishengsimon | [Case notes](./the-road-to-shu.md) |
+| 132 | Ballad of the Long Song with small-print reading questions | Type, Posters & Editorial Design | @ysoke145 | [Case notes](./ballad-of-long-song.md) |
+| 133 | An illustrated field guide to the electric guitar | Type, Posters & Editorial Design | @GlennHasABeard | [Case notes](./electric-guitar-field-guide.md) |
+| 134 | A lion in evening light | 8K Upscale Studies | @WolfRiccardo | [Case notes](./lion-in-evening-light.md) |
+| 135 | A handheld RPG pixel-art tile sheet | Illustration, Comics & 3D | u/Reasonable_Tea_1229 | [Case notes](./handheld-rpg-tiles.md) |
+| 136 | A daylight city street portrait | Portraits & Photography | u/NTC21HD_ | [Case notes](./daylight-city-walk.md) |
+| 137 | An isolated figure from a layered landscape | Layers, Masks & Editing | Google DeepMind | [Case notes](./extracted-figure-layer.md) |
+| 138 | A lavender record sleeve with Instrument Serif lettering | Layers, Masks & Editing | Google DeepMind | [Case notes](./lavender-record-sleeve.md) |
+| 139 | Fire and smoke on the Flow canvas | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./transparent-flame-study.md) |
+| 140 | A jeweled mechanical butterfly | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./mechanical-butterfly.md) |
+| 141 | A sectional sofa recolored Klein blue | Layers, Masks & Editing | 数字生命卡兹克 | [Case notes](./klein-blue-sofa.md) |
+| 142 | Individual corn kernels in a segmentation map | 3D Perception & Segmentation | 数字生命卡兹克 | [Case notes](./corn-instance-masks.md) |
+| 143 | Gulab jamun served in a metal bowl | Products & Commercial Photography | @chaturvedikun | [Case notes](./gulab-jamun-served-in-a-metal-bowl.md) |
+| 144 | A black-and-white shōjo manga page | Illustration, Comics & 3D | @mitsumane_mb | [Case notes](./a-black-and-white-shojo-manga-page.md) |
+| 145 | Waving anime character sticker | Transparent PNG & Cutouts | @sweetmo24993389 | [Case notes](./waving-anime-character-sticker.md) |
+| 146 | A painted portrait for a book cover | Illustration, Comics & 3D | @augumenter | [Case notes](./a-painted-portrait-for-a-book-cover.md) |
+| 147 | Four dressed dogs against colored backdrops | Illustration, Comics & 3D | @petrovicsrb | [Case notes](./four-dressed-dogs-against-colored-backdrops.md) |
+| 148 | A sedan parked outside a modern house | Products & Commercial Photography | @Ufdcqg | [Case notes](./a-sedan-parked-outside-a-modern-house.md) |
+| 149 | A patterned tree in terracotta and blue | Illustration, Comics & 3D | @Goycifer | [Case notes](./a-patterned-tree-in-terracotta-and-blue.md) |
+| 150 | Aurora over an icy Svalbard fjord | Portraits & Photography | @RockGrokAI | [Case notes](./aurora-over-an-icy-svalbard-fjord.md) |
+| 151 | Red light on a foggy stairway | Portraits & Photography | @jerrod_lew | [Case notes](./red-light-on-a-foggy-stairway.md) |
+| 152 | Golden Gate Bridge at dusk | Portraits & Photography | @yash_patidar_ai | [Case notes](./golden-gate-bridge-at-dusk.md) |
+| 153 | A single banana in soft window light | Products & Commercial Photography | @review_71 | [Case notes](./a-single-banana-in-soft-window-light.md) |
+| 154 | An augmented-reality game inside a living room | Illustration, Comics & 3D | @RyanSael | [Case notes](./an-augmented-reality-game-inside-a-living-room.md) |
+| 155 | Hot-air balloons above a rocky valley | Portraits & Photography | @pankajkumar_dev | [Case notes](./hot-air-balloons-above-a-rocky-valley.md) |
+| 156 | Schoolgirl character turnaround sheet | Illustration, Comics & 3D | @1stLight_Ai | [Case notes](./schoolgirl-character-turnaround-sheet.md) |
+| 157 | Gizmo at a cluttered workbench | Illustration, Comics & 3D | u/Comfortable-Bar5024 | [Case notes](./gizmo-at-a-cluttered-workbench.md) |
