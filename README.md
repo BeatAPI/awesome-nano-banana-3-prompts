@@ -22,11 +22,11 @@ Open an image to inspect the lettering, composition or product detail. The newes
 
 ## Contents
 
-- [December 8 field tests](#december-8-field-tests) (9)
+- [December 8 field tests](#december-8-field-tests) (10)
 - [Editorial, Portraits & Photography](#editorial-portraits-photography) (18)
 - [Typography, Posters & Infographics](#typography-posters-infographics) (15)
 - [Product, E-Commerce & Precision Detail](#product-e-commerce-precision-detail) (13)
-- [Illustration, Comparisons & Creative Workflows](#illustration-comparisons-creative-workflows) (11)
+- [Illustration, Comparisons & Creative Workflows](#illustration-comparisons-creative-workflows) (10)
 - [Browse full prompt table](./prompts/README.md) (66)
 - [How to use these prompts](#how-to-use-these-prompts)
 - [More BeatAPI Prompt & Coding Galleries](#more-beatapi-prompt-coding-galleries)
@@ -51,6 +51,10 @@ Open an image to inspect the lettering, composition or product detail. The newes
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://beatapi.io/prompts/nano-banana-3/paris-candlelit-dinner-portrait?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/paris-candlelit-dinner-portrait-bbed7546c8d4.webp" alt="Candid candlelit Paris bistro portrait" width="100%"></a><br><a href="./prompts/paris-candlelit-dinner-portrait.md"><strong>Candid candlelit Paris bistro portrait</strong></a><br>
+<a href="https://x.com/zvx_exe/status/2130447580077469972">@zvx_exe</a> · <a href="https://beatapi.io/prompts/nano-banana-3/paris-candlelit-dinner-portrait?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/paris-candlelit-dinner-portrait.md">Full prompt</a><br><sub>photorealism · portrait</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/flying-ramen?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/flying-ramen-a96421493967.webp" alt="Ramen noodles suspended above a bowl" width="100%"></a><br><a href="./prompts/flying-ramen.md"><strong>Ramen noodles suspended above a bowl</strong></a><br>
 <a href="https://x.com/pankajkumar_dev/status/2130220589290029274">@pankajkumar_dev</a> · <a href="https://beatapi.io/prompts/nano-banana-3/flying-ramen?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/flying-ramen.md">Case notes</a><br><sub>food photography</sub>
 </td>
@@ -58,12 +62,12 @@ Open an image to inspect the lettering, composition or product detail. The newes
 <a href="https://beatapi.io/prompts/nano-banana-3/li-bai-bring-in-the-wine?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/li-bai-bring-in-the-wine-b72c5ef84705.webp" alt="Li Bai’s Bring in the Wine as a textbook page" width="100%"></a><br><a href="./prompts/li-bai-bring-in-the-wine.md"><strong>Li Bai’s Bring in the Wine as a textbook page</strong></a><br>
 <a href="https://x.com/leo114119/status/2130164486854340878">@leo114119</a> · <a href="https://beatapi.io/prompts/nano-banana-3/li-bai-bring-in-the-wine?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/li-bai-bring-in-the-wine.md">Case notes</a><br><sub>Chinese typography</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/nintendo-figurines?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/nintendo-figurines-cef2559e9d93.webp" alt="Nintendo characters on a figurine stand" width="100%"></a><br><a href="./prompts/nintendo-figurines.md"><strong>Nintendo characters on a figurine stand</strong></a><br>
 <a href="https://x.com/yygqdkqk/status/2130315215724224703">@yygqdkqk</a> · <a href="https://beatapi.io/prompts/nano-banana-3/nintendo-figurines?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/nintendo-figurines.md">Case notes</a><br><sub>figurines</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/maple-bridge?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/maple-bridge-b5dfbc90eb55.webp" alt="Night Mooring by Maple Bridge with an ink landscape" width="100%"></a><br><a href="./prompts/maple-bridge.md"><strong>Night Mooring by Maple Bridge with an ink landscape</strong></a><br>
 <a href="https://x.com/lingo24/status/2130208158769660191">@lingo24</a> · <a href="https://beatapi.io/prompts/nano-banana-3/maple-bridge?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/maple-bridge.md">Case notes</a><br><sub>illustrated poetry</sub>
@@ -72,10 +76,14 @@ Open an image to inspect the lettering, composition or product detail. The newes
 <a href="https://beatapi.io/prompts/nano-banana-3/the-road-to-shu?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/the-road-to-shu-f1a6407afa8f.webp" alt="The Road to Shu in an illustrated poetry textbook" width="100%"></a><br><a href="./prompts/the-road-to-shu.md"><strong>The Road to Shu in an illustrated poetry textbook</strong></a><br>
 <a href="https://x.com/meishengsimon/status/2130271172717593072">@meishengsimon</a> · <a href="https://beatapi.io/prompts/nano-banana-3/the-road-to-shu?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/the-road-to-shu.md">Case notes</a><br><sub>long-form text</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/ballad-of-long-song?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/ballad-of-long-song-181806a80a3f.webp" alt="Ballad of the Long Song with small-print reading questions" width="100%"></a><br><a href="./prompts/ballad-of-long-song.md"><strong>Ballad of the Long Song with small-print reading questions</strong></a><br>
 <a href="https://x.com/ysoke145/status/2130225506180325425">@ysoke145</a> · <a href="https://beatapi.io/prompts/nano-banana-3/ballad-of-long-song?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/ballad-of-long-song.md">Case notes</a><br><sub>small print</sub>
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -349,23 +357,20 @@ Open an image to inspect the lettering, composition or product detail. The newes
 <a href="https://x.com/heathergreen/status/2057978818460340719">@heathergreen</a> · <a href="https://beatapi.io/prompts/nano-banana-3/nb-young-girl-blue-hair-distressed-expression-stands?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/nb-young-girl-blue-hair-distressed-expression-stands.md">Full prompt</a><br><sub>creative · self-hosted</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/prompts/nano-banana-3/nb-youmind-22035-youmind-22035?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/da3dc378406a95cfd5294246df93ed1ad3c7fe674ba7448a0bff07905354ec58.webp" alt="Youmind 22035 Youmind 22035" width="100%"></a><br><a href="./prompts/nb-youmind-22035-youmind-22035.md"><strong>Youmind 22035 Youmind 22035</strong></a><br>
-<a href="https://x.com/NOBU79834619/status/2057788765922554026">@NOBU79834619</a> · <a href="https://beatapi.io/prompts/nano-banana-3/nb-youmind-22035-youmind-22035?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/nb-youmind-22035-youmind-22035.md">Full prompt</a><br><sub>creative · self-hosted</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/nb-youmind-22034-youmind-22034?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/b8f5050aa8fd07c9337346880d44e515000fb24bff2464a9222f90a12a90a954.webp" alt="Youmind 22034 Youmind 22034" width="100%"></a><br><a href="./prompts/nb-youmind-22034-youmind-22034.md"><strong>Youmind 22034 Youmind 22034</strong></a><br>
 <a href="https://x.com/NOBU79834619/status/2057632935193538600">@NOBU79834619</a> · <a href="https://beatapi.io/prompts/nano-banana-3/nb-youmind-22034-youmind-22034?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/nb-youmind-22034-youmind-22034.md">Full prompt</a><br><sub>creative · self-hosted</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/nb-youmind-22032-youmind-22032?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/6f54ff29ef49dff3df079c30366f01dd35fb811407af2b061d369d6b8485e048.webp" alt="Youmind 22032 Youmind 22032" width="100%"></a><br><a href="./prompts/nb-youmind-22032-youmind-22032.md"><strong>Youmind 22032 Youmind 22032</strong></a><br>
 <a href="https://x.com/NOBU79834619/status/2057635733008265407">@NOBU79834619</a> · <a href="https://beatapi.io/prompts/nano-banana-3/nb-youmind-22032-youmind-22032?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/nb-youmind-22032-youmind-22032.md">Full prompt</a><br><sub>creative · self-hosted</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beatapi.io/prompts/nano-banana-3/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts"><img src="https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/3b6189555aa67479e9e071541dd8ab6378aa20af0a7690579df81ad8a22f4b78.webp" alt="Amateur Subtle Blurry Selfie Delicious Stunning Italian" width="100%"></a><br><a href="./prompts/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.md"><strong>Amateur Subtle Blurry Selfie Delicious Stunning Italian</strong></a><br>
 <a href="https://x.com/KeorUnreal/status/2057753754703671789">@KeorUnreal</a> · <a href="https://beatapi.io/prompts/nano-banana-3/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompts">Gallery preview</a> · <a href="./prompts/nb-amateur-subtle-blurry-selfie-delicious-stunning-italian.md">Full prompt</a><br><sub>creative · self-hosted</sub>
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

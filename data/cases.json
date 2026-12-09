@@ -68,6 +68,31 @@
     "sha256": "168268a3bb73b8fe0251c604e6f50a9fae63c30aab6bfd59867fe4c8943a31c1"
   },
   {
+    "id": "paris-candlelit-dinner-portrait",
+    "slug": "paris-candlelit-dinner-portrait",
+    "title": "Candid candlelit Paris bistro portrait",
+    "titleZh": "巴黎烛光小酒馆 iPhone 抓拍人像",
+    "titleJa": "パリのキャンドル灯るビストロでの自然体ポートレート",
+    "categoryId": "field-tests",
+    "category": "December field tests",
+    "modelTag": "Nano Banana 3 (creator-reported)",
+    "tags": [
+      "photorealism",
+      "portrait",
+      "candid iPhone"
+    ],
+    "author": "@zvx_exe",
+    "sourceUrl": "https://x.com/zvx_exe/status/2130447580077469972",
+    "publishedAt": "Tue Dec 08 23:40:59 +0000 2026",
+    "prompt": "candid iPhone photo of a gorgeous woman in her 20s in a black satin slip dress at a candlelit table in an upscale Paris restaurant, holding a glass of red wine, gold jewelry, warm moody lighting, elegant and classy, looking just past the camera.",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/paris-candlelit-dinner-portrait-bbed7546c8d4.webp",
+    "width": 691,
+    "height": 925,
+    "sha256": "bbed7546c8d4fdbbd337fe3383c04c5e00ac2785e6dd44a6c95423794f6a0fae",
+    "promptEvidenceUrl": "https://x.com/zvx_exe/status/2130447683894775985",
+    "summary": "The first image in the comparison is labeled Nano Banana 3. The creator posted the [original prompt](https://x.com/zvx_exe/status/2130447683894775985) in a reply."
+  },
+  {
     "id": "flying-ramen",
     "slug": "flying-ramen",
     "title": "Ramen noodles suspended above a bowl",
@@ -1360,29 +1385,6 @@
     "width": 640,
     "height": 794,
     "sha256": "8f19bee8e8e45b4946b0c82969e8175874971853a8748e8964d93121d9f7a33f"
-  },
-  {
-    "id": "nb-youmind-22035-youmind-22035",
-    "slug": "nb-youmind-22035-youmind-22035",
-    "title": "Youmind 22035 Youmind 22035",
-    "titleZh": "《历史的妆容》四格漫画",
-    "categoryId": "creative-editing",
-    "category": "Creative & Illustration",
-    "modelTag": "Nano Banana",
-    "tags": [
-      "creative",
-      "self-hosted"
-    ],
-    "author": "@NOBU79834619",
-    "localPreview": "./assets/previews/nb-youmind-22035-youmind-22035.webp",
-    "prompt": "4コマ漫画\n\n{argument name=\"タイトル\" default=\"歴史のメイクアップ\"}\n\n{argument name=\"格言\" default=\"歴史とは勝者に寄って書かれるおとぎ話である\"}\n\nBy {argument name=\"作者\" default=\"ナポレオン\"}",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/archive/da3dc378406a95cfd5294246df93ed1ad3c7fe674ba7448a0bff07905354ec58.webp",
-    "sourceUrl": "https://x.com/NOBU79834619/status/2057788765922554026",
-    "publishedAt": "2026-05-22",
-    "titleJa": "「歴史のメイクアップ」の四コマ漫画",
-    "width": 640,
-    "height": 349,
-    "sha256": "da3dc378406a95cfd5294246df93ed1ad3c7fe674ba7448a0bff07905354ec58"
   },
   {
     "id": "nb-youmind-22034-youmind-22034",
