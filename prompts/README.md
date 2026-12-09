@@ -1,4 +1,4 @@
-# All 62 Cases — Nano Banana 3 Prompt Gallery
+# All 110 Cases — Nano Banana 3 Prompt Gallery
 
 Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Back to README](../README.md)
 
@@ -50,19 +50,67 @@ Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [B
 | 44 | VERTIGO in torn paper and ink | Type, Posters & Editorial Design | 数字生命卡兹克 | [Prompt](./vertigo-paper-collage.md) |
 | 45 | An obsidian astral coffer | Transparent PNG & Cutouts | 数字生命卡兹克 | [Prompt](./obsidian-star-chest.md) |
 | 46 | An odd-eyed white Persian cat | Transparent PNG & Cutouts | 数字生命卡兹克 | [Prompt](./odd-eyed-persian-cat.md) |
-| 47 | Ramen noodles suspended above a bowl | Products & Commercial Photography | @pankajkumar_dev | [Case notes](./flying-ramen.md) |
-| 48 | Li Bai’s Bring in the Wine as a textbook page | Type, Posters & Editorial Design | @leo114119 | [Case notes](./li-bai-bring-in-the-wine.md) |
-| 49 | Nintendo characters on a figurine stand | Illustration, Comics & 3D | @yygqdkqk | [Case notes](./nintendo-figurines.md) |
-| 50 | Night Mooring by Maple Bridge with an ink landscape | Type, Posters & Editorial Design | @lingo24 | [Case notes](./maple-bridge.md) |
-| 51 | The Road to Shu in an illustrated poetry textbook | Type, Posters & Editorial Design | @meishengsimon | [Case notes](./the-road-to-shu.md) |
-| 52 | Ballad of the Long Song with small-print reading questions | Type, Posters & Editorial Design | @ysoke145 | [Case notes](./ballad-of-long-song.md) |
-| 53 | An illustrated field guide to the electric guitar | Type, Posters & Editorial Design | @GlennHasABeard | [Case notes](./electric-guitar-field-guide.md) |
-| 54 | A lion in evening light | 8K Upscale Studies | @WolfRiccardo | [Case notes](./lion-in-evening-light.md) |
-| 55 | A handheld RPG pixel-art tile sheet | Illustration, Comics & 3D | u/Reasonable_Tea_1229 | [Case notes](./handheld-rpg-tiles.md) |
-| 56 | A daylight city street portrait | Portraits & Photography | u/NTC21HD_ | [Case notes](./daylight-city-walk.md) |
-| 57 | An isolated figure from a layered landscape | Layers, Masks & Editing | Google DeepMind | [Case notes](./extracted-figure-layer.md) |
-| 58 | A lavender record sleeve with Instrument Serif lettering | Layers, Masks & Editing | Google DeepMind | [Case notes](./lavender-record-sleeve.md) |
-| 59 | Fire and smoke on the Flow canvas | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./transparent-flame-study.md) |
-| 60 | A jeweled mechanical butterfly | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./mechanical-butterfly.md) |
-| 61 | A sectional sofa recolored Klein blue | Layers, Masks & Editing | 数字生命卡兹克 | [Case notes](./klein-blue-sofa.md) |
-| 62 | Individual corn kernels in a segmentation map | 3D Perception & Segmentation | 数字生命卡兹克 | [Case notes](./corn-instance-masks.md) |
+| 47 | Rain-slicked street portrait with inflated bubble lettering | Portraits & Photography | Google Cloud | [Prompt](./devs-guide-street-bubble-type.md) |
+| 48 | Die-cut launching rocket sticker on true RGBA alpha | Transparent PNG & Cutouts | Google Cloud | [Prompt](./devs-guide-rocket-sticker-rgba.md) |
+| 49 | Search-grounded 21:9 typographic flyer for Cloud Next 2027 | Type, Posters & Editorial Design | Google Cloud | [Prompt](./devs-guide-cloud-next-flyer.md) |
+| 50 | Bounded leather tote stripe edit with a binary PNG mask | Layers, Masks & Editing | Google Cloud | [Prompt](./devs-guide-bag-binary-mask.md) |
+| 51 | Six-layer apartment living room decomposition with RGBA cutouts | Layers, Masks & Editing | Google Cloud | [Prompt](./devs-guide-living-room-layers.md) |
+| 52 | Editable layered SVG winter cover for VIBE magazine | Editable SVG & Typography | Google Cloud | [Prompt](./devs-guide-vibe-layered-svg.md) |
+| 53 | Submerged brutalist museum luxury fashion editorial | Portraits & Photography | fal | [Prompt](./fal-brutalist-museum-fashion.md) |
+| 54 | Blue-Hour Harbor Portrait | Portraits & Photography | @halshin (hal-shin) | [Prompt](./halshin-01-icelandic-fisherman.md) |
+| 55 | 1968 Swiss Exhibition Poster | Type, Posters & Editorial Design | @halshin (hal-shin) | [Prompt](./halshin-02-swiss-poster.md) |
+| 56 | High-CTR Tech YouTube Thumbnail | Type, Posters & Editorial Design | @halshin (hal-shin) | [Prompt](./halshin-03-youtube-thumbnail.md) |
+| 57 | Espresso Machine Cutaway Blueprint | Science & Natural History | @halshin (hal-shin) | [Prompt](./halshin-04-espresso-cutaway.md) |
+| 58 | Cantilevered Concrete & Glass Library | Portraits & Photography | @halshin (hal-shin) | [Prompt](./halshin-05-brutalist-library.md) |
+| 59 | Macro Tonkotsu Ramen Physics | Products & Commercial Photography | @halshin (hal-shin) | [Prompt](./halshin-06-tonkotsu-ramen.md) |
+| 60 | Steampunk Watchmaker Cutaway Diorama | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-07-steampunk-diorama.md) |
+| 61 | Pocket Modular Synthesizer | Products & Commercial Photography | @halshin (hal-shin) | [Prompt](./halshin-08-modular-synth.md) |
+| 62 | Hand-Painted Seaside Rail Station | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-09-seaside-train-anime.md) |
+| 63 | Chiaroscuro Astronomer-Knight Oil Painting | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-10-astronomer-knight.md) |
+| 64 | 2089 Neo-Tokyo Rain Market | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-11-neotokyo-alley.md) |
+| 65 | 4-Panel Pancake Disaster Comic Strip | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-12-pancake-comic.md) |
+| 66 | Exact Counting & Color-Binding Tabletop | 3D Perception & Segmentation | @halshin (hal-shin) | [Prompt](./halshin-13-spatial-counting.md) |
+| 67 | Lisbon Tram 28 Travel Sketchbook | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-14-lisbon-sketchbook.md) |
+| 68 | Dark-Mode SaaS Analytics Dashboard | Type, Posters & Editorial Design | @halshin (hal-shin) | [Prompt](./halshin-15-fintech-ui-dashboard.md) |
+| 69 | Salt Flat Doorway to the Ocean | Portraits & Photography | @halshin (hal-shin) | [Prompt](./halshin-16-surreal-ocean-door.md) |
+| 70 | Backlit Layered Paper-Cut Shadowbox | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-17-papercut-shadowbox.md) |
+| 71 | 19th-Century Natural History Plate | Science & Natural History | @halshin (hal-shin) | [Prompt](./halshin-18-jellyfish-lithograph.md) |
+| 72 | Titan Orbital Ring Elevator | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-19-titan-orbital-elevator.md) |
+| 73 | 3-Color Risograph Record Shop Zine | Type, Posters & Editorial Design | @halshin (hal-shin) | [Prompt](./halshin-20-risograph-record-shop.md) |
+| 74 | Designer Blind-Box Vinyl Toy | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-21-red-panda-vinyl-toy.md) |
+| 75 | Modernist Escher Impossible Courtyard | Portraits & Photography | @halshin (hal-shin) | [Prompt](./halshin-22-escher-courtyard.md) |
+| 76 | High-Speed Golden-Hour Barrel Wave | Portraits & Photography | @halshin (hal-shin) | [Prompt](./halshin-23-surfer-barrel-wave.md) |
+| 77 | Kiri Matcha Brand Identity Flat-Lay | Products & Commercial Photography | @halshin (hal-shin) | [Prompt](./halshin-24-matcha-brand-flatlay.md) |
+| 78 | Relighting & Blizzard Season Swap | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-25-edit-winter-blizzard.md) |
+| 79 | Surgical Hardware Color & OLED Text Edit | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-26-edit-synth-hardware.md) |
+| 80 | Identity-Locked Wardrobe & Eyeglasses Edit | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-27-edit-portrait-wardrobe.md) |
+| 81 | 2-Image Scene & Product Compositing | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-28-multi-ref-composite.md) |
+| 82 | Empty Room → Warm Japandi Living Room | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-29-staging-japandi.md) |
+| 83 | Same Empty Room → Moody Mid-Century Lounge | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-30-staging-midcentury.md) |
+| 84 | 1980s House → Pacific Northwest Modern Remodel | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-31-staging-house-exterior.md) |
+| 85 | How an LLM Predicts the Next Word | Science & Natural History | @halshin (hal-shin) | [Prompt](./halshin-32-infographic-llm-token.md) |
+| 86 | The Espresso Ratio Cheat-Sheet | Science & Natural History | @halshin (hal-shin) | [Prompt](./halshin-33-infographic-coffee-ratios.md) |
+| 87 | Kyoto in 48 Hours — Illustrated Map | Science & Natural History | @halshin (hal-shin) | [Prompt](./halshin-34-infographic-kyoto-map.md) |
+| 88 | 9-Frame Claymation Loop (3×3 Sprite Sheet) | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-35-stopmotion-sprite-grid.md) |
+| 89 | Rough Napkin Sketch → Photoreal Industrial Render | Products & Commercial Photography | @halshin (hal-shin) | [Prompt](./halshin-37-sketch-to-render.md) |
+| 90 | Animation Studio Character Turnaround Sheet | Illustration, Comics & 3D | @halshin (hal-shin) | [Prompt](./halshin-38-character-turnaround.md) |
+| 91 | 180° Back-Side Camera Orbit of Existing Diorama | 3D Perception & Segmentation | @halshin (hal-shin) | [Prompt](./halshin-39-camera-orbit-180.md) |
+| 92 | 3D-Printed Hardware Exploded Assembly Sheet | Products & Commercial Photography | @halshin (hal-shin) | [Prompt](./halshin-40-3dprint-exploded.md) |
+| 93 | 1920s Damaged Photo Restoration & Colorization | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-41-photo-restoration.md) |
+| 94 | Composition-Locked Photo → Ukiyo-e Woodblock Print | Layers, Masks & Editing | @halshin (hal-shin) | [Prompt](./halshin-42-style-transfer-ukiyoe.md) |
+| 95 | Ramen noodles suspended above a bowl | Products & Commercial Photography | @pankajkumar_dev | [Case notes](./flying-ramen.md) |
+| 96 | Li Bai’s Bring in the Wine as a textbook page | Type, Posters & Editorial Design | @leo114119 | [Case notes](./li-bai-bring-in-the-wine.md) |
+| 97 | Nintendo characters on a figurine stand | Illustration, Comics & 3D | @yygqdkqk | [Case notes](./nintendo-figurines.md) |
+| 98 | Night Mooring by Maple Bridge with an ink landscape | Type, Posters & Editorial Design | @lingo24 | [Case notes](./maple-bridge.md) |
+| 99 | The Road to Shu in an illustrated poetry textbook | Type, Posters & Editorial Design | @meishengsimon | [Case notes](./the-road-to-shu.md) |
+| 100 | Ballad of the Long Song with small-print reading questions | Type, Posters & Editorial Design | @ysoke145 | [Case notes](./ballad-of-long-song.md) |
+| 101 | An illustrated field guide to the electric guitar | Type, Posters & Editorial Design | @GlennHasABeard | [Case notes](./electric-guitar-field-guide.md) |
+| 102 | A lion in evening light | 8K Upscale Studies | @WolfRiccardo | [Case notes](./lion-in-evening-light.md) |
+| 103 | A handheld RPG pixel-art tile sheet | Illustration, Comics & 3D | u/Reasonable_Tea_1229 | [Case notes](./handheld-rpg-tiles.md) |
+| 104 | A daylight city street portrait | Portraits & Photography | u/NTC21HD_ | [Case notes](./daylight-city-walk.md) |
+| 105 | An isolated figure from a layered landscape | Layers, Masks & Editing | Google DeepMind | [Case notes](./extracted-figure-layer.md) |
+| 106 | A lavender record sleeve with Instrument Serif lettering | Layers, Masks & Editing | Google DeepMind | [Case notes](./lavender-record-sleeve.md) |
+| 107 | Fire and smoke on the Flow canvas | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./transparent-flame-study.md) |
+| 108 | A jeweled mechanical butterfly | Transparent PNG & Cutouts | 数字生命卡兹克 | [Case notes](./mechanical-butterfly.md) |
+| 109 | A sectional sofa recolored Klein blue | Layers, Masks & Editing | 数字生命卡兹克 | [Case notes](./klein-blue-sofa.md) |
+| 110 | Individual corn kernels in a segmentation map | 3D Perception & Segmentation | 数字生命卡兹克 | [Case notes](./corn-instance-masks.md) |

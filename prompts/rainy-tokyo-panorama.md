@@ -25,4 +25,4 @@ An ultra-wide 4:1 panoramic website hero banner of a rain-slicked Tokyo cyberpun
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Back to gallery](../README.md)

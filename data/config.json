@@ -1,7 +1,7 @@
 {
   "repoName": "awesome-nano-banana-3-prompts",
   "name": "Nano Banana 3 Prompt Gallery",
-  "primaryCtaUrl": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts",
+  "primaryCtaUrl": "https://beatapi.io/nano-banana-3-api",
   "categories": [
     {
       "id": "type-design",
@@ -62,7 +62,7 @@
     "ctaLinks": [
       {
         "label": "Explore Nano Banana 3 API",
-        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/nano-banana-3-api"
       },
       {
         "label": "Live Prompt Gallery",
@@ -133,7 +133,7 @@
     },
     "heroVideo": {
       "url": "https://youtu.be/Vj1tzSlZfdU",
-      "cover": "./assets/nano-banana-3-demo.webp",
+      "cover": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/nano-banana-3-demo-21021b06cc58.webp",
       "label": "Watch the 52-second Nano Banana 3 gallery demo on YouTube"
     }
   },
@@ -145,7 +145,7 @@
     "ctaLinks": [
       {
         "label": "查看 Nano Banana 3 API",
-        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/nano-banana-3-api"
       },
       {
         "label": "官网提示词画廊",
