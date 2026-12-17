@@ -861,7 +861,7 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 ## 更多 BeatAPI 提示词与编程画廊
 
 - [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Pure Claude Opus 5.6 WebGPU, Three.js & SVG creative coding sightings
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
 - [Awesome AI Games (277+ Playable Multi-Model Games)](https://github.com/BeatAPI/awesome-ai-games) — 135 directly playable browser games + 100% free prompts across Fable 5.2, Astra 6.2, Gemini 4 & Opus 5.5
@@ -871,3 +871,9 @@ Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。
 ## 版权与署名说明
 
 图片与提示词的权利归原权利人；BeatAPI 托管 WebP 预览并维护目录。详见[许可与署名](./LICENSE.md)。
+
+## 下一代追踪：Claude Opus 5.6
+
+- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪
+- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
+- **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用

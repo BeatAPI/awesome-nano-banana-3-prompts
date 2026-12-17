@@ -861,7 +861,7 @@ Nano Banana 3 examples with creator credits, original prompts when available, an
 ## More BeatAPI Prompt & Coding Galleries
 
 - [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Pure Claude Opus 5.6 WebGPU, Three.js & SVG creative coding sightings
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
 - [Awesome AI Games (277+ Playable Multi-Model Games)](https://github.com/BeatAPI/awesome-ai-games) — 135 directly playable browser games + 100% free prompts across Fable 5.2, Astra 6.2, Gemini 4 & Opus 5.5
@@ -871,3 +871,9 @@ Nano Banana 3 examples with creator credits, original prompts when available, an
 ## Credits & License
 
 Creator prompts and images retain their original rights. BeatAPI hosts the WebP previews and maintains the catalog. [License and attribution](./LICENSE.md).
+
+## Next-Gen Watchlist: Claude Opus 5.6
+
+- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker
+- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
+- **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap
