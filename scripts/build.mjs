@@ -189,6 +189,9 @@ function buildReadme(lang) {
     `## ${isZh ? '下一代追踪：Claude Opus 5.6' : 'Next-Gen Watchlist: Claude Opus 5.6'}`,
     '',
     isZh
+      ? '- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 上线进度追踪与统一 API 入口'
+      : '- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — Day-1 availability tracker & unified API access',
+    isZh
       ? '- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪'
       : '- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker',
     isZh
