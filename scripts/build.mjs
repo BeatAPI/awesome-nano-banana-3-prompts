@@ -238,11 +238,11 @@ function buildReadme(lang) {
       ? '- **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多图参考链路'
       : '- **ComfyUI Custom Nodes:** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 multi-reference workflows',
     '',
-    `## ${isZh ? '即将上线 BeatAPI：Seedance 2.6 与 Seedance 2.6 Flash' : 'Launching Soon on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash'}`,
+    `## ${isZh ? 'BeatAPI 已上线：Seedance 2.6 与 Seedance 2.6 Flash' : 'LIVE Now on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash'}`,
     '',
     isZh
-      ? '- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk 官方规格已确认（Flagship：4–30s、720p/1080p/原生 4K、最多 50 路参考、新增 Video Edit & Extend；Flash：4–30s、720p/1080p、最多 20 路参考；BeatAPI 网关即将上线）'
-      : '- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; BeatAPI gateway Coming Soon)',
+      ? '- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk 官方规格已确认（Flagship：4–30s、720p/1080p/原生 4K、最多 50 路参考、新增 Video Edit & Extend；Flash：4–30s、720p/1080p、最多 20 路参考；现已上线 LIVE now（限时 8 折，较官方挂牌价省 20%）· [接口文档](https://docs.beatapi.io/api-reference/video-api/seedance-2-6)）'
+      : '- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; LIVE now (20% off launch pricing) · [API Docs](https://docs.beatapi.io/api-reference/video-api/seedance-2-6))',
     isZh
       ? '- **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线'
       : '- **Prompt Gallery & Live Baselines:** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — real Seedance 2.6 showcases + Seedance 2.5 & HappyWan live baselines',
