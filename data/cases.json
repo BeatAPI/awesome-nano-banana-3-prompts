@@ -1,29 +1,5 @@
 [
   {
-    "id": "frequency-festival-svg",
-    "slug": "frequency-festival-svg",
-    "title": "Frequency 2026 layered festival poster",
-    "titleZh": "Frequency 2026 分层音乐节海报",
-    "titleJa": "Frequency 2026のレイヤー付きポスター",
-    "categoryId": "svg",
-    "category": "Editable SVG & Typography",
-    "modelTag": "Nano Banana 3 (fal public example)",
-    "tags": [
-      "Type, Posters & Editorial Design"
-    ],
-    "author": "fal",
-    "sourceUrl": "https://fal.ai/models/google/nano-banana-3/svg-layering",
-    "publishedAt": "",
-    "prompt": "A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography \"FREQUENCY 2026\", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements.",
-    "promptEvidenceUrl": "https://fal.ai/models/google/nano-banana-3/svg-layering",
-    "summary": "The source provides the editable SVG and a rendered PNG. This gallery displays the WebP preview. The original layered file and its matching preview are linked from the source.",
-    "imageSource": "https://v3b.fal.media/files/b/0ab5a096/cQZpab9JkdqTA1SNmCyas_Y98nkaNg.png",
-    "width": 900,
-    "height": 1200,
-    "sha256": "2ea9afc77e0f8d6e23627f477c3bc66e2df5b498fe32078dc5faabc93aca41cb",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/frequency-festival-svg-2ea9afc77e0f.webp"
-  },
-  {
     "id": "cold-brew-four-layers",
     "slug": "cold-brew-four-layers",
     "title": "A cold brew poster in four aligned layers",
@@ -1320,30 +1296,6 @@
     "height": 997,
     "sha256": "7b54647dbbe4c9c6fa2cf413cbdad327b70d10187bd2e130c3998405e289baad",
     "id": "devs-guide-vibe-layered-svg"
-  },
-  {
-    "slug": "fal-brutalist-museum-fashion",
-    "title": "Submerged brutalist museum luxury fashion editorial",
-    "titleZh": "水下粗野主义美术馆红丝绸高定时装大片",
-    "titleJa": "水没したブルータリズム美術館のファッション写真",
-    "categoryId": "photography",
-    "category": "Portraits & Photography",
-    "modelTag": "Nano Banana 3 (fal public example)",
-    "author": "fal",
-    "sourceUrl": "https://fal.ai/models/google/nano-banana-3/examples",
-    "promptEvidenceUrl": "https://fal.ai/models/google/nano-banana-3/examples",
-    "publishedAt": "2026-12-08",
-    "prompt": "A surreal luxury fashion editorial set inside a monumental brutalist museum partially submerged in still turquoise water. A woman wearing an architectural crimson silk gown stands on a narrow concrete platform, surrounded by enormous sculptural arches and floating translucent glass spheres. The flowing fabric contrasts with the rigid geometry of the architecture. Dramatic directional sunlight creates intricate reflections and elongated shadows across the walls. Asymmetric wide-angle composition, refined color palette of vermilion, turquoise, sandstone and deep shadow, realistic fabric physics, subtle analog film grain, and exceptional material detail. High-end contemporary fashion photography with cinematic art direction, dreamlike atmosphere, and photorealistic execution.",
-    "summary": "Official fal google/nano-banana-3 public example (Request 01a256e5) testing directional water reflections, silk fabric physics, and architectural scale.",
-    "imageSource": "https://v3b.fal.media/files/b/0ab5a11b/hG0Ezmn5XAvemMv953z_-_VAQPuF4M.png",
-    "tags": [
-      "Portraits & Photography"
-    ],
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/fal-brutalist-museum-fashion-169260cef20d.webp",
-    "width": 4096,
-    "height": 4096,
-    "sha256": "169260cef20d99f3670f83490ff793b13abfd02d41ea5da2c03d9ace7a9d09c2",
-    "id": "fal-brutalist-museum-fashion"
   },
   {
     "slug": "halshin-01-icelandic-fisherman",
@@ -3098,40 +3050,6 @@
     "promptEvidenceUrl": "https://x.com/V_vekdubey/status/2130372963467931693"
   },
   {
-    "id": "birds-and-luggage-on-a-series-of-small-cars",
-    "slug": "birds-and-luggage-on-a-series-of-small-cars",
-    "title": "Birds and luggage on a series of small cars",
-    "titleZh": "不同小车上的鸟与行李",
-    "titleJa": "小さな車に鳥と荷物を載せた連作",
-    "categoryId": "illustration",
-    "category": "Illustration, Comics & 3D",
-    "modelTag": "Nano Banana 3 (creator-reported)",
-    "author": "u/Key-Account5259",
-    "sourceUrl": "https://www.reddit.com/r/nanobanana/comments/1yg89nd/nanobanana_3_reference_image_and_result/",
-    "publishedAt": "2026-12-08",
-    "prompt": "Make a series of different birds, cars and baggage (US, European, Chinese, Indian, Vietnamese etc)",
-    "imageSource": "https://i.redd.it/6lmr2bl6he6i1.jpeg",
-    "tags": [
-      "Illustration, Comics & 3D"
-    ],
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/birds-and-luggage-on-a-series-of-small-cars-53b8e0e00cd8.webp",
-    "width": 2720,
-    "height": 1530,
-    "sha256": "53b8e0e00cd871d984de1cb235f3b6667910da0ae53e555e70fdc15c6ee13753",
-    "promptEvidenceUrl": "https://www.reddit.com/r/nanobanana/comments/1yg89nd/nanobanana_3_reference_image_and_result/",
-    "references": [
-      {
-        "kind": "image",
-        "url": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/birds-and-luggage-car-reference-a49348e653dc.webp",
-        "sourceUrl": "https://i.redd.it/ugc6s8xyge6i1.jpeg",
-        "width": 750,
-        "height": 537,
-        "sha256": "a49348e653dcad57240b5d743aaffd21762e5a969c09980f312e4200e44c8af2",
-        "alt": "Creator’s reference photo of birds beside a luggage-laden yellow car"
-      }
-    ]
-  },
-  {
     "id": "flying-ramen",
     "slug": "flying-ramen",
     "title": "Ramen noodles suspended above a bowl",
@@ -3302,52 +3220,6 @@
     "height": 2304,
     "sha256": "cf17418fe256063517b7b5f7cfff4d3d32cbdbffe9c2289850b0d0c8d3cca4c8",
     "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/lion-in-evening-light-cf17418fe256.webp"
-  },
-  {
-    "id": "handheld-rpg-tiles",
-    "slug": "handheld-rpg-tiles",
-    "title": "A handheld RPG pixel-art tile sheet",
-    "titleZh": "掌机角色扮演游戏像素素材表",
-    "titleJa": "携帯ゲーム風のドット絵タイル",
-    "categoryId": "illustration",
-    "category": "Illustration, Comics & 3D",
-    "modelTag": "Nano Banana 3 (creator-reported)",
-    "tags": [
-      "Illustration, Comics & 3D"
-    ],
-    "author": "u/Reasonable_Tea_1229",
-    "sourceUrl": "https://www.reddit.com/r/GeminiAI/comments/1yg3ixx/nano_banana_3_seems_great/",
-    "publishedAt": "2026-12-08T17:48:57.312000+0000",
-    "prompt": "",
-    "summary": "",
-    "imageSource": "https://i.redd.it/ca1y7kakid6i1.jpeg",
-    "width": 2720,
-    "height": 1530,
-    "sha256": "92f46483fffee607d738f25cf8eedf5ddffd2a14ab128693bce66fbdd0148ad9",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/handheld-rpg-tiles-92f46483fffe.webp"
-  },
-  {
-    "id": "daylight-city-walk",
-    "slug": "daylight-city-walk",
-    "title": "A daylight city street portrait",
-    "titleZh": "白日城市街头人像",
-    "titleJa": "昼の街を歩く人物",
-    "categoryId": "photography",
-    "category": "Portraits & Photography",
-    "modelTag": "Nano Banana 3 (creator-reported)",
-    "tags": [
-      "Portraits & Photography"
-    ],
-    "author": "u/NTC21HD_",
-    "sourceUrl": "https://www.reddit.com/r/GeminiAI/comments/1ygarxd/2_simple_prompts_nano_banana_21_first_2_vs_nano/",
-    "publishedAt": "2026-12-08T22:54:28.730000+0000",
-    "prompt": "",
-    "summary": "",
-    "imageSource": "https://i.redd.it/mwaecni21f6i1.jpeg",
-    "width": 864,
-    "height": 1152,
-    "sha256": "c6539b26caa7e2df412bc62a2773a91a1e2c97e1a857acaace21983d00f7ac71",
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/daylight-city-walk-c6539b26caa7.webp"
   },
   {
     "id": "extracted-figure-layer",
@@ -3811,29 +3683,6 @@
     "width": 2720,
     "height": 1530,
     "sha256": "6b7224990434225f94e08c555125344b1d856617d878347c4db7e2e162e54c6a",
-    "summary": "The creator posted this image without the complete generation prompt."
-  },
-  {
-    "id": "gizmo-at-a-cluttered-workbench",
-    "slug": "gizmo-at-a-cluttered-workbench",
-    "title": "Gizmo at a cluttered workbench",
-    "titleZh": "工作台前的小魔怪吉兹莫",
-    "titleJa": "道具の並ぶ作業台のギズモ",
-    "categoryId": "illustration",
-    "category": "Illustration, Comics & 3D",
-    "modelTag": "Nano Banana 3 (creator-reported)",
-    "author": "u/Comfortable-Bar5024",
-    "sourceUrl": "https://www.reddit.com/r/aiArt/comments/1yggm1o/gremlin_gizmo/",
-    "publishedAt": "2026-12-09",
-    "prompt": "",
-    "imageSource": "https://i.redd.it/vlbutljxgg6i1.jpeg",
-    "tags": [
-      "Illustration, Comics & 3D"
-    ],
-    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/nano-banana-3/gizmo-at-a-cluttered-workbench-2668ee5f81d2.webp",
-    "width": 2048,
-    "height": 2048,
-    "sha256": "2668ee5f81d2224dc0276f2ca3ec8b831b53dff3e4a4ed42761647fc4c5153fe",
     "summary": "The creator posted this image without the complete generation prompt."
   }
 ]

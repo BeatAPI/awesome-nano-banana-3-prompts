@@ -25,4 +25,4 @@ A razor-sharp studio technical exploded-view assembly diagram of a custom 3D-pri
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Live Prompt Gallery](https://beatapi.io/nano-banana-3-prompts) · [Back to gallery](../README.md)

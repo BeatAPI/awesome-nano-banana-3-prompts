@@ -25,4 +25,4 @@ A crisp, publication-ready modern editorial vertical infographic on warm alabast
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Live Prompt Gallery](https://beatapi.io/nano-banana-3-prompts) · [Back to gallery](../README.md)

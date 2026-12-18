@@ -36,4 +36,4 @@ render_editorial_art(Minimalist_Visual_Pun())
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Live Prompt Gallery](https://beatapi.io/nano-banana-3-prompts) · [Back to gallery](../README.md)

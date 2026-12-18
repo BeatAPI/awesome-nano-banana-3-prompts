@@ -21,4 +21,4 @@ Create a photorealistic eye-level photograph, vertical 4:5 aspect ratio, of a 23
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Live Prompt Gallery](https://beatapi.io/nano-banana-3-prompts) · [Back to gallery](../README.md)

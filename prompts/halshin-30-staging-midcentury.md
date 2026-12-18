@@ -25,4 +25,4 @@ Virtually stage this exact empty living room as a rich, cozy Mid-Century Modern 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/nano-banana-3-api) · [Live Prompt Gallery](https://beatapi.io/nano-banana-3-prompts) · [Back to gallery](../README.md)
