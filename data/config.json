@@ -101,6 +101,14 @@
       {
         "label": "Hugging Face MCP Space",
         "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+      },
+      {
+        "label": "RapidAPI",
+        "url": "https://rapidapi.com/kh844257437/api/nano-banana-3-api-ai-image-generator-editor-8k1"
+      },
+      {
+        "label": "Apify",
+        "url": "https://apify.com/beatapi/beatapi-nano-banana-3"
       }
     ],
     "trackerTable": {
