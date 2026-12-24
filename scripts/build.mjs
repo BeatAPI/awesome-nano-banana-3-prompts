@@ -224,8 +224,8 @@ function buildReadme(lang) {
     `## ${isZh ? '现已上线 BeatAPI：Claude Opus 5.6 与 Sonnet 5.6（立省 65%）' : 'LIVE Now on BeatAPI: Claude Opus 5.6 & Sonnet 5.6 (65% Off)'}`,
     '',
     isZh
-      ? '- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65% · [Claude Messages API 文档](https://docs.beatapi.io/api-reference/text-api/claude-messages)）'
-      : '- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages))',
+      ? '- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65% · [Claude Messages API 文档](https://beatapi.io/docs/api-reference/text-api/claude-messages)）'
+      : '- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://beatapi.io/docs/api-reference/text-api/claude-messages))',
     isZh
       ? '- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化纯代码与 WebGPU 精选案例'
       : '- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI',
@@ -239,11 +239,11 @@ function buildReadme(lang) {
     `## ${isZh ? '现已上线 BeatAPI：Muse Video 2（$0.01/秒）与 Muse Image 2（$0.008/张）' : 'Live Now on BeatAPI: Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img)'}`,
     '',
     isZh
-      ? '- **Muse Video 2 API（$0.01/秒 · 对比 Meta 官价省 87.5%）：** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api)（[API 文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2)） — 4–30 秒 720p 原生同步音频，支持 1–10 张 `reference_images`'
-      : '- **Muse Video 2 API ($0.01/s · 87.5% off Meta official):** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api) ([API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2)) — 4–30s 720p with native synced audio & up to 10 `reference_images`',
+      ? '- **Muse Video 2 API（$0.01/秒 · 对比 Meta 官价省 87.5%）：** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api)（[API 文档](https://beatapi.io/docs/api-reference/video-api/muse-video-2)） — 4–30 秒 720p 原生同步音频，支持 1–10 张 `reference_images`'
+      : '- **Muse Video 2 API ($0.01/s · 87.5% off Meta official):** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api) ([API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2)) — 4–30s 720p with native synced audio & up to 10 `reference_images`',
     isZh
-      ? '- **Muse Image 2 API（$0.008/张 全画幅同价）：** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api)（[API 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2)） — 高清生图与多轮 `images` 精准编辑'
-      : '- **Muse Image 2 API ($0.008/img flat):** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api) ([API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2)) — high-res generation & multi-turn editing via `images`',
+      ? '- **Muse Image 2 API（$0.008/张 全画幅同价）：** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api)（[API 文档](https://beatapi.io/docs/api-reference/image-api/muse-image-2)） — 高清生图与多轮 `images` 精准编辑'
+      : '- **Muse Image 2 API ($0.008/img flat):** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api) ([API Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2)) — high-res generation & multi-turn editing via `images`',
     isZh
       ? '- **开源画廊与 API 起步包：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)'
       : '- **Prompt Gallery & Starter Kit:** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)',
@@ -254,8 +254,8 @@ function buildReadme(lang) {
     `## ${isZh ? 'BeatAPI 已上线：Seedance 2.6 与 Seedance 2.6 Flash' : 'LIVE Now on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash'}`,
     '',
     isZh
-      ? '- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk 官方规格已确认（Flagship：4–30s、720p/1080p/原生 4K、最多 50 路参考、新增 Video Edit & Extend；Flash：4–30s、720p/1080p、最多 20 路参考；现已上线 LIVE now（限时 8 折，较官方挂牌价省 20%）· [接口文档](https://docs.beatapi.io/api-reference/video-api/seedance-2-6)）'
-      : '- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; LIVE now (20% off launch pricing) · [API Docs](https://docs.beatapi.io/api-reference/video-api/seedance-2-6))',
+      ? '- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk 官方规格已确认（Flagship：4–30s、720p/1080p/原生 4K、最多 50 路参考、新增 Video Edit & Extend；Flash：4–30s、720p/1080p、最多 20 路参考；现已上线 LIVE now（限时 8 折，较官方挂牌价省 20%）· [接口文档](https://beatapi.io/docs/api-reference/video-api/seedance-2-6)）'
+      : '- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; LIVE now (20% off launch pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/seedance-2-6))',
     isZh
       ? '- **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线'
       : '- **Prompt Gallery & Live Baselines:** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — real Seedance 2.6 showcases + Seedance 2.5 & HappyWan live baselines',
