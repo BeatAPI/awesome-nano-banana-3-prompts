@@ -60,15 +60,15 @@
     "title": "Nano Banana 3 API & Prompt Gallery",
     "tagline": "Nano Banana 3 examples with creator credits, original prompts when available, and WebP previews. Inspect four layers of a cold brew poster, compare a transparent sticker’s edges, or inspect layered editable SVG designs.",
     "statusBadge": "Nano Banana 3 · December 9, 2026 (Beijing)",
-    "statusNote": "[Google DeepMind announced the rollout](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) on December 8 in the US. The official Google model ID is `gemini-nano-banana-3`. Google lists the same 1K price as Nano Banana 2.1. [Google Cloud pricing announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3). [View Nano Banana 3 API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts).",
+    "statusNote": "[Google DeepMind announced the rollout](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) on December 8 in the US. The official Google model ID is `gemini-nano-banana-3`. Google lists the same 1K price as Nano Banana 2.1. [Google Cloud pricing announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3). [View Nano Banana 3 API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts).",
     "ctaLinks": [
       {
         "label": "Live Prompt Gallery",
-        "url": "https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "Use Nano Banana 3 API",
-        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "52s YouTube Demo",
@@ -76,31 +76,31 @@
       },
       {
         "label": "Release Guide",
-        "url": "https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "nano-banana-3-api",
-        "url": "https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "nano-banana-3-mcp",
-        "url": "https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "n8n-nodes-nano-banana-3",
-        "url": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "nano-banana-3-comfyui",
-        "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "Hugging Face Dataset",
-        "url": "https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "Hugging Face MCP Space",
-        "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "RapidAPI",
@@ -134,27 +134,27 @@
     },
     "howToUse": [
       "Open the creator link to inspect the source. Copy a prompt where the creator shared it.",
-      "[View Nano Banana 3 API integration details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)."
+      "[View Nano Banana 3 API integration details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts)."
     ],
     "credits": "Creator prompts and images retain their original rights. BeatAPI hosts the WebP previews and maintains the catalog. [License and attribution](./LICENSE.md).",
     "extraSection": {
       "heading": "BeatAPI model pricing",
-      "body": "| Model | 1K image |\n| --- | --- |\n| Nano Banana 3 | [API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
+      "body": "| Model | 1K image |\n| --- | --- |\n| Nano Banana 3 | [API details](https://beatapi.io/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
     }
   },
   "zh": {
     "title": "Nano Banana 3 API 与提示词画廊",
     "tagline": "Nano Banana 3 实测图库收录原作者作品、公开原词和 WebP 大图。可以逐层查看冷萃海报，检查透明贴纸边缘，也可以查看可编辑分层 SVG 海报。",
     "statusBadge": "Nano Banana 3 · 2026 年 12 月 9 日（北京时间）",
-    "statusNote": "[Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。[查看 Nano Banana 3 API](https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。",
+    "statusNote": "[Google DeepMind 发布公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) 标注美国时间 12 月 8 日。Google 官方模型 ID 为 `gemini-nano-banana-3`，1K 定价与上一代 2.1 一致。[Google Cloud 定价说明](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3)。[查看 Nano Banana 3 API](https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts)。",
     "ctaLinks": [
       {
         "label": "官网提示词画廊",
-        "url": "https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "调用 Nano Banana 3 API",
-        "url": "https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "52 秒 YouTube 演示",
@@ -162,31 +162,31 @@
       },
       {
         "label": "发布指南",
-        "url": "https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://beatapi.io/blog/what-is-nano-banana-3?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "nano-banana-3-api",
-        "url": "https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "nano-banana-3-mcp",
-        "url": "https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/nano-banana-3-mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "n8n-nodes-nano-banana-3",
-        "url": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "nano-banana-3-comfyui",
-        "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://github.com/BeatAPI/nano-banana-3-comfyui?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "Hugging Face Dataset",
-        "url": "https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://huggingface.co/datasets/karmen-beatapi/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       },
       {
         "label": "Hugging Face MCP Space",
-        "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts"
+        "url": "https://huggingface.co/spaces/karmen-beatapi/nano-banana-3-mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts"
       }
     ],
     "trackerTable": {
@@ -212,12 +212,12 @@
     },
     "howToUse": [
       "从作者链接回到原始来源，作者公开了提示词的案例可直接复制。",
-      "[查看 Nano Banana 3 API 接入信息](https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts)。"
+      "[查看 Nano Banana 3 API 接入信息](https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts)。"
     ],
     "credits": "图片与提示词的权利归原权利人；BeatAPI 托管 WebP 预览并维护目录。详见[许可与署名](./LICENSE.md)。",
     "extraSection": {
       "heading": "BeatAPI 模型价格",
-      "body": "| 模型 | 1K 图像 |\n| --- | --- |\n| Nano Banana 3 | [查看 API](https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
+      "body": "| 模型 | 1K 图像 |\n| --- | --- |\n| Nano Banana 3 | [查看 API](https://beatapi.io/zh/nano-banana-3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts) |\n| [Nano Banana 2.1](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts) | $0.016 |\n| [Nano Banana Pro](https://beatapi.io/nano-banana-pro-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts) | $0.039 |"
     }
   }
 }
