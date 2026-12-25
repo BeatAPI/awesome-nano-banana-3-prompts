@@ -9,13 +9,13 @@ const forbiddenPattern =
   new RegExp(Buffer.from('ZmFsXC5haXxvcGVucm91dGVyfHJlcGxpY2F0ZXxraWVcLmFpfHdhdmVzcGVlZHxhaW1sYXBpfHBpYXBpfG11YXBpfHlvdW1pbmR8cHJvbXB0YmFzZXxjaXZpdGFpfGZyZWViZWF0Zml0fGV2YWxjYXNlc3xyZWRkaXRcLmNvbQ==', 'base64').toString('utf8'), 'i');
 
 const enHeroGalleryUrl =
-  'https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts';
+  'https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts';
 const zhHeroGalleryUrl =
-  'https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompts';
+  'https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts';
 const enCardGalleryUrl =
-  'https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-nano-banana-3-prompts';
+  'https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts';
 const zhCardGalleryUrl =
-  'https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-nano-banana-3-prompts';
+  'https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts';
 
 const catZhByEn = new Map(config.categories.map((cat) => [cat.en, cat.zh]));
 
