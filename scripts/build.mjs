@@ -197,7 +197,7 @@ function buildReadme(lang) {
     `## ${isZh ? '更多 BeatAPI 提示词与编程画廊' : 'More BeatAPI Prompt & Coding Galleries'}`,
     '',
     '- [Awesome Seedance 2.6 Prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 & 2.6 Flash showcases + live Seedance 2.5 & HappyWan baselines',
-    '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 curated Claude Opus 5.6 WebGPU, Three.js & SVG demos (LIVE · 65% off)',
+    '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 201 Claude Opus 5.6 showcases, including WebGPU, Three.js and SVG demos (LIVE · 65% off)',
     isZh
       ? '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 API（LIVE on BeatAPI：`$0.085` / 4 张图 standard & HD · `$0.10` / 4K 1 张图 ~6K · 无需 Discord · 按量计费 · 失败任务 100% 自动退款）· [API 入口](https://beatapi.io/midjourney-api) · [网页画廊](https://beatapi.io/midjourney-v9-prompts)'
       : '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 API (LIVE on BeatAPI: `$0.085` / 4 images standard & HD · `$0.10` / 4K 1 image ~6K · No Discord required · Pay-as-you-go · 100% failed-task refund) · [API Page](https://beatapi.io/midjourney-api) · [Web Gallery](https://beatapi.io/midjourney-v9-prompts)',
@@ -224,14 +224,14 @@ function buildReadme(lang) {
     `## ${isZh ? '现已上线 BeatAPI：Claude Opus 5.6 与 Sonnet 5.6（立省 65%）' : 'LIVE Now on BeatAPI: Claude Opus 5.6 & Sonnet 5.6 (65% Off)'}`,
     '',
     isZh
-      ? '- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65% · [Claude Messages API 文档](https://beatapi.io/docs/api-reference/text-api/claude-messages)）'
-      : '- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://beatapi.io/docs/api-reference/text-api/claude-messages))',
+      ? '- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65%）'
+      : '- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official)',
     isZh
-      ? '- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化纯代码与 WebGPU 精选案例'
-      : '- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI',
+      ? '- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化纯代码与 WebGPU 精选案例 · [Claude Messages API 文档](https://beatapi.io/docs/api-reference/text-api/claude-messages)'
+      : '- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI · [Claude Messages API Docs](https://beatapi.io/docs/api-reference/text-api/claude-messages)',
     isZh
-      ? '- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 条精选 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示'
-      : '- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 curated Claude Opus 5.6 WebGPU, Three.js & SVG demos',
+      ? '- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 201 条 Claude Opus 5.6 精选案例，含 WebGPU、Three.js 与 SVG 演示'
+      : '- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 201 Claude Opus 5.6 showcases, including WebGPU, Three.js and SVG demos',
     isZh
       ? '- **API 起步包、MCP 与 n8n：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)'
       : '- **API Starter Kit, MCP & n8n:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)',

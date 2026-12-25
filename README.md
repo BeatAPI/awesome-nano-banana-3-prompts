@@ -1124,7 +1124,7 @@ Nano Banana 3 examples with creator credits, original prompts when available, an
 ## More BeatAPI Prompt & Coding Galleries
 
 - [Awesome Seedance 2.6 Prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 & 2.6 Flash showcases + live Seedance 2.5 & HappyWan baselines
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 curated Claude Opus 5.6 WebGPU, Three.js & SVG demos (LIVE · 65% off)
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 201 Claude Opus 5.6 showcases, including WebGPU, Three.js and SVG demos (LIVE · 65% off)
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 API (LIVE on BeatAPI: `$0.085` / 4 images standard & HD · `$0.10` / 4K 1 image ~6K · No Discord required · Pay-as-you-go · 100% failed-task refund) · [API Page](https://beatapi.io/midjourney-api) · [Web Gallery](https://beatapi.io/midjourney-v9-prompts)
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
 - [Awesome AI Games (277+ Playable Multi-Model Games)](https://github.com/BeatAPI/awesome-ai-games) — 135 directly playable browser games + 100% free prompts across Fable 5.2, Astra 6.2, Gemini 4 & Opus 5.5
@@ -1144,9 +1144,9 @@ Creator prompts and images retain their original rights. BeatAPI hosts the WebP 
 
 ## LIVE Now on BeatAPI: Claude Opus 5.6 & Sonnet 5.6 (65% Off)
 
-- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://beatapi.io/docs/api-reference/text-api/claude-messages))
-- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI
-- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 curated Claude Opus 5.6 WebGPU, Three.js & SVG demos
+- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official)
+- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI · [Claude Messages API Docs](https://beatapi.io/docs/api-reference/text-api/claude-messages)
+- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 201 Claude Opus 5.6 showcases, including WebGPU, Three.js and SVG demos
 - **API Starter Kit, MCP & n8n:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
 ## Live Now on BeatAPI: Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img)
