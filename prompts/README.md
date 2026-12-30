@@ -1,4 +1,4 @@
-# All 151 Cases — Nano Banana 3 API & Prompt Gallery
+# All 151 Cases - Nano Banana 3 API & Prompt Gallery
 
 Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Back to README](../README.md)
 

@@ -4,5 +4,15 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs"
-  }
+  },
+  "description": "Nano Banana 3 image prompts with credited examples for editing, transparent PNGs, layers and upscaling.",
+  "keywords": [
+    "nano-banana-3",
+    "nano-banana-3-api",
+    "google-gemini",
+    "image-generation",
+    "image-editing",
+    "transparent-png",
+    "prompts"
+  ]
 }
